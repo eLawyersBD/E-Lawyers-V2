@@ -1,3 +1,59 @@
+# E-Lawyers robots.txt — Advanced SEO Configuration
+# https://elawyersbd.com
+
+# ==============================================================
+# Primary crawlers — full access to all public content
+# ==============================================================
 User-agent: *
 Allow: /
-Sitemap: https://ais-dev-pqkywfbilhgmoejmhrv7up-253248843329.asia-east1.run.app/sitemap.xml
+Disallow: /admin
+Disallow: /admin/
+Disallow: /api/
+Disallow: /*.json$
+Disallow: /dist/
+Disallow: /node_modules/
+Disallow: /functions/
+Disallow: /__/
+
+# ==============================================================
+# AI search engine crawlers — explicitly allow
+# ==============================================================
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# ==============================================================
+# Bing / Microsoft
+# ==============================================================
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: msnbot
+Allow: /
+
+# ==============================================================
+# Sitemaps — primary and sitemap index
+# ==============================================================
+Sitemap: https://elawyersbd.com/sitemap.xml
+Sitemap: https://blog.elawyersbd.com/sitemap.xml

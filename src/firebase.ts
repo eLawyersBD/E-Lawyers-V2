@@ -1,25 +1,15 @@
-// Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
-import { getFirestore } from "firebase/firestore";
 import { getAuth } from "firebase/auth";
-import { getStorage } from "firebase/storage";
 
-// Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyDlE1SIKf8GuaYvAnd7lz1EnNEuggRwxzA",
-  authDomain: "ekram-erp.firebaseapp.com",
-  projectId: "ekram-erp",
-  storageBucket: "ekram-erp.firebasestorage.app",
-  messagingSenderId: "1098926364632",
-  appId: "1:1098926364632:web:99dc00faa6a395b57044ad"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || "AIzaSyDlE1SIKf8GuaYvAnd7lz1EnNEuggRwxzA",
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || "ekram-erp.firebaseapp.com",
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || "ekram-erp",
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || "ekram-erp.firebasestorage.app",
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || "1098926364632",
+  appId: import.meta.env.VITE_FIREBASE_APP_ID || "1:1098926364632:web:73126179b5b1d59c7044ad",
 };
 
-// Initialize Firebase
 const app = initializeApp(firebaseConfig);
-
-// Initialize services
-export const db = getFirestore(app);
 export const auth = getAuth(app);
-export const storage = getStorage(app);
-
 export default app;

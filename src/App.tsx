@@ -19,7 +19,10 @@ import {
   Users,
   GraduationCap,
   Sun,
-  Moon
+  Moon,
+  Home as HomeIcon,
+  Briefcase,
+  Phone,
 } from 'lucide-react';
 import { useTheme } from './theme';
 
@@ -37,15 +40,29 @@ const AboutUs = React.lazy(() => import('./components/AboutUs'));
 const Clients = React.lazy(() => import('./components/Clients'));
 const HomePage = React.lazy(() => import('./components/Home'));
 const Services = React.lazy(() => import('./components/Services'));
+const ServicesCopy = React.lazy(() => import('./components/Services_copy'));
+const ServicesTax = React.lazy(() => import('./components/Services_Tax'));
+const ServicesVAT = React.lazy(() => import('./components/Services_VAT'));
+const ServicesCorporate = React.lazy(() => import('./components/Services_Corporate'));
+const ServicesFinance = React.lazy(() => import('./components/Services_Finance'));
+const ServicesHR = React.lazy(() => import('./components/Services_HR'));
+const ServicesAcademy = React.lazy(() => import('./components/Services_Academy'));
 const Contact = React.lazy(() => import('./components/Contact'));
 const ResourcesPage = React.lazy(() => import('./pages/ResourcesPage'));
 const AcademyPage = React.lazy(() => import('./pages/AcademyPage'));
 const AcademyLandingPage = React.lazy(() => import('./pages/AcademyLandingPage'));
+const AcademyCourseDetailPage = React.lazy(() => import('./pages/AcademyCourseDetailPage'));
+const AppointmentPage = React.lazy(() => import('./pages/Appointment/AppointmentPage'));
+const AdminSubmissions = React.lazy(() => import('./pages/AdminSubmissions'));
+const ServiceLandingPage = React.lazy(() => import('./pages/ServiceLandingPage'));
+const TradeLicenseLandingPage = React.lazy(() => import('./pages/TradeLicenseLandingPage'));
 
 // Widgets (Eagerly Loaded)
-import ChatWidget from './components/ChatWidget';
+import WhatsAppWidget from './components/WhatsAppWidget';
 import { GoogleAd } from './components/GoogleAd';
 import Footer from './components/Footer';
+import { trackPageView } from './lib/analytics';
+import { captureAndStoreUTMs } from './lib/utm';
 
 // Tool Pages (Lazy Loaded)
 const BusinessSetupFinder = React.lazy(() => import('./pages/tools/BusinessSetupFinder'));
@@ -80,12 +97,23 @@ const TeamRedirect = () => {
   return null;
 };
 
+// Trade License External Redirect Component
+const TradeLicenseRedirect = () => {
+  useEffect(() => {
+    window.location.replace('https://tradelicense.elawyersbd.com/');
+  }, []);
+  return null;
+};
+
+
 export default function App() {
   const { theme, toggleTheme } = useTheme();
   const [hoveredPath, setHoveredPath] = useState<string | null>(null);
   const navigate = useNavigate();
   const location = useLocation();
-  const isStandaloneRoute = false;
+  const isStandaloneRoute = 
+    location.pathname.toLowerCase() === '/appointment' || 
+    location.pathname.toLowerCase() === '/trade-license-registration-in-bangladesh';
   const isLightHero = location.pathname === '/';
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -105,11 +133,13 @@ export default function App() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Close mobile menu on route change
+  // Close mobile menu and track page view / UTM parameters on route change
   useEffect(() => {
     setIsMobileMenuOpen(false);
     window.scrollTo(0, 0);
-  }, [location.pathname]);
+    trackPageView(location.pathname);
+    captureAndStoreUTMs();
+  }, [location.pathname, location.search]);
 
   const blogUrl = import.meta.env.VITE_BLOG_URL || 'https://blog.elawyersbd.com';
   const navLinks = [
@@ -134,12 +164,12 @@ export default function App() {
   ];
 
   const academyLinks = [
-    { name: 'VAT Training', path: '/academy', description: 'Professional VAT law & compliance', icon: Receipt },
+    { name: 'VAT Training', path: '/academy/vat-training', description: 'Professional VAT law & compliance', icon: Receipt },
     { name: 'Income Tax Course', path: '/academy/tax-course', description: 'Complete tax training program', icon: Calculator },
-    { name: 'RJSC Program', path: '/academy', description: 'Company compliance training', icon: Building },
-    { name: 'Bar Council Prep', path: '/academy', description: 'Exam & licensing preparation', icon: GraduationCap },
-    { name: 'Practical Accounting', path: '/academy', description: 'Hands-on accounting skills', icon: PieChart },
-    { name: 'MS Office Training', path: '/academy', description: 'Excel & productivity tools', icon: GraduationCap },
+    { name: 'RJSC Program', path: '/academy/rjsc-program', description: 'Company compliance training', icon: Building },
+    { name: 'Bar Council Prep', path: '/academy/bar-council-prep', description: 'Exam & licensing preparation', icon: GraduationCap },
+    { name: 'Practical Accounting', path: '/academy/practical-accounting', description: 'Hands-on accounting skills', icon: PieChart },
+    { name: 'MS Office Training', path: '/academy/ms-office', description: 'Excel & productivity tools', icon: GraduationCap },
   ];
 
   const serviceCategories = [
@@ -152,10 +182,22 @@ export default function App() {
     { id: 'training', name: 'Training & Academy', icon: GraduationCap, color: 'text-cyan-600 bg-cyan-50 dark:bg-cyan-900/30' }
   ];
 
+  const categoryUrlMap: Record<string, string> = {
+    legal: "/services/LegalServices",
+    tax: "/services/TaxServices",
+    vat: "/services/VATServices",
+    corporate: "/services/CorporateSupport",
+    finance: "/services/FinanceAccounting",
+    hr: "/services/HR_Payroll",
+    training: "/services/TrainingAcademy",
+    academy: "/services/TrainingAcademy"
+  };
+
   const handleServiceClick = (hash: string) => {
     setIsServicesDropdownOpen(false);
     setIsMobileMenuOpen(false);
-    navigate(`/services#${hash}`);
+    const targetUrl = categoryUrlMap[hash] || `/services#${hash}`;
+    navigate(targetUrl);
   };
 
   return (
@@ -175,13 +217,13 @@ export default function App() {
         }`}>
           <div className="flex items-center justify-between">
             {/* Logo */}
-            <Link to="/" className="flex items-center space-x-2 md:space-x-3 group/logo">
+            <Link to="/" className="hidden sm:flex items-center space-x-2 md:space-x-3 group/logo">
               <div className="flex flex-col">
                 <span className={`font-black tracking-tighter transition-all duration-300 ${isScrolled ? 'text-base md:text-xl text-slate-900 dark:text-white' : 'text-lg md:text-2xl text-white'} leading-none`}>
                   E-LAWYERS
                 </span>
                 <span className={`text-[8px] sm:text-[9px] md:text-[10px] font-bold uppercase tracking-widest mt-0.5 transition-colors duration-300 ${isScrolled ? 'text-blue-600 dark:text-blue-400' : 'text-blue-400'}`}>
-                  Legal &amp; Business
+                  Legal &amp; Business Consultancy Firm
                 </span>
               </div>
             </Link>
@@ -495,14 +537,14 @@ export default function App() {
                 )}
               </button>
               
-              {/* Client Portal Button with Shimmer Gradient */}
+              {/* Free ERP Button with Shimmer Gradient */}
               <a 
                 href="https://erp.elawyersbd.com" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="hidden md:flex items-center gap-2 px-6 py-2.5 bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-600 bg-[length:200%_auto] animate-gradient hover:scale-[1.03] active:scale-[0.98] text-white rounded-xl font-black text-sm transition-all shadow-xl shadow-blue-600/10 hover:shadow-indigo-500/20 group/portal"
+                className="hidden md:flex items-center gap-2 px-6 py-2.5 bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-600 bg-[length:200%_auto] animate-gradient hover:scale-[1.03] active:scale-[0.98] text-white rounded-xl font-black text-sm transition-all shadow-xl shadow-blue-600/10 hover:shadow-indigo-500/20 group/erp"
               >
-                Client Portal <Zap className="h-4 w-4 fill-white group-hover/portal:scale-110 group-hover/portal:rotate-12 transition-transform duration-300" />
+                Free ERP <Zap className="h-4 w-4 fill-white group-hover/erp:scale-110 group-hover/erp:rotate-12 transition-transform duration-300" />
               </a>
 
               <button 
@@ -574,8 +616,13 @@ export default function App() {
             >
               <motion.div variants={{ hidden: { opacity: 0, y: 15 }, show: { opacity: 1, y: 0 } }}>
                 <div>
-                  <Link to="/services" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3 px-4 py-3.5 rounded-xl text-base font-bold text-slate-900 dark:text-white hover:bg-blue-50/50 dark:hover:bg-blue-900/20 transition-all">
+                  <Link to="/services" onClick={() => setIsMobileMenuOpen(false)} className={`flex items-center gap-3 px-4 py-3.5 rounded-xl text-base font-bold transition-all ${
+                    location.pathname.startsWith('/services') 
+                      ? 'text-blue-600 dark:text-blue-400 bg-blue-50/50 dark:bg-blue-900/20' 
+                      : 'text-slate-900 dark:text-white hover:bg-blue-50/50 dark:hover:bg-blue-900/20'
+                  }`}>
                     Services
+                    {location.pathname.startsWith('/services') && <span className="ml-auto w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400" />}
                   </Link>
                   <div className="ml-4 pl-4 border-l-2 border-slate-100 dark:border-slate-800 space-y-0.5 mb-1">
                     {serviceCategories.map((srv) => (
@@ -621,8 +668,13 @@ export default function App() {
               {/* Tools mobile section */}
               <motion.div variants={{ hidden: { opacity: 0, y: 15 }, show: { opacity: 1, y: 0 } }}>
                 <div>
-                  <Link to="/resources" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3 px-4 py-3.5 rounded-xl text-base font-bold text-slate-900 dark:text-white hover:bg-blue-50/50 dark:hover:bg-blue-900/20 transition-all">
+                  <Link to="/resources" onClick={() => setIsMobileMenuOpen(false)} className={`flex items-center gap-3 px-4 py-3.5 rounded-xl text-base font-bold transition-all ${
+                    location.pathname === '/resources' || location.pathname.startsWith('/tools')
+                      ? 'text-blue-600 dark:text-blue-400 bg-blue-50/50 dark:bg-blue-900/20'
+                      : 'text-slate-900 dark:text-white hover:bg-blue-50/50 dark:hover:bg-blue-900/20'
+                  }`}>
                     Tools
+                    {(location.pathname === '/resources' || location.pathname.startsWith('/tools')) && <span className="ml-auto w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400" />}
                   </Link>
                   <div className="ml-4 pl-4 border-l-2 border-slate-100 dark:border-slate-800 space-y-0.5 mb-1">
                     {toolsLinks.map((item) => (
@@ -642,8 +694,13 @@ export default function App() {
               {/* Academy mobile section */}
               <motion.div variants={{ hidden: { opacity: 0, y: 15 }, show: { opacity: 1, y: 0 } }}>
                 <div>
-                  <Link to="/academy" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3 px-4 py-3.5 rounded-xl text-base font-bold text-slate-900 dark:text-white hover:bg-blue-50/50 dark:hover:bg-blue-900/20 transition-all">
+                  <Link to="/academy" onClick={() => setIsMobileMenuOpen(false)} className={`flex items-center gap-3 px-4 py-3.5 rounded-xl text-base font-bold transition-all ${
+                    location.pathname.startsWith('/academy')
+                      ? 'text-blue-600 dark:text-blue-400 bg-blue-50/50 dark:bg-blue-900/20'
+                      : 'text-slate-900 dark:text-white hover:bg-blue-50/50 dark:hover:bg-blue-900/20'
+                  }`}>
                     Academy
+                    {location.pathname.startsWith('/academy') && <span className="ml-auto w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400" />}
                   </Link>
                   <div className="ml-4 pl-4 border-l-2 border-slate-100 dark:border-slate-800 space-y-0.5 mb-1">
                     {academyLinks.map((item) => (
@@ -697,7 +754,7 @@ export default function App() {
                   href="https://erp.elawyersbd.com" 
                   className="w-full py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-2xl font-black text-sm text-center block transition-all shadow-lg shadow-blue-600/20 no-underline"
                 >
-                  Client Portal
+                  Free ERP
                 </a>
               </motion.div>
             </motion.div>
@@ -707,7 +764,7 @@ export default function App() {
       )}
 
       {/* --- Main Content --- */}
-      <main className="min-h-screen">
+      <main className="min-h-screen pb-16 lg:pb-0">
         <React.Suspense fallback={
           <div className="flex h-[80vh] items-center justify-center bg-slate-950">
             <div className="text-center flex flex-col items-center gap-4">
@@ -722,6 +779,14 @@ export default function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/services" element={<Services />} />
+            <Route path="/service/:slug" element={<ServiceLandingPage />} />
+            <Route path="/services/LegalServices" element={<ServicesCopy />} />
+            <Route path="/services/TaxServices" element={<ServicesTax />} />
+            <Route path="/services/VATServices" element={<ServicesVAT />} />
+            <Route path="/services/CorporateSupport" element={<ServicesCorporate />} />
+            <Route path="/services/FinanceAccounting" element={<ServicesFinance />} />
+            <Route path="/services/HR_Payroll" element={<ServicesHR />} />
+            <Route path="/services/TrainingAcademy" element={<ServicesAcademy />} />
             {/* Blog is now standalone — see e-lawyers-blog/ */}
             <Route path="/our-team" element={<Team />} />
             <Route path="/about-us" element={<AboutUs />} />
@@ -730,6 +795,7 @@ export default function App() {
             <Route path="/resources" element={<ResourcesPage />} />
             <Route path="/academy" element={<AcademyPage />} />
             <Route path="/academy/tax-course" element={<AcademyLandingPage />} />
+            <Route path="/academy/:courseSlug" element={<AcademyCourseDetailPage />} />
             
             {/* Tool Pages */}
             <Route path="/tools/business-setup" element={<BusinessSetupFinder />} />
@@ -741,12 +807,18 @@ export default function App() {
             <Route path="/tools/rjsc-deadline" element={<RJSCDecDeadlineFinder />} />
             <Route path="/tools/tin-registration" element={<TINRegistrationForm />} />
 
+            <Route path="/admin" element={<AdminSubmissions />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="/terms-of-service" element={<TermsOfService />} />
             <Route path="/our-team/:name" element={<TeamMemberPage />} />
             <Route path="/team/:id" element={<TeamMemberPage />} />
             <Route path="/team" element={<TeamRedirect />} />
+            <Route path="/Appointment" element={<AppointmentPage />} />
+            <Route path="/appointment" element={<AppointmentPage />} />
+            <Route path="/trade-license-registration-in-bangladesh" element={<TradeLicenseRedirect />} />
+            <Route path="/service/trade-license-registration" element={<TradeLicenseRedirect />} />
+            <Route path="/service/trade-license-registration-in-bangladesh" element={<TradeLicenseRedirect />} />
             {/* Legacy Redirects */}
             <Route path="/:slug" element={<LegacyPostRedirect />} />
           </Routes>
@@ -824,8 +896,78 @@ export default function App() {
         )}
       </AnimatePresence>
 
-      {/* --- Intelligent AI Chat Widget --- */}
-      <ChatWidget />
+      {/* --- Intelligent WhatsApp Floating Widget --- */}
+      <WhatsAppWidget />
+
+      {/* --- Sticky Bottom Navigation Bar (mobile only) --- */}
+      {!isStandaloneRoute && (
+        <nav className="lg:hidden fixed bottom-0 left-0 right-0 z-[99] bg-white/95 dark:bg-slate-950/95 backdrop-blur-xl border-t border-slate-200/80 dark:border-slate-800/60 shadow-[0_-4px_24px_rgba(0,0,0,0.08)] pb-[env(safe-area-inset-bottom)]">
+          <div className="flex items-center justify-around px-2 py-1">
+            {/* Home */}
+            <Link
+              to="/"
+              className={`flex flex-col items-center gap-0.5 px-3 py-2 rounded-xl transition-all ${
+                location.pathname === '/'
+                  ? 'text-blue-600 dark:text-blue-400'
+                  : 'text-slate-500 dark:text-slate-400'
+              }`}
+            >
+              <HomeIcon className="h-5 w-5" />
+              <span className="text-[10px] font-bold">Home</span>
+            </Link>
+
+            {/* Services */}
+            <Link
+              to="/services"
+              className={`flex flex-col items-center gap-0.5 px-3 py-2 rounded-xl transition-all ${
+                location.pathname.startsWith('/services')
+                  ? 'text-blue-600 dark:text-blue-400'
+                  : 'text-slate-500 dark:text-slate-400'
+              }`}
+            >
+              <Briefcase className="h-5 w-5" />
+              <span className="text-[10px] font-bold">Services</span>
+            </Link>
+
+            {/* Tools */}
+            <Link
+              to="/resources"
+              className={`flex flex-col items-center gap-0.5 px-3 py-2 rounded-xl transition-all ${
+                location.pathname === '/resources' || location.pathname.startsWith('/tools')
+                  ? 'text-blue-600 dark:text-blue-400'
+                  : 'text-slate-500 dark:text-slate-400'
+              }`}
+            >
+              <Calculator className="h-5 w-5" />
+              <span className="text-[10px] font-bold">Tools</span>
+            </Link>
+
+            {/* Blog */}
+            <a
+              href={blogUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex flex-col items-center gap-0.5 px-3 py-2 rounded-xl text-slate-500 dark:text-slate-400 transition-all"
+            >
+              <BookOpen className="h-5 w-5" />
+              <span className="text-[10px] font-bold">Blog</span>
+            </a>
+
+            {/* Contact */}
+            <Link
+              to="/contact"
+              className={`flex flex-col items-center gap-0.5 px-3 py-2 rounded-xl transition-all ${
+                location.pathname === '/contact'
+                  ? 'text-blue-600 dark:text-blue-400'
+                  : 'text-slate-500 dark:text-slate-400'
+              }`}
+            >
+              <Phone className="h-5 w-5" />
+              <span className="text-[10px] font-bold">Contact</span>
+            </Link>
+          </div>
+        </nav>
+      )}
     </div>
   );
 }

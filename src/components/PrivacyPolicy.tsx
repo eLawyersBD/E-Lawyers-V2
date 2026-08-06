@@ -1,4 +1,5 @@
 import React from 'react';
+import { Helmet } from 'react-helmet-async';
 import { motion } from 'motion/react';
 import { Shield, Lock, Eye, Database, Mail, CheckCircle2 } from 'lucide-react';
 
@@ -8,6 +9,11 @@ const PrivacyPolicy: React.FC = () => {
       icon: Database,
       title: "Information We Collect",
       content: "We may collect personal information that you voluntarily provide, such as your name, email address, and phone number when you contact us or request a consultation. We also automatically collect certain technical information about your device and usage patterns through cookies and similar technologies to improve our services."
+    },
+    {
+      icon: Eye,
+      title: "Advertising & Third-Party Cookies",
+      content: "We partner with Google AdSense to serve advertisements. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to our site or other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits to our site and/or other sites on the Internet. You can opt out of personalized ads by visiting Google Ads Settings (https://www.google.com/settings/ads) or www.aboutads.info."
     },
     {
       icon: Eye,
@@ -38,6 +44,12 @@ const PrivacyPolicy: React.FC = () => {
 
   return (
     <div className="bg-slate-50 dark:bg-slate-950 min-h-screen py-20">
+      <Helmet>
+        <title>Privacy Policy | E-Lawyers</title>
+        <meta name="description" content="Read E-Lawyers' Privacy Policy to understand how we protect your personal and legal data in compliance with attorney-client privilege." />
+        <meta name="keywords" content="E-Lawyers privacy policy, legal confidentiality, attorney-client privilege, data protection Bangladesh" />
+        <link rel="canonical" href="https://elawyersbd.com/privacy" />
+      </Helmet>
       {/* Hero */}
       <div className="bg-gradient-to-br from-slate-900 to-blue-950 py-20 px-4 text-center mb-16">
         <motion.div

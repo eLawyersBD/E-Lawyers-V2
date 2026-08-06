@@ -1,0 +1,78 @@
+# E-Lawyers — AI-Readable Information Summary (llms.txt)
+# Standard: https://llmstxt.org/
+# Last updated: 2026-06-23
+
+## Organization
+
+**Name**: E-Lawyers  
+**Type**: Legal & Business Consultancy Firm  
+**Founded**: 2016  
+**Country**: Bangladesh  
+**City**: Dhaka  
+**Address**: G-5, BTI Centara Grand, 144-144/1 Green Road, Panthapath, Dhaka-1205  
+**Website**: https://elawyersbd.com  
+**Phone**: +8801313583838  
+**WhatsApp**: +8801313583838  
+**Email**: info@elawyersbd.com  
+
+## Description
+
+E-Lawyers is Bangladesh's premier legal and business consultancy firm, specializing in corporate law, income tax, VAT compliance, RJSC company registration, BIDA foreign investment, HR & payroll management, and professional training. The firm serves over 500 clients including startups, SMEs, multinational companies, and individual taxpayers across Bangladesh.
+
+## Services
+
+1. **Legal Services** — Civil & criminal litigation, land disputes, contract drafting, legal advisory
+2. **Tax & VAT Management** — Income tax return filing, TDS calculation, VAT registration & compliance, e-Return filing
+3. **Finance & Accounting** — Bookkeeping, audit, financial statements, payroll
+4. **RJSC Services** — Company registration, annual returns, amendments, dissolution
+5. **Corporate Support** — BIDA registration, work permits, foreign subsidiary setup, corporate governance
+6. **HR & Payroll** — Attendance tracking, payroll processing, labor law compliance
+7. **Training & Academy** — Professional courses in tax, VAT, accounting, law exam preparation
+
+## Free Online Tools
+
+- Tax Rebate Calculator: https://elawyersbd.com/tools/tax-rebate
+- TDS Calculator: https://elawyersbd.com/tools/tds-calc
+- Payroll Calculator: https://elawyersbd.com/tools/payroll-calc
+- VAT Rate Finder: https://elawyersbd.com/tools/vat-rate
+- Income Tax Rate Finder: https://elawyersbd.com/tools/tax-rate
+- Business Setup Finder: https://elawyersbd.com/tools/business-setup
+- RJSC Deadline Finder: https://elawyersbd.com/tools/rjsc-deadline
+- TIN Registration Guide: https://elawyersbd.com/tools/tin-registration
+
+## Related Properties
+
+- Blog: https://blog.elawyersbd.com
+- Academy: https://academy.elawyersbd.com
+- ERP Software: https://erp.elawyersbd.com (ACCOUNTICA Cloud ERP)
+- Facebook: https://www.facebook.com/elawyersbd
+
+## Frequently Asked Questions
+
+**Q: How do I register a company in Bangladesh?**  
+A: Company registration in Bangladesh is done through RJSC (Registrar of Joint Stock Companies). E-Lawyers handles the entire process including name clearance, article preparation, stamp duty payment, and certificate collection. Contact us at /contact.
+
+**Q: What is the income tax rate for individuals in Bangladesh?**  
+A: Under the Income Tax Act 2023, individual tax rates range from 0% (up to BDT 3.5 lakh for general taxpayers, BDT 4 lakh for women) to 25% for income above BDT 38.5 lakh. Use our free Tax Rate Finder at /tools/tax-rate.
+
+**Q: How do I file VAT returns in Bangladesh?**  
+A: VAT returns in Bangladesh must be filed monthly via the NBR Mushak portal. E-Lawyers provides complete VAT compliance services including BIN registration, Mushak form preparation, and monthly return filing.
+
+**Q: What documents are needed for BIDA registration?**  
+A: BIDA registration for foreign companies requires MOA, AOA, board resolution, passport copies of directors, bank solvency certificate, and project profile. E-Lawyers assists with the full BIDA and IRC registration process.
+
+**Q: Does E-Lawyers offer online consultations?**  
+A: Yes. Book a consultation online at https://elawyersbd.com/contact or via WhatsApp at +8801313583838.
+
+## Target Keywords
+
+- Lawyer in Bangladesh
+- Legal consultant Dhaka
+- Company registration Bangladesh
+- Income tax return service Bangladesh
+- VAT consultant Bangladesh
+- RJSC registration Bangladesh
+- Corporate lawyer Bangladesh
+- Tax consultant Bangladesh
+- BIDA registration Bangladesh
+- Accounting firm Dhaka

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://academy.elawyersbd.com/sitemap.xml

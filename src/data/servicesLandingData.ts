@@ -79,11 +79,23 @@ export const slugify = (text: string): string => {
 };
 
 export const TAX_RETURN_FILING_URL = 'https://tax.elawyersbd.com/';
+export const TRADE_LICENSE_URL = 'https://tradelicense.elawyersbd.com/';
+export const RJSC_URL = 'https://rjsc.elawyersbd.com/';
 
 export const isTaxReturnFilingService = (item: { id: string; filter?: string }, catId?: string): boolean => {
   if (!item) return false;
   const isTax = catId === 'tax' || item.id.startsWith('tax-');
   return isTax && item.filter === 'return';
+};
+
+export const isRjscService = (item: { id: string; filter?: string; title?: { en: string } }, catId?: string): boolean => {
+  if (!item) return false;
+  if (item.filter === 'rjsc') return true;
+  const titleEn = item.title?.en?.toLowerCase() || '';
+  if (titleEn.includes('(rjsc)') || titleEn.includes('rjsc annual return') || titleEn.includes('rjsc documentation')) {
+    return true;
+  }
+  return false;
 };
 
 export const isTaxReturnFilingSlug = (slug: string): boolean => {
@@ -99,6 +111,40 @@ export const isTaxReturnFilingSlug = (slug: string): boolean => {
     'tax-payment-with-return-filing'
   ];
   return returnSlugs.includes(lower);
+};
+
+export const isRjscSlug = (slug: string): boolean => {
+  if (!slug) return false;
+  const lower = slug.toLowerCase();
+  const rjscSlugs = [
+    'rjsc-annual-return-filing',
+    'appointment-of-director-rjsc',
+    'director-appointment-change',
+    'share-transfer-allotment',
+    'share-transfer-share-allotment',
+    'increase-of-authorized-capital-rjsc',
+    'authorized-capital-increase',
+    'company-name-change',
+    'memorandum-articles-amendment',
+    'winding-up-of-company-rjsc',
+    'company-winding-up-closure',
+    'increase-of-paid-up-capital-rjsc',
+    'paid-up-capital-increase',
+    'business-ownership-change',
+    'share-allotment-foreign-director',
+    'foreign-director-investor-compliance',
+    'partnership-firm-ownership-change',
+    'winding-up-of-partnership-firm',
+    'partnership-firm-dissolution',
+    'rjsc-documentation-compliance-support',
+    'corporate-documentation-support',
+    'removal-of-director-rjsc',
+    'director-removal',
+    'esg-esrm-compliance-services',
+    'trademark-registration',
+    'copyright-registration'
+  ];
+  return rjscSlugs.includes(lower);
 };
 
 // Find Sheet Key by Slug
@@ -330,6 +376,84 @@ export const generateFallbackLandingData = (slug: string, sheetKey: string): Lan
 export const manualLandingDataOverrides: Record<string, Partial<LandingPageData>> = {
   "civil-litigation": {
     image: "https://pub-1d8caf41922f46e1952565fc23269fb3.r2.dev/Service/Civil%20Litigation.png"
+  },
+  "rjsc-annual-return-filing": {
+    image: "https://i.ibb.co.com/20fVQZyV/f31f97f7-362a-462f-8929-c0339019afae.png"
+  },
+  "appointment-of-director-rjsc": {
+    image: "https://i.ibb.co.com/4gRL4YDy/28f631ac-9284-4394-aff6-e13193aaf75c.png"
+  },
+  "director-appointment-change": {
+    image: "https://i.ibb.co.com/4gRL4YDy/28f631ac-9284-4394-aff6-e13193aaf75c.png"
+  },
+  "share-transfer-allotment": {
+    image: "https://i.ibb.co.com/tw8LpJRy/2f0083d0-ce85-40b4-8507-91a849b8467f.png"
+  },
+  "share-transfer-share-allotment": {
+    image: "https://i.ibb.co.com/tw8LpJRy/2f0083d0-ce85-40b4-8507-91a849b8467f.png"
+  },
+  "increase-of-authorized-capital-rjsc": {
+    image: "https://i.ibb.co.com/CKddJRxN/55941a29-3331-437b-ab5e-28cf083e22ea.png"
+  },
+  "authorized-capital-increase": {
+    image: "https://i.ibb.co.com/CKddJRxN/55941a29-3331-437b-ab5e-28cf083e22ea.png"
+  },
+  "company-name-change": {
+    image: "https://i.ibb.co.com/bjLgvRgJ/06968e5f-30b7-4187-8613-f2806636d533.png"
+  },
+  "memorandum-articles-amendment": {
+    image: "https://i.ibb.co.com/d0PnGsP4/9915dbaf-a9a6-42b9-bfda-fcef511cdef6.png"
+  },
+  "increase-of-paid-up-capital-rjsc": {
+    image: "https://i.ibb.co.com/bjxvcLvY/146d1f53-b266-4a6e-b1e7-8f5288b56744.png"
+  },
+  "paid-up-capital-increase": {
+    image: "https://i.ibb.co.com/bjxvcLvY/146d1f53-b266-4a6e-b1e7-8f5288b56744.png"
+  },
+  "winding-up-of-company-rjsc": {
+    image: "https://i.ibb.co.com/hxykwnPd/d3ad3b76-3456-4e78-8e55-2e87ff96ddcf.png"
+  },
+  "company-winding-up-closure": {
+    image: "https://i.ibb.co.com/hxykwnPd/d3ad3b76-3456-4e78-8e55-2e87ff96ddcf.png"
+  },
+  "business-ownership-change": {
+    image: "https://i.ibb.co.com/4RZ47NV0/ef8d99b8-c7b4-49b5-86c8-079c28538318.png"
+  },
+  "rjsc-company-registration-foreign-shareholder": {
+    image: "https://i.ibb.co.com/cqxFVRm/2300bf6b-c9a2-47dd-bb42-71eec5cff399.png"
+  },
+  "share-allotment-foreign-director": {
+    image: "https://i.ibb.co.com/cqxFVRm/2300bf6b-c9a2-47dd-bb42-71eec5cff399.png"
+  },
+  "foreign-director-investor-compliance": {
+    image: "https://i.ibb.co.com/cqxFVRm/2300bf6b-c9a2-47dd-bb42-71eec5cff399.png"
+  },
+  "partnership-firm-registration-rjsc": {
+    image: "https://i.ibb.co.com/1fChnVpg/0e0d0ffb-250f-4004-9830-875c25216878.png"
+  },
+  "partnership-firm-return": {
+    image: "https://i.ibb.co.com/1fChnVpg/0e0d0ffb-250f-4004-9830-875c25216878.png"
+  },
+  "partnership-firm-compliance": {
+    image: "https://i.ibb.co.com/1fChnVpg/0e0d0ffb-250f-4004-9830-875c25216878.png"
+  },
+  "winding-up-of-partnership-firm": {
+    image: "https://i.ibb.co.com/ZRfRtPjC/d6cc8324-562e-4653-9326-a3c59539578f.png"
+  },
+  "partnership-firm-dissolution": {
+    image: "https://i.ibb.co.com/ZRfRtPjC/d6cc8324-562e-4653-9326-a3c59539578f.png"
+  },
+  "rjsc-documentation-compliance-support": {
+    image: "https://i.ibb.co.com/whxWGkgL/350c37a1-405c-4eae-a783-647c697b9e5d.png"
+  },
+  "corporate-documentation-support": {
+    image: "https://i.ibb.co.com/whxWGkgL/350c37a1-405c-4eae-a783-647c697b9e5d.png"
+  },
+  "removal-of-director-rjsc": {
+    image: "https://i.ibb.co.com/HfL5JGGS/2aff04a2-2ab7-453e-84c0-1e58b45b9e12.png"
+  },
+  "director-removal": {
+    image: "https://i.ibb.co.com/HfL5JGGS/2aff04a2-2ab7-453e-84c0-1e58b45b9e12.png"
   }
 };
 

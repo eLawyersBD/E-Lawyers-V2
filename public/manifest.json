@@ -1,0 +1,59 @@
+{
+  "name": "E-Lawyers | Legal & Business Consultancy",
+  "short_name": "E-Lawyers",
+  "description": "Bangladesh's premier legal, tax, VAT & RJSC consultancy firm. Expert lawyers and business consultants in Dhaka.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#0b5394",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["legal", "business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Book Consultation",
+      "short_name": "Consult",
+      "description": "Book a legal or business consultation",
+      "url": "/contact?tab=consultation",
+      "icons": [{ "src": "/favicon.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Tax Rebate Calculator",
+      "short_name": "Tax Calc",
+      "description": "Calculate your income tax rebate",
+      "url": "/tools/tax-rebate",
+      "icons": [{ "src": "/favicon.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "VAT Rate Finder",
+      "short_name": "VAT Rates",
+      "description": "Find applicable VAT rates in Bangladesh",
+      "url": "/tools/vat-rate",
+      "icons": [{ "src": "/favicon.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Business Setup Finder",
+      "short_name": "Setup Guide",
+      "description": "Find the right business structure for your needs",
+      "url": "/tools/business-setup",
+      "icons": [{ "src": "/favicon.png", "sizes": "192x192" }]
+    }
+  ],
+  "prefer_related_applications": false
+}

@@ -1,0 +1,1721 @@
+[
+  {
+    "id": "leg-1",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Civil Litigation",
+    "titleBn": "সিভিল মামলা",
+    "descEn": "Assistance in civil disputes including money recovery and contractual claims.",
+    "descBn": "সিভিল বিরোধ, অর্থ আদায় ও চুক্তি সংক্রান্ত দাবি সমাধানে আইনি সহায়তা।"
+  },
+  {
+    "id": "leg-2",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Specific Performance of Contract",
+    "titleBn": "চুক্তি বাস্তবায়ন",
+    "descEn": "Legal action to enforce contractual obligations.",
+    "descBn": "চুক্তিগত বাধ্যবাধকতা বাস্তবায়নের জন্য আইনি ব্যবস্থা।"
+  },
+  {
+    "id": "leg-3",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Injunction & Declaratory Suit",
+    "titleBn": "নিষেধাজ্ঞা ও ঘোষণামূলক মামলা",
+    "descEn": "Court orders to protect rights or clarify legal status.",
+    "descBn": "অধিকার সুরক্ষা বা আইনি অবস্থা স্পষ্ট করার জন্য আদালতের আদেশ।"
+  },
+  {
+    "id": "leg-4",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Land & Property Disputes",
+    "titleBn": "ভূমি ও সম্পত্তি বিরোধ",
+    "descEn": "Resolution of ownership, possession, and title conflicts.",
+    "descBn": "মালিকানা, দখল ও শিরোনামের বিরোধ সমাধান।"
+  },
+  {
+    "id": "leg-5",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Criminal Case Representation",
+    "titleBn": "ফৌজদারি মামলা প্রতিনিধিত্ব",
+    "descEn": "Defense and procedural support in criminal matters.",
+    "descBn": "ফৌজদারি বিষয়গুলিতে রক্ষণ ও প্রক্রিয়াগত সহায়তা।"
+  },
+  {
+    "id": "leg-6",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Bail & Anticipatory Bail",
+    "titleBn": "জামিন ও পূর্বজামিন",
+    "descEn": "Legal assistance for securing release before or after arrest.",
+    "descBn": "গ্রেপ্তার করার আগে বা পর মুক্তির জন্য আইনি সহায়তা।"
+  },
+  {
+    "id": "leg-7",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Complaint Case Handling",
+    "titleBn": "অভিযোগ মামলা পরিচালনা",
+    "descEn": "Representation in privately initiated criminal complaints.",
+    "descBn": "প্রাইভেটভাবে শুরু করা অভিযোগ মামলায় প্রতিনিধিত্ব।"
+  },
+  {
+    "id": "leg-8",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Police Case Representation",
+    "titleBn": "পুলিশ মামলা প্রতিনিধিত্ব",
+    "descEn": "Defense and legal strategy in police-initiated cases.",
+    "descBn": "পুলিশ-সঞ্চালিত মামলায় রক্ষণ ও কৌশল।"
+  },
+  {
+    "id": "leg-9",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Writ Petition & Constitutional Remedies",
+    "titleBn": "রিট পিটিশন ও সাংবিধানিক প্রতিকার",
+    "descEn": "Constitutional legal action before the Supreme Court for protection of rights.",
+    "descBn": "অধিকার সুরক্ষার জন্য সুপ্রিম কোর্টে সাংবিধানিক আইনি ব্যবস্থা।"
+  },
+  {
+    "id": "leg-10",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Fundamental Right Protection",
+    "titleBn": "মৌলিক অধিকার সুরক্ষা",
+    "descEn": "Legal measures to safeguard constitutional rights.",
+    "descBn": "সাংবিধানিক অধিকার রক্ষার জন্য আইনি ব্যবস্থা।"
+  },
+  {
+    "id": "leg-11",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Government & Administrative Disputes",
+    "titleBn": "সরকারি ও প্রশাসনিক বিরোধ",
+    "descEn": "Resolution of disputes with public authorities and administrative bodies.",
+    "descBn": "প্রশাসনিক সংস্থা ও সরকারি কর্তৃপক্ষের সঙ্গে বিরোধ সমাধান।"
+  },
+  {
+    "id": "leg-12",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Family & Personal Dispute Litigation",
+    "titleBn": "পারিবারিক ও ব্যক্তিগত বিরোধ মামলা",
+    "descEn": "Legal support in domestic and personal matters.",
+    "descBn": "পারিবারিক ও ব্যক্তিগত বিষয়গুলিতে আইনি সহায়তা।"
+  },
+  {
+    "id": "leg-13",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Divorce & Maintenance Cases",
+    "titleBn": "তালাক ও ভরণপোষণ মামলা",
+    "descEn": "Representation in marital dissolution and financial support claims.",
+    "descBn": "বিবাহ বিচ্ছেদ ও আর্থিক সমর্থন সংক্রান্ত মামলা পরিচালনা।"
+  },
+  {
+    "id": "leg-14",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Custody of Children",
+    "titleBn": "শিশু হেফাজত",
+    "descEn": "Legal advocacy for child custody arrangements.",
+    "descBn": "শিশু হেফাজত ও অভিভাবক অধিকার সম্পর্কে আইনি সেবা।"
+  },
+  {
+    "id": "leg-15",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Family Settlement Cases",
+    "titleBn": "পারিবারিক আপস মামলা",
+    "descEn": "Negotiation and legal documentation for amicable settlements.",
+    "descBn": "পারস্পরিক সম্মতিতে পারিবারিক আপস ও আইনি নথি প্রস্তুতি।"
+  },
+  {
+    "id": "leg-16",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Case Filing & Documentation",
+    "titleBn": "মামলা দাখিল ও কাগজপত্র",
+    "descEn": "Proper preparation and submission of legal documents.",
+    "descBn": "আইনি নথি সঠিকভাবে প্রস্তুত ও দাখিল করা।"
+  },
+  {
+    "id": "leg-17",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Court Petition Drafting",
+    "titleBn": "কোর্ট পিটিশন খসড়া",
+    "descEn": "Professional drafting of petitions and pleadings.",
+    "descBn": "পিটিশন ও প্লিডিং পেশাদারভাবে খসড়া করা।"
+  },
+  {
+    "id": "leg-18",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Evidence & Document Management",
+    "titleBn": "প্রমাণ ও নথি পরিচালনা",
+    "descEn": "Organization and presentation of legal evidence.",
+    "descBn": "আইনি প্রমাণ সংগঠন ও উপস্থাপন।"
+  },
+  {
+    "id": "leg-19",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Cause List & Case Tracking",
+    "titleBn": "কজ লিস্ট ও কেস ট্র্যাকিং",
+    "descEn": "Monitoring court schedules and case progress.",
+    "descBn": "আদালতের সময়সূচি ও মামলার অগ্রগতি নজরদারি।"
+  },
+  {
+    "id": "leg-20",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Judgment & Decree Execution",
+    "titleBn": "রায় ও ডিক্রি বাস্তবায়ন",
+    "descEn": "Legal assistance in enforcing court decisions.",
+    "descBn": "আদালতের রায় বাস্তবায়নে আইনি সহায়তা।"
+  },
+  {
+    "id": "leg-21",
+    "category": "legal",
+    "filter": "adr",
+    "titleEn": "Arbitration Support",
+    "titleBn": "আর্ভিট্রেশন সহায়তা",
+    "descEn": "Resolution of disputes outside traditional court proceedings.",
+    "descBn": "আদালত ব্যতীত বিরোধের সালিশ ও নিষ্পত্তি।"
+  },
+  {
+    "id": "leg-22",
+    "category": "legal",
+    "filter": "adr",
+    "titleEn": "Mediation Services",
+    "titleBn": "মধ্যস্থতা সেবা",
+    "descEn": "Facilitating negotiated settlements between parties.",
+    "descBn": "পক্ষগুলোর মধ্যে সমঝোতা ও মধ্যস্থতা সহজ করা।"
+  },
+  {
+    "id": "leg-23",
+    "category": "legal",
+    "filter": "adr",
+    "titleEn": "Settlement Negotiation",
+    "titleBn": "সমঝোতা ও আলোচনায় সমাধান",
+    "descEn": "Professional negotiation for mutually acceptable solutions.",
+    "descBn": "উভয়পক্ষের জন্য গ্রহণযোগ্য সমাধান খোঁজার পেশাদারী আলোচনী।"
+  },
+  {
+    "id": "leg-24",
+    "category": "legal",
+    "filter": "adr",
+    "titleEn": "Dispute Resolution Advisory",
+    "titleBn": "বিরোধ নিরসন পরামর্শ",
+    "descEn": "Strategic guidance for resolving legal conflicts.",
+    "descBn": "আইনি বিরোধ নিরসনে কৌশলগত পরামর্শ।"
+  },
+  {
+    "id": "leg-25",
+    "category": "legal",
+    "filter": "appeal",
+    "titleEn": "Appeal Preparation",
+    "titleBn": "আপিল প্রস্তুতি",
+    "descEn": "Structuring and filing appeals against unfavorable judgments.",
+    "descBn": "অকাঙ্ক্ষিত রায়ের বিরুদ্ধে আপিল কিভাবে দাখিল করতে হবে তা প্রস্তুত করা।"
+  },
+  {
+    "id": "leg-26",
+    "category": "legal",
+    "filter": "appeal",
+    "titleEn": "Revision & Review Petition",
+    "titleBn": "রিভিশন ও রিভিউ পিটিশন",
+    "descEn": "Legal mechanisms for reconsideration of decisions.",
+    "descBn": "রায় পুনর্বিবেচনার আইনি পদ্ধতি।"
+  },
+  {
+    "id": "leg-27",
+    "category": "legal",
+    "filter": "appeal",
+    "titleEn": "High Court Litigation Support",
+    "titleBn": "উচ্চ আদালতে মামলা সমর্থন",
+    "descEn": "Representation in higher judiciary matters.",
+    "descBn": "উচ্চআদালতে মামলার প্রতিনিধিত্ব ও সহায়তা।"
+  },
+  {
+    "id": "leg-28",
+    "category": "legal",
+    "filter": "appeal",
+    "titleEn": "Legal Opinion & Strategy",
+    "titleBn": "আইনি মতামত ও কৌশল",
+    "descEn": "Professional guidance for case strategy and compliance.",
+    "descBn": "কেস কৌশল ও বিধি-নিয়ম মেনে চলার জন্য পেশাগত পরামর্শ।"
+  },
+  {
+    "id": "leg-29",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Affidavit & Declaration Services",
+    "titleBn": "হলফনামা ও ঘোষণাপত্র সেবা",
+    "descEn": "Drafting and legal execution of affidavits, name change declarations, and formal statements for official use.",
+    "descBn": "আইনি হলফনামা, এফিডেভিট ও বিভিন্ন ঘোষণাপত্র প্রস্তুত।"
+  },
+  {
+    "id": "leg-30",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Deed Preparation & Documentation",
+    "titleBn": "দলিল প্রস্তুত ও ডকুমেন্টেশন",
+    "descEn": "Professional drafting and legal compilation of property deeds, sales contracts, leases, and agreements.",
+    "descBn": "ভূমি বা সম্পত্তির সাফ-কবলা, বায়না ও চুক্তির দলিল পেশাদারী খসড়া।"
+  },
+  {
+    "id": "leg-31",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Deed Summary Preparation",
+    "titleBn": "দলিলের সারসংক্ষেপ প্রস্তুত",
+    "descEn": "Extracting abstract titles, covenants, ownership records, and key provisions from large registry deeds.",
+    "descBn": "রেজিস্ট্রি দলিল থেকে মালিকানার সংক্ষিপ্ত রেকর্ড ও সারসংক্ষেপ তৈরি।"
+  },
+  {
+    "id": "leg-32",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Legal Notice Drafting",
+    "titleBn": "লিগ্যাল নোটিশ ড্রাফটিং",
+    "descEn": "Drafting and sending formal legal notices/registry warnings to resolve disputes pre-litigation.",
+    "descBn": "আইনি বিরোধ প্রাক-মামলা মীমাংসার জন্য লিগ্যাল নোটিশ প্রস্তুত ও প্রেরণ।"
+  },
+  {
+    "id": "leg-33",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Notary Services",
+    "titleBn": "নোটারি পাবলিক সেবা",
+    "descEn": "Notarization and legal attestation of documents, affidavits, passports, and transcripts by licensed notaries.",
+    "descBn": "পাসপোর্ট, সনদ বা দলিলের নোটারি পাবলিক দ্বারা সত্যায়ন ও প্রত্যয়ন।"
+  },
+  {
+    "id": "leg-34",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Case Drafting",
+    "titleBn": "মামলা ড্রাফটিং ও আরজি লিখন",
+    "descEn": "Professional legal drafting of plaint (Arzi), written statements, applications, and court petitions.",
+    "descBn": "আদালতে দাখিলের জন্য আরজি, জবাব ও দরখাস্ত ড্রাফটিং।"
+  },
+  {
+    "id": "leg-35",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "NOC (No Objection Certificate)",
+    "titleBn": "অনাপত্তি সনদপত্র (NOC)",
+    "descEn": "Drafting and processing No Objection Certificates for property, partition, employment, or municipal approvals.",
+    "descBn": "সম্পত্তি বা বাটোয়ারার জন্য যৌথ অংশীদারদের অনাপত্তি সনদ প্রস্তুত।"
+  },
+  {
+    "id": "leg-36",
+    "category": "legal",
+    "filter": "appeal",
+    "titleEn": "High Court Permission",
+    "titleBn": "হাইকোর্ট পারমিশন",
+    "descEn": "Processing credentials and high court license permissions for lower-court advocates or constitutional representation.",
+    "descBn": "উচ্চ আদালতে ওকালতি বা শুনানির ফাইল প্রসেস ও পারমিশন।"
+  },
+  {
+    "id": "leg-37",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Court Hazira",
+    "titleBn": "আদালত হাজিরা",
+    "descEn": "Managing court appearance representation, schedule attendance tracking, and daily hazira submissions.",
+    "descBn": "আদালতে শুনানির দিন আইনজীবী হাজিরা ও মামলা ট্র্যাকিং।"
+  },
+  {
+    "id": "leg-38",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Translation Services",
+    "titleBn": "অনুবাদ সেবা",
+    "descEn": "Official and certified translation of academic transcripts, certificates, and business documentation.",
+    "descBn": "আইনি নথি ও সনদের নোটারি অনুমোদিত বাংলা/ইংরেজি অনুবাদ।"
+  },
+  {
+    "id": "leg-39",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Land Deed Translation",
+    "titleBn": "ভূমির দলিল অনুবাদ",
+    "descEn": "Accurate, legally compliant English/Bangla translation of registered land deeds, bayna contracts, and registry records.",
+    "descBn": "ভূমির রেজিস্ট্রি দলিল ও বায়া দলিলের সার্টিফাইড ইংরেজি অনুবাদ।"
+  },
+  {
+    "id": "leg-40",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Nikahnama Translation",
+    "titleBn": "নিকাহনামা অনুবাদ",
+    "descEn": "Official English translation and legal attestation of Islamic marriage contracts (Nikahnama) for visa purposes.",
+    "descBn": "মুসলিম নিকাহনামা বা বিবাহ রেজিস্ট্রির অফিসিয়াল ইংরেজি অনুবাদ।"
+  },
+  {
+    "id": "leg-41",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Name Declaration",
+    "titleBn": "নাম সংশোধনের ঘোষণা",
+    "descEn": "Preparing name corrections, dual-name declarations, and affidavits for passport or bank updates.",
+    "descBn": "পাসপোর্ট বা ব্যাংক রেকর্ডে নাম সংশোধনের এফিডেভিট ও বিজ্ঞপ্তি।"
+  },
+  {
+    "id": "leg-42",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Sponsorship Declaration",
+    "titleBn": "স্পন্সরশিপ ঘোষণাপত্র",
+    "descEn": "Legal drafting and attestation of sponsorship declarations and financial support undertakings for travel/visas.",
+    "descBn": "ভিসা আবেদনের জন্য ফিন্যান্সিয়াল সাপোর্ট ও স্পন্সরশিপ হলফনামা।"
+  },
+  {
+    "id": "leg-43",
+    "category": "legal",
+    "filter": "courtdoc",
+    "titleEn": "Relationship Declaration",
+    "titleBn": "পারিবারিক সম্পর্কের ঘোষণাপত্র",
+    "descEn": "Drafting legal declarations of kinship, marital status, or dependency for visa and estate settlement purposes.",
+    "descBn": "পারিবারিক সম্পর্কের স্বীকৃতি ও ওয়ারিশ ঘোষণাপত্র ড্রাফটিং।"
+  },
+  {
+    "id": "leg-44",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Professional Fees",
+    "titleBn": "পেশাদার পরামর্শ ফি",
+    "descEn": "General advisory, contract review, or specialized consultation hourly and retainer fee packages.",
+    "descBn": "ব্যবসা ও কর্পোরেট বিষয়ে পেশাদার পরামর্শ ও লিগ্যাল ফি।"
+  },
+  {
+    "id": "leg-45",
+    "category": "legal",
+    "filter": "legal",
+    "titleEn": "Legal Fees",
+    "titleBn": "আইনি ফি (মামলা সংক্রান্ত)",
+    "descEn": "Hourly rates and case-specific retainer services for litigation, legal opinions, and court representations.",
+    "descBn": "দেওয়ানি ও ফৌজদারি মামলার কোট রিপ্রেজেন্টেশন ও ওকালতনামা ফি।"
+  },
+  {
+    "id": "tax-1",
+    "category": "tax",
+    "filter": "return",
+    "titleEn": "Individual Income Tax Return Submission",
+    "titleBn": "ব্যক্তিগত আয়কর রিটার্ন দাখিল",
+    "descEn": "Accurate return preparation for individuals – salary, business & capital gains.",
+    "descBn": "ব্যক্তিদের জন্য নির্ভুল কর রিটার্ন প্রস্তুতি – বেতন, ব্যবসা ও মূলধনী লাভ।"
+  },
+  {
+    "id": "tax-2",
+    "category": "tax",
+    "filter": "return",
+    "titleEn": "Corporate Tax Return Submission",
+    "titleBn": "কর্পোরেট আয়কর রিটার্ন দাখিল",
+    "descEn": "Corporate income computation & director‑approved filing.",
+    "descBn": "কর্পোরেট আয় নির্ণয় ও পরিচালক অনুমোদিত দাখিল।"
+  },
+  {
+    "id": "tax-3",
+    "category": "tax",
+    "filter": "return",
+    "titleEn": "Partnership Firm Return",
+    "titleBn": "অংশীদারি ফার্ম রিটার্ন",
+    "descEn": "Profit‑sharing & capital reconciliation for firms.",
+    "descBn": "অংশীদারি ফার্মের জন্য মুনাফা বণ্টন ও মূলধন পুনর্মিলন।"
+  },
+  {
+    "id": "tax-4",
+    "category": "tax",
+    "filter": "return",
+    "titleEn": "NGO Tax Return Submission",
+    "titleBn": "এনজিও কর রিটার্ন দাখিল",
+    "descEn": "Non‑profit income reporting with exemption compliance.",
+    "descBn": "অলাভজনক আয় রিপোর্টিং ও ছাড় সংক্রান্ত নিয়মনীতি।"
+  },
+  {
+    "id": "tax-5",
+    "category": "tax",
+    "filter": "registration",
+    "titleEn": "E-TIN Registration",
+    "titleBn": "ই-টিআইএন নিবন্ধন",
+    "descEn": "New e‑TIN application with fast online processing.",
+    "descBn": "দ্রুত অনলাইন প্রক্রিয়ায় নতুন ই-টিআইএন আবেদন।"
+  },
+  {
+    "id": "tax-6",
+    "category": "tax",
+    "filter": "registration",
+    "titleEn": "TIN Correction / Update",
+    "titleBn": "টিআইএন সংশোধন / হালনাগাদ",
+    "descEn": "Name, address & data update with document handling.",
+    "descBn": "নাম, ঠিকানা ও তথ্য হালনাগাদ, দলিল ব্যবস্থাপনা।"
+  },
+  {
+    "id": "tax-7",
+    "category": "tax",
+    "filter": "registration",
+    "titleEn": "Tax Certificate Withdrawal",
+    "titleBn": "কর পরিশোধ সনদ উত্তোলন",
+    "descEn": "Preparation & authority coordination for clearance.",
+    "descBn": "ছাড়পত্রের জন্য প্রস্তুতি ও কর্তৃপক্ষের সাথে সমন্বয়।"
+  },
+  {
+    "id": "tax-8",
+    "category": "tax",
+    "filter": "withholding",
+    "titleEn": "Withholding Tax (TDS) Management",
+    "titleBn": "উৎসে কর ব্যবস্থাপনা",
+    "descEn": "End‑to‑end TDS calculation, challan & return.",
+    "descBn": "উৎসে কর গণনা, চালান ও রিটার্ন।"
+  },
+  {
+    "id": "tax-9",
+    "category": "tax",
+    "filter": "withholding",
+    "titleEn": "Advance Income Tax (AIT) Advisory",
+    "titleBn": "অগ্রিম আয়কর পরামর্শ",
+    "descEn": "Strategic advance tax planning & instalment guidance.",
+    "descBn": "কৌশলগত অগ্রিম কর পরিকল্পনা ও কিস্তি নির্দেশিকা।"
+  },
+  {
+    "id": "tax-10",
+    "category": "tax",
+    "filter": "withholding",
+    "titleEn": "Minimum Tax Calculation",
+    "titleBn": "সর্বনিম্ন কর গণনা",
+    "descEn": "Turnover‑based minimum tax assessment.",
+    "descBn": "টার্নওভার ভিত্তিক সর্বনিম্ন কর নির্ধারণ।"
+  },
+  {
+    "id": "tax-11",
+    "category": "tax",
+    "filter": "planning",
+    "titleEn": "Legal Tax Minimization Strategy",
+    "titleBn": "আইনি কর হ্রাস কৌশল",
+    "descEn": "Fully legal structure to optimise liabilities.",
+    "descBn": "সম্পূর্ণ আইনি কাঠামোয় দায় হ্রাস।"
+  },
+  {
+    "id": "tax-12",
+    "category": "tax",
+    "filter": "planning",
+    "titleEn": "Investment Tax Rebate Planning",
+    "titleBn": "বিনিয়োগ কর ছাড় পরিকল্পনা",
+    "descEn": "Maximise rebate through eligible investments.",
+    "descBn": "যোগ্য বিনিয়োগের মাধ্যমে সর্বোচ্চ কর ছাড়।"
+  },
+  {
+    "id": "tax-13",
+    "category": "tax",
+    "filter": "withholding",
+    "titleEn": "Statement of Assets & Liabilities",
+    "titleBn": "সম্পদ ও দায়ের বিবরণী",
+    "descEn": "Accurate wealth statement preparation as per IT-10B.",
+    "descBn": "আইটি-১০বি অনুযায়ী সঠিক সম্পদ বিবরণী প্রস্তুতি।"
+  },
+  {
+    "id": "tax-14",
+    "category": "tax",
+    "filter": "assessment",
+    "titleEn": "Tax Assessment & Hearing Support",
+    "titleBn": "কর নির্ধারণ ও শুনানি সহায়তা",
+    "descEn": "Representation before tax authorities & DCT.",
+    "descBn": "কর কর্তৃপক্ষ ও ডিসিটিতে প্রতিনিধিত্ব।"
+  },
+  {
+    "id": "tax-15",
+    "category": "tax",
+    "filter": "assessment",
+    "titleEn": "Transfer Pricing Advisory",
+    "titleBn": "ট্রান্সফার প্রাইসিং পরামর্শ",
+    "descEn": "Arm's length analysis & cross‑border compliance.",
+    "descBn": "স্বাধীন পক্ষের বিশ্লেষণ ও আন্তঃসীমান্ত সম্মতি।"
+  },
+  {
+    "id": "tax-16",
+    "category": "tax",
+    "filter": "assessment",
+    "titleEn": "Tax Audit Support",
+    "titleBn": "কর নিরীক্ষা সহায়তা",
+    "descEn": "Complete assistance during tax audit proceedings.",
+    "descBn": "কর নিরীক্ষা চলাকালীন সম্পূর্ণ সহায়তা।"
+  },
+  {
+    "id": "tax-17",
+    "category": "tax",
+    "filter": "assessment",
+    "titleEn": "Capital Gain Tax Advisory",
+    "titleBn": "মূলধনী লাভ কর পরামর্শ",
+    "descEn": "Gain computation & property transaction review.",
+    "descBn": "লাভ গণনা ও সম্পত্তি লেনদেন পর্যালোচনা।"
+  },
+  {
+    "id": "tax-18",
+    "category": "tax",
+    "filter": "assessment",
+    "titleEn": "Tax Refund Processing",
+    "titleBn": "কর ফেরত প্রক্রিয়اکরণ",
+    "descEn": "Hassle‑free refund claim & follow‑up.",
+    "descBn": "ঝামেলামুক্ত কর ফেরত দাবি ও অনুসরণ।"
+  },
+  {
+    "id": "tax-19",
+    "category": "tax",
+    "filter": "assessment",
+    "titleEn": "Tax Health Check",
+    "titleBn": "কর স্বাস্থ্য পরীক্ষা",
+    "descEn": "Comprehensive tax risk assessment.",
+    "descBn": "ব্যাপক কর ঝুঁকি মূল্যায়ন।"
+  },
+  {
+    "id": "tax-20",
+    "category": "tax",
+    "filter": "return",
+    "titleEn": "Foundation Tax Return Submission",
+    "titleBn": "ফাউন্ডেশন কর রিটার্ন দাখিল",
+    "descEn": "We file tax returns for foundations, complying with tax exemptions, audit requirements, and statutory filings.",
+    "descBn": "ফাউন্ডেশনের কর রিটার্ন প্রস্তুত ও দাখিল, কর অব্যাহতি ও নিরীক্ষা বিধি পরিপালন।"
+  },
+  {
+    "id": "tax-21",
+    "category": "tax",
+    "filter": "return",
+    "titleEn": "Withholding Tax Return Submission",
+    "titleBn": "উৎস কর রিটার্ন দাখিল",
+    "descEn": "Preparation and submission of periodic withholding tax (TDS) returns under NBR guidelines, ensuring compliance.",
+    "descBn": "এনবিআর বিধি অনুযায়ী নির্দিষ্ট সময়ের উৎসে কর (টিডিএস) রিটার্ন প্রস্তুত ও দাখিল।"
+  },
+  {
+    "id": "tax-22",
+    "category": "tax",
+    "filter": "return",
+    "titleEn": "Tax Payment with Return Filing",
+    "titleBn": "রিটার্ন ফাইলিংয়ের সাথে কর পরিশোধ",
+    "descEn": "Assistance in computing final tax liability, processing tax payments via e-payment/challan, and submitting return.",
+    "descBn": "ই-চালানের মাধ্যমে কর পরিশোধ প্রসেসিং ও চূড়ান্ত রিটার্ন দাখিল সম্পাদন।"
+  },
+  {
+    "id": "tax-23",
+    "category": "tax",
+    "filter": "planning",
+    "titleEn": "Tax Advisory Services",
+    "titleBn": "ট্যাক্স অ্যাডভাইজরি সার্ভিস",
+    "descEn": "Professional tax planning, compliance audits, structuring opinions, and strategic advisory to minimize legal tax risks.",
+    "descBn": "পেশাদার কর পরিকল্পনা, কর কাঠামো বিন্যাস ও আইনি কর ঝুঁকি হ্রাস পরামর্শ।"
+  },
+  {
+    "id": "tax-24",
+    "category": "tax",
+    "filter": "assessment",
+    "titleEn": "Previous Tax Due Processing",
+    "titleBn": "পূর্ববর্তী বকেয়া কর নিষ্পত্তি",
+    "descEn": "Resolving outstanding tax liabilities, processing delayed returns, and handling penalty computations with the tax office.",
+    "descBn": "পূর্ববর্তী বকেয়া করের দায় নিষ্পত্তি এবং বিলম্বিত রিটার্ন দাখিল প্রসেসিং।"
+  },
+  {
+    "id": "tax-25",
+    "category": "tax",
+    "filter": "assessment",
+    "titleEn": "Withdrawal of Individual Tax Return",
+    "titleBn": "ব্যক্তিগত কর রিটার্ন প্রত্যাহার",
+    "descEn": "Processing applications for correction, amendment, or official withdrawal of submitted individual tax returns.",
+    "descBn": "দাখিলকৃত কর রিটার্ন সংশোধন বা প্রত্যাহারের আবেদন নিষ্পত্তি।"
+  },
+  {
+    "id": "tax-26",
+    "category": "tax",
+    "filter": "registration",
+    "titleEn": "E-TIN Recovery",
+    "titleBn": "ই-টিআইএন পুনরুদ্ধার",
+    "descEn": "Retrieving lost or forgotten Tax Identification Numbers (e-TIN) and updating registered credentials on the NBR portal.",
+    "descBn": "অনলাইনে হারিয়ে যাওয়া বা ভুলে যাওয়া কর সনাক্তকরণ নম্বর (ই-টিআইএন) পুনরুদ্ধার।"
+  },
+  {
+    "id": "tax-27",
+    "category": "tax",
+    "filter": "registration",
+    "titleEn": "Partnership Firm TIN Registration",
+    "titleBn": "অংশীদারি ফার্মের টিআইএন নিবন্ধন",
+    "descEn": "Applying for and obtaining the 12-digit Tax Identification Number (e-TIN) for registered partnership firms.",
+    "descBn": "অংশীদারি ফার্মের জন্য নতুন ১২-ডিজিটের কর সনাক্তকরণ নম্বর (ই-টিআইএন) সংগ্রহ।"
+  },
+  {
+    "id": "tax-28",
+    "category": "tax",
+    "filter": "registration",
+    "titleEn": "Company TIN Registration",
+    "titleBn": "কোম্পানির টিআইএন নিবন্ধন",
+    "descEn": "Obtaining corporate e-TIN for newly incorporated private limited or public companies from NBR.",
+    "descBn": "নতুন নিবন্ধিত প্রাইভেট বা পাবলিক লিমিটেড কোম্পানির জন্য কর্পোরেট ই-টিআইএন সংগ্রহ।"
+  },
+  {
+    "id": "tax-29",
+    "category": "tax",
+    "filter": "assessment",
+    "titleEn": "Certified Copy of Tax File",
+    "titleBn": "কর ফাইলের সার্টিফাইড কপি উত্তোলন",
+    "descEn": "Applying for and obtaining certified copies of submitted tax returns and files.",
+    "descBn": "ট্যাক্স অফিস থেকে দাখিলকৃত আয়কর ফাইলের সার্টিফাইড কপি উত্তোলনের আবেদন।"
+  },
+  {
+    "id": "vat-1",
+    "category": "vat",
+    "filter": "registration",
+    "titleEn": "Company BIN Registration",
+    "titleBn": "কোম্পানি ভ্যাট বিন নিবন্ধন",
+    "descEn": "Complete BIN registration with VAT enlistment support.",
+    "descBn": "সম্পূর্ণ বিন নিবন্ধন ও ভ্যাট তালিকাভুক্তি সহায়তা।"
+  },
+  {
+    "id": "vat-4",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Monthly VAT Return Submission",
+    "titleBn": "মাসিক ভ্যাট রিটার্ন দাখিল",
+    "descEn": "Accurate monthly VAT calculation and timely filing.",
+    "descBn": "সঠিক মাসিক ভ্যাট গণনা ও সময়মত দাখিল।"
+  },
+  {
+    "id": "vat-8",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 9.1 Return",
+    "titleBn": "মুশক ৯.১ রিটার্ন",
+    "descEn": "Monthly return preparation and online submission.",
+    "descBn": "মাসিক রিটার্ন প্রস্তুতি ও অনলাইন জমা।"
+  },
+  {
+    "id": "vat-9",
+    "category": "vat",
+    "filter": "withholding",
+    "titleEn": "VAT Deduction at Source (VDS)",
+    "titleBn": "উৎসে ভ্যাট কর্তন (ভিডিএস)",
+    "descEn": "Professional management of VAT deduction obligations.",
+    "descBn": "উৎসে ভ্যাট কর্তন বাধ্যবাধকতার পেশাদার ব্যবস্থাপনা।"
+  },
+  {
+    "id": "vat-11",
+    "category": "vat",
+    "filter": "withholding",
+    "titleEn": "Input Tax Credit (ITC) Calculation",
+    "titleBn": "ইনপুট ট্যাক্স ক্রেডিট (আইটিসি) গণনা",
+    "descEn": "Eligibility review, credit calculation and documentation.",
+    "descBn": "যোগ্যতা পর্যালোচনা, ক্রেডিট গণনা ও ডকুমেন্টেশন।"
+  },
+  {
+    "id": "vat-12",
+    "category": "vat",
+    "filter": "advisory",
+    "titleEn": "Industry-wise VAT Planning",
+    "titleBn": "শিল্প-ভিত্তিক ভ্যাট পরিকল্পনা",
+    "descEn": "Sector-based strategic VAT structuring.",
+    "descBn": "খাত-ভিত্তিক কৌশলগত ভ্যাট কাঠামো।"
+  },
+  {
+    "id": "vat-13",
+    "category": "vat",
+    "filter": "audit",
+    "titleEn": "VAT Audit Support",
+    "titleBn": "ভ্যাট নিরীক্ষা সহায়তা",
+    "descEn": "Complete representation during VAT audit proceedings.",
+    "descBn": "ভ্যাট নিরীক্ষা চলাকালীন সম্পূর্ণ প্রতিনিধিত্ব।"
+  },
+  {
+    "id": "vat-14",
+    "category": "vat",
+    "filter": "audit",
+    "titleEn": "VAT Refund & Adjustment",
+    "titleBn": "ভ্যাট ফেরত ও সমন্বয়",
+    "descEn": "Smooth refund claim and adjustment processing.",
+    "descBn": "সুবিধাজনক ফেরত দাবি ও সমন্বয় প্রক্রিয়াকরণ।"
+  },
+  {
+    "id": "vat-17",
+    "category": "vat",
+    "filter": "advisory",
+    "titleEn": "Import VAT & Customs Advisory",
+    "titleBn": "আমদানি শুল্ক ও ভ্যাট পরামর্শ",
+    "descEn": "Expert guidance on import VAT and customs compliance.",
+    "descBn": "আমদানি ভ্যাট ও কাস্টমস সম্মতিতে বিশেষজ্ঞ নির্দেশনা।"
+  },
+  {
+    "id": "vat-18",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 4.3 – Declaration of Input-Output Coefficient",
+    "titleBn": "মুশক ৪.৩ – ইনপুট-আউটপুট সহগ ঘোষণা",
+    "descEn": "Assisting in preparing and submitting statutory coefficient declarations.",
+    "descBn": "সংবিধিবদ্ধ ইনপুট-আউটপুট সহগ ঘোষণা প্রস্তুত ও জমা দিতে সহায়তা।"
+  },
+  {
+    "id": "vat-19",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 4.4 – Application for Disposal of Unused or Unusable Input",
+    "titleBn": "মুশক ৪.৪ – অব্যবহৃত বা অনুপযোগী উপকরণ নিষ্পত্তির আবেদন",
+    "descEn": "Guidance on disposing obsolete or unused input materials legally.",
+    "descBn": "অব্যবহৃত বা অনুপযোগী উপকরণ আইনানুগভাবে নিষ্পত্তির আবেদন।"
+  },
+  {
+    "id": "vat-20",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 4.5 – Application for Disposal of Goods Damaged or Destroyed by Accident",
+    "titleBn": "মুশক ৪.৫ – দুর্ঘটনায় ক্ষতিগ্রস্ত পণ্যের নিষ্পত্তির আবেদন",
+    "descEn": "Documenting and getting approvals for damaged or destroyed inventory.",
+    "descBn": "দুর্ঘটনায় ক্ষতিগ্রস্ত বা ধ্বংসপ্রাপ্ত পণ্যের নিষ্পত্তির আবেদন প্রস্তুত।"
+  },
+  {
+    "id": "vat-21",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 6.1 – Purchase Account Register",
+    "titleBn": "মুশক ৬.১ – ক্রয় হিসাব পুস্তক",
+    "descEn": "Maintaining statutory accounts of all domestic and import purchases.",
+    "descBn": "সকল ক্রয় হিসাবের সংবিধিবদ্ধ রেজিস্টার তৈরি ও সংরক্ষণ।"
+  },
+  {
+    "id": "vat-22",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 6.2 – Sales Account Register",
+    "titleBn": "মুশক ৬.২ – বিক্রয় হিসাব পুস্তক",
+    "descEn": "Statutory record-keeping of all sales value and output tax.",
+    "descBn": "বিক্রয় মূল্য ও আউটপুট ভ্যাটের সংবিধিবদ্ধ রেজিস্টার সংরক্ষণ।"
+  },
+  {
+    "id": "vat-23",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 6.2.1 – Purchase-Sales Account Register",
+    "titleBn": "মুশক ৬.২.১ – ক্রয়-বিক্রয় হিসাব পুস্তক",
+    "descEn": "Consolidated transaction record for combined purchase and sales.",
+    "descBn": "ক্রয় ও বিক্রয়ের জন্য সমন্বিত হিসাব পুস্তক বা রেজিস্টার।"
+  },
+  {
+    "id": "vat-24",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 6.3 – Tax Invoice",
+    "titleBn": "মুশক ৬.৩ – কর চালানপত্র",
+    "descEn": "Guidelines and format compliance for issuing standard tax invoices.",
+    "descBn": "মানসম্মত কর চালানপত্র জারির নির্দেশিকা ও কমপ্লায়েন্স।"
+  },
+  {
+    "id": "vat-25",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 6.4 – Invoice for Contractual Manufacturing",
+    "titleBn": "মুশক ৬.৪ – চুক্তিভিত্তিক উৎপাদন চালানপত্র",
+    "descEn": "Documentation and invoices for contract-based manufacturing processes.",
+    "descBn": "চুক্তিভিত্তিক উৎপাদনের চালানপত্র প্রস্তুত ও আইনি পরামর্শ।"
+  },
+  {
+    "id": "vat-26",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 6.5 – Invoice for Transfer of Goods for Entity with Central Registration",
+    "titleBn": "মুশক ৬.৫ – কেন্দ্রীয় নিবন্ধিত প্রতিষ্ঠানের পণ্য স্থানান্তর চালানপত্র",
+    "descEn": "Tracking and invoicing internal goods transfers between branches.",
+    "descBn": "শাখা বা ইউনিটের মধ্যে পণ্য স্থানান্তরের চালানপত্র ও রেকর্ড।"
+  },
+  {
+    "id": "vat-27",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 6.6 – Withholding VAT Certificate (VDS Certificate)",
+    "titleBn": "মুশক ৬.৬ – উৎসে কর কর্তন সনদপত্র",
+    "descEn": "Obtaining and documenting VAT deduction at source certificates.",
+    "descBn": "উৎস কর্তন সনদপত্র (ভিডিএস) সংগ্রহ ও ডকুমেন্টেশন।"
+  },
+  {
+    "id": "vat-28",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 6.7 – Credit Note",
+    "titleBn": "মুশক ৬.৭ – ক্রেডিট নোট",
+    "descEn": "Adjusting VAT liability for returned goods or sales revisions.",
+    "descBn": "পণ্য ফেরত বা বিক্রয় মূল্যের সমন্বয় সাধনে ক্রেডিট নোট জারিকরণ।"
+  },
+  {
+    "id": "vat-29",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 6.8 – Debit Note",
+    "titleBn": "মুশক ৬.৮ – ডেবিট নোট",
+    "descEn": "Accounting adjustments for increased supply value or price revisions.",
+    "descBn": "সরবরাহ মূল্য বৃদ্ধির ক্ষেত্রে ডেবিট নোট জারিকরণ ও সমন্বয়।"
+  },
+  {
+    "id": "vat-30",
+    "category": "vat",
+    "filter": "return",
+    "titleEn": "Mushak 6.9 – Turnover Tax Invoice",
+    "titleBn": "মুশক ৬.৯ – টার্নওভার কর চালানপত্র",
+    "descEn": "Invoicing and compliance support for turnover tax registered entities.",
+    "descBn": "টার্নওভার কর তালিকাভুক্ত প্রতিষ্ঠানের চালানপত্র ও কর সেবা।"
+  },
+  {
+    "id": "vat-31",
+    "category": "vat",
+    "filter": "registration",
+    "titleEn": "Proprietorship BIN Registration",
+    "titleBn": "প্রোপাইটরশিপ ভ্যাট বিন নিবন্ধন",
+    "descEn": "Obtaining 13-digit Business Identification Number (VAT BIN) for sole proprietorships under the VAT Act 2012.",
+    "descBn": "ভ্যাট আইন অনুযায়ী একক মালিকানা প্রতিষ্ঠানের জন্য ভ্যাট বিন নিবন্ধন।"
+  },
+  {
+    "id": "vat-32",
+    "category": "vat",
+    "filter": "registration",
+    "titleEn": "Partnership BIN Registration",
+    "titleBn": "অংশীদারি ফার্মের বিন নিবন্ধন",
+    "descEn": "Obtaining corporate Business Identification Number (VAT BIN) for partnership firms from the NBR VAT system.",
+    "descBn": "অংশীদারি দলিলের ভিত্তিতে অংশীদারি প্রতিষ্ঠানের জন্য ভ্যাট বিন নিবন্ধন।"
+  },
+  {
+    "id": "vat-33",
+    "category": "vat",
+    "filter": "registration",
+    "titleEn": "BIN Correction",
+    "titleBn": "ভ্যাট বিন সংশোধন",
+    "descEn": "Correcting errors in business name, address, or details in the online 13-digit VAT BIN profile.",
+    "descBn": "অনলাইন ভ্যাট পোর্টালে প্রতিষ্ঠানের নাম, ঠিকানা বা অন্যান্য ভুল সংশোধন।"
+  },
+  {
+    "id": "vat-34",
+    "category": "vat",
+    "filter": "registration",
+    "titleEn": "Category Correction (BIN)",
+    "titleBn": "ভ্যাট বিন ক্যাটাগরি সংশোধন",
+    "descEn": "Modifying or correcting the registered service/manufacturing category in the NBR VAT registration profile.",
+    "descBn": "ভ্যাট বিন প্রোফাইলে নিবন্ধিত ব্যবসায়িক বা উৎপাদন ক্যাটাগরি সংশোধন।"
+  },
+  {
+    "id": "vat-35",
+    "category": "vat",
+    "filter": "registration",
+    "titleEn": "BIN Number Connect to C&F Agent",
+    "titleBn": "সিঅ্যান্ডএফ এজেন্টের সাথে বিন লিঙ্ককরণ",
+    "descEn": "Connecting the 13-digit VAT BIN with the ASYCUDA World system for customs clearance.",
+    "descBn": "আমদানি-রপ্তানি কাস্টমস ছাড়করণের জন্য অ্যাসাইকুডা ওয়ার্ল্ড সিস্টেমে বিন লিঙ্ক করা।"
+  },
+  {
+    "id": "vat-36",
+    "category": "vat",
+    "filter": "withholding",
+    "titleEn": "Business Transfer Compliance (VAT Laws)",
+    "titleBn": "ব্যবসা হস্তান্তর ভ্যাট কমপ্লায়েন্স",
+    "descEn": "Ensuring VAT liability declarations, transfer of VAT BIN, and compliance with NBR rules during business acquisition.",
+    "descBn": "ব্যবসা হস্তান্তরের সময় ভ্যাট দায় ঘোষণা ও এনবিআর বিধিমালা পরিপালন।"
+  },
+  {
+    "id": "corp-1",
+    "category": "corporate",
+    "filter": "secretarial",
+    "titleEn": "Board Meeting & AGM Documentation",
+    "titleBn": "বোর্ড সভা ও বার্ষিক সাধারণ সভা ডকুমেন্টেশন",
+    "descEn": "Complete preparation of board and AGM agendas and statutory records.",
+    "descBn": "বোর্ড ও বার্ষিক সাধারণ সভার এজেন্ডা এবং সংবিধিবদ্ধ রেকর্ড সম্পূর্ণ প্রস্তুতি।"
+  },
+  {
+    "id": "corp-2",
+    "category": "corporate",
+    "filter": "secretarial",
+    "titleEn": "Minutes Preparation & Resolution Drafting",
+    "titleBn": "মিনিট প্রস্তুতি ও রেজুলেশন খসড়া",
+    "descEn": "Professional drafting of board resolutions and meeting minutes.",
+    "descBn": "বোর্ড রেজুলেশন ও সভার কার্যবিবরণীর পেশাদার খসড়া।"
+  },
+  {
+    "id": "corp-3",
+    "category": "corporate",
+    "filter": "secretarial",
+    "titleEn": "Share Register Maintenance",
+    "titleBn": "শেয়ার রেজিস্টার রক্ষণাবেক্ষণ",
+    "descEn": "Accurate and updated shareholder records and transfer tracking.",
+    "descBn": "সঠিক ও হালনাগাদ শেয়ারহোল্ডার রেকর্ড এবং হস্তান্তর ট্র্যাকিং।"
+  },
+  {
+    "id": "corp-4",
+    "category": "corporate",
+    "filter": "secretarial",
+    "titleEn": "Statutory Register Maintenance",
+    "titleBn": "সংবিধিবদ্ধ রেজিস্টার রক্ষণাবেক্ষণ",
+    "descEn": "Timely updates of all mandatory registers as per company law.",
+    "descBn": "কোম্পানি আইন অনুযায়ী সমস্ত বাধ্যতামূলক রেজিস্টারের সময়োপযোগী হালনাগাদ।"
+  },
+  {
+    "id": "corp-5",
+    "category": "corporate",
+    "filter": "secretarial",
+    "titleEn": "Corporate Record Keeping",
+    "titleBn": "কর্পোরেট রেকর্ড সংরক্ষণ",
+    "descEn": "Secure archiving and organized document system for long-term compliance.",
+    "descBn": "দীর্ঘমেয়াদী সম্মতির জন্য নিরাপদ সংরক্ষণ এবং সংগঠিত নথি ব্যবস্থা।"
+  },
+  {
+    "id": "corp-6",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "RJSC Annual Return Filing",
+    "titleBn": "আরজেএসসি বার্ষিক রিটার্ন দাখিল",
+    "descEn": "Preparation and submission of annual return to RJSC within deadline.",
+    "descBn": "আরজেএসসি-তে বার্ষিক রিটার্ন প্রস্তুত ও সময়মত দাখিল।"
+  },
+  {
+    "id": "corp-7",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Appointment of Director (RJSC)",
+    "titleBn": "পরিচালক নিয়োগ (আরজেএসসি)",
+    "descEn": "Complete documentation and filing for director changes.",
+    "descBn": "পরিচালক পরিবর্তনের জন্য সম্পূর্ণ ডকুমেন্টেশন এবং দাখিল।"
+  },
+  {
+    "id": "corp-8",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Share Transfer & Allotment",
+    "titleBn": "শেয়ার হস্তান্তর ও বরাদ্দ",
+    "descEn": "Legal processing of share transfers and allotment returns.",
+    "descBn": "শেয়ার হস্তান্তর এবং বরাদ্দ রিটার্নের আইনি প্রক্রিয়াকরণ।"
+  },
+  {
+    "id": "corp-9",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Increase of Authorized Capital (RJSC)",
+    "titleBn": "অনুমোদিত মূলধন বৃদ্ধি (আরজেএসসি)",
+    "descEn": "Capital restructuring and RJSC approval support.",
+    "descBn": "মূলধন পুনর্গঠন এবং আরজেএসসি অনুমোদন সহায়তা।"
+  },
+  {
+    "id": "corp-10",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Company Name Change",
+    "titleBn": "কোম্পানির নাম পরিবর্তন",
+    "descEn": "Name clearance, resolution, and registry filing for name change.",
+    "descBn": "নাম পরিবর্তনের জন্য নাম ছাড়পত্র, রেজুলেশন এবং রেজিস্ট্রি দাখিল।"
+  },
+  {
+    "id": "corp-11",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Memorandum & Articles Amendment",
+    "titleBn": "মেমোরেন্ডাম ও আর্টিকেলস সংশোধন",
+    "descEn": "Revision of MOA & AOA with special resolution and filing.",
+    "descBn": "বিশেষ রেজুলেশনসহ এমওএ ও এওএ সংশোধন এবং দাখিল।"
+  },
+  {
+    "id": "corp-12",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Winding Up of Company (RJSC)",
+    "titleBn": "কোম্পানি অবসান / বন্ধ (আরজেএসসি)",
+    "descEn": "Guidance and documentation for company closure.",
+    "descBn": "কোম্পানি বন্ধের জন্য নির্দেশনা ও ডকুমেন্টেশন।"
+  },
+  {
+    "id": "corp-13",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Business Structure Advisory",
+    "titleBn": "ব্যবাসায়িক কাঠামো পরামর্শ",
+    "descEn": "Expert advice on choosing the optimal business legal structure.",
+    "descBn": "সর্বোত্তম ব্যবসায়িক আইনি কাঠামো বেছে নেওয়ার বিষয়ে বিশেষজ্ঞ পরামর্শ।"
+  },
+  {
+    "id": "corp-14",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "RJSC Company Registration (Private Limited)",
+    "titleBn": "আরজেএসসি কোম্পানি নিবন্ধন (প্রাইভেট লিমিটেড)",
+    "descEn": "End‑to‑end support for registering a new private or public company.",
+    "descBn": "নতুন প্রাইভেট বা পাবলিক কোম্পানি নিবন্ধনের জন্য সম্পূর্ণ সহায়তা।"
+  },
+  {
+    "id": "corp-15",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Partnership Firm Registration (RJSC)",
+    "titleBn": "অংশীদারি ফার্ম নিবন্ধন (আরজেএসসি)",
+    "descEn": "Registration of partnership deeds and RJSC enlistment.",
+    "descBn": "অংশীদারি দলিল নিবন্ধন এবং আরজেএসসি তালিকাভুক্তি।"
+  },
+  {
+    "id": "corp-16",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Joint Venture (JV) Formation",
+    "titleBn": "যৌথ উদ্যোগ (জেভি) গঠন",
+    "descEn": "Legal and structural support for joint venture agreements.",
+    "descBn": "যৌথ উদ্যোগ চুক্তির জন্য আইনি ও কাঠামোগত সহায়তা।"
+  },
+  {
+    "id": "corp-17",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Foreign Company Branch Office",
+    "titleBn": "বিদেশি কোম্পানি শাখা অফিস",
+    "descEn": "Registration of branch or liaison offices for foreign entities.",
+    "descBn": "বিদেশি প্রতিষ্ঠানের জন্য শাখা বা লিয়াজোঁ অফিস নিবন্ধন।"
+  },
+  {
+    "id": "corp-18",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Foundation Incorporation By RJSC",
+    "titleBn": "ফাউন্ডেশন নিবন্ধন (আরজেএসসি)",
+    "descEn": "End-to-end registration of foundations, including MoA/AoA preparation, name clearance, and RJSC registration.",
+    "descBn": "আরজেএসসি থেকে মেমোরেন্ডাম ও আর্টিকেলস প্রস্তুতসহ ফাউন্ডেশন নিবন্ধন।"
+  },
+  {
+    "id": "corp-19",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "NGO Registration by RJSC",
+    "titleBn": "এনজিও নিবন্ধন (আরজেএসসি)",
+    "descEn": "Registration of Non-Governmental Organizations under the societies/companies framework of RJSC, ensuring compliance.",
+    "descBn": "আরজেএসসি-এর অধীনে বেসরকারি সংস্থা (এনজিও) নিবন্ধন ও অনুমোদন।"
+  },
+  {
+    "id": "corp-20",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Digital Business Identification (DBID) Registration",
+    "titleBn": "ডিজিটাল বিজনেস আইডি (DBID) নিবন্ধন",
+    "descEn": "Obtaining DBID registration from the Ministry of Commerce for e-commerce, f-commerce, and digital business entities.",
+    "descBn": "অনলাইন ও ই-কমার্স ব্যবসার জন্য বাণিজ্য মন্ত্রণালয় থেকে ডিবিআইডি নিবন্ধন।"
+  },
+  {
+    "id": "corp-21",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "RJSC Company Registration (OPC)",
+    "titleBn": "আরজেএসসি কোম্পানি নিবন্ধন (ওপিসি)",
+    "descEn": "Full registration of One Person Companies (OPC) at RJSC, including MOA/AOA drafting and certificate collection.",
+    "descBn": "আরজেএসসি-তে এক ব্যক্তি কোম্পানি (ওপিসি) নিবন্ধন ও ইনকর্পোরেশন।"
+  },
+  {
+    "id": "corp-22",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "RJSC Company Registration (Foreign Shareholder)",
+    "titleBn": "আরজেএসসি কোম্পানি নিবন্ধন (বিদেশি অংশীদার)",
+    "descEn": "Incorporating private limited companies with foreign equity ownership, branch capital controls, and BIDA liaison support.",
+    "descBn": "বিদেশি শেয়ারহোল্ডার বা অংশীদারিত্বের ভিত্তিতে লিমিটেড কোম্পানি নিবন্ধন।"
+  },
+  {
+    "id": "corp-23",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Society Registration By RJSC",
+    "titleBn": "সমিতি নিবন্ধন (আরজেএসসি)",
+    "descEn": "Registration of non-profit associations, societies, and clubs at RJSC under the Societies Registration Act.",
+    "descBn": "আরজেএসসি থেকে সোসাইটি রেজিস্ট্রেশন অ্যাক্টের অধীনে সমিতি বা ক্লাব নিবন্ধন।"
+  },
+  {
+    "id": "corp-24",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Category Correction (Trade License)",
+    "titleBn": "ট্রেড লাইসেন্স ক্যাটাগরি সংশোধন",
+    "descEn": "Correcting or updating the business category listed in city corporation or municipality trade licenses.",
+    "descBn": "ট্রেড লাইসেন্সে ব্যবসায়িক ক্যাটাগরি সংশোধন ও নবায়ন মূল্য সমন্বয়।"
+  },
+  {
+    "id": "corp-25",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Trade License Registration",
+    "titleBn": "ট্রেড লাইসেন্স নিবন্ধন",
+    "descEn": "Applying for new trade licenses from city corporations, municipalities, or union parishads for business setups.",
+    "descBn": "সিটি কর্পোরেশন বা স্থানীয় সরকার থেকে নতুন ট্রেড লাইসেন্স সংগ্রহ।"
+  },
+  {
+    "id": "corp-26",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Trade License Renewal",
+    "titleBn": "ট্রেড লাইসেন্স নবায়ন",
+    "descEn": "Filing annual renewals for business trade licenses with city corporations, municipalities, and local governments.",
+    "descBn": "প্রতি বছর ট্রেড লাইসেন্স নবায়নের জন্য সিটি কর্পোরেশনে আবেদন।"
+  },
+  {
+    "id": "corp-27",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Trade License Category Update",
+    "titleBn": "ট্রেড লাইসেন্স ক্যাটাগরি পরিবর্তন",
+    "descEn": "Updating or expanding the scope of business operations listed under the trade license category.",
+    "descBn": "ট্রেড লাইসেন্সে নতুন ব্যবসায়িক কার্যক্রম যুক্ত করা বা আপডেট করা।"
+  },
+  {
+    "id": "corp-28",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Trade License Name Update / Renaming",
+    "titleBn": "ট্রেড লাইসেন্স নাম পরিবর্তন",
+    "descEn": "Processing official business name changes or renaming on the local government trade license.",
+    "descBn": "ট্রেড লাইসেন্সে প্রতিষ্ঠানের নতুন নাম আপডেট বা সংশোধন।"
+  },
+  {
+    "id": "corp-29",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Trade License Cancellation",
+    "titleBn": "ট্রেড লাইসেন্স বাতিল",
+    "descEn": "Filing applications for official cancellation or surrender of trade licenses for closed business entities.",
+    "descBn": "কারবার বন্ধের ক্ষেত্রে ট্রেড লাইসেন্স আনুষ্ঠানিকভাবে সমর্পণ বা বাতিল।"
+  },
+  {
+    "id": "corp-30",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Trade License for Proprietorship",
+    "titleBn": "প্রোপাইটরশিপ ট্রেড লাইসেন্স",
+    "descEn": "Obtaining trade license specifically tailored for sole proprietorship businesses with quick processing.",
+    "descBn": "একক মালিকানাধীন ব্যবসার জন্য নতুন ট্রেড লাইসেন্স প্রস্তুত।"
+  },
+  {
+    "id": "corp-31",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Trade License for Partnership",
+    "titleBn": "অংশীদারি প্রতিষ্ঠানের ট্রেড লাইসেন্স",
+    "descEn": "Obtaining trade license for partnership firms, utilizing partnership deed copies and local office setups.",
+    "descBn": "অংশীদারি দলিলের অনুলিপিসহ অংশীদারি প্রতিষ্ঠানের ট্রেড লাইসেন্স সংগ্রহ।"
+  },
+  {
+    "id": "corp-32",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Trade License for Private Limited Company",
+    "titleBn": "লিমিটেড কোম্পানির ট্রেড লাইসেন্স",
+    "descEn": "Applying for trade licenses for private limited companies, utilizing incorporation certificates and Form XII.",
+    "descBn": "আরজেএসসি ইনকর্পোরেশন দলিলের মাধ্যমে লিমিটেড কোম্পানির ট্রেড লাইসেন্স।"
+  },
+  {
+    "id": "corp-33",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Trade License Correction",
+    "titleBn": "ট্রেড লাইসেন্স সংশোধন",
+    "descEn": "Correcting clerical errors, names, addresses, or structural information on issued trade licenses.",
+    "descBn": "ইস্যুকৃত ট্রেড লাইসেন্সের ভুল বানান, ঠিকানা বা তথ্য সংশোধন।"
+  },
+  {
+    "id": "corp-34",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Fire License",
+    "titleBn": "ফায়ার লাইসেন্স",
+    "descEn": "Obtaining Fire Safety Clearance Certificate and Fire License from the Fire Service & Civil Defence department.",
+    "descBn": "ফায়ার সার্ভিস ও সিভিল ডিফেন্স অধিদপ্তর থেকে ফায়ার লাইসেন্স সংগ্রহ।"
+  },
+  {
+    "id": "corp-35",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Factory License",
+    "titleBn": "ফ্যাক্টরি লাইসেন্স",
+    "descEn": "Registration and licensing of factories under DIFE (Department of Inspection for Factories and Establishments).",
+    "descBn": "ডিআইএফই (DIFE) থেকে নতুন ফ্যাক্টরি বা কারখানা লাইসেন্স সংগ্রহ।"
+  },
+  {
+    "id": "corp-36",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Environmental License / Clearance Certificate",
+    "titleBn": "পরিবেশগত ছাড়পত্র",
+    "descEn": "Securing Environmental Clearance Certificate (ECC) from the Department of Environment (DoE).",
+    "descBn": "পরিবেশ অধিদপ্তর থেকে নতুন পরিবেশগত ছাড়পত্র (ECC) সংগ্রহ।"
+  },
+  {
+    "id": "corp-37",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "BSTI Certification / Packaging Approval",
+    "titleBn": "বিএসটিআই সনদ ও মোড়কজাতকরণ অনুমোদন",
+    "descEn": "Obtaining product quality standard certification marks and packaging clearance from BSTI.",
+    "descBn": "বিএসটিআই থেকে পণ্যের মান নিয়ন্ত্রণ সনদ ও মোড়কজাতকরণ ছাড়পত্র।"
+  },
+  {
+    "id": "corp-38",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Drug License",
+    "titleBn": "ড্রাগ লাইসেন্স",
+    "descEn": "Registration and drug licensing from Directorate General of Drug Administration (DGDA) for retail/wholesale pharmacy.",
+    "descBn": "ঔষধ প্রশাসন অধিদপ্তর (DGDA) থেকে নতুন ড্রাগ লাইসেন্স সংগ্রহ।"
+  },
+  {
+    "id": "corp-39",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "DOT License",
+    "titleBn": "বস্ত্র অধিদপ্তর নিবন্ধন (DOT)",
+    "descEn": "Registration and licensing under the Department of Textiles (DoT) for buying houses and textile mills.",
+    "descBn": "বস্ত্র অধিদপ্তর থেকে টেক্সটাইল বা বায়িং হাউজ নিবন্ধন সনদ।"
+  },
+  {
+    "id": "corp-40",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Explosive License",
+    "titleBn": "বিস্ফোরক লাইসেন্স",
+    "descEn": "Specialized licensing for storage, import, or handling of hazardous chemicals/explosives from the Dept of Explosives.",
+    "descBn": "বিস্ফোরক পরিদপ্তর থেকে রাসায়নিক বা বিপজ্জনক জ্বালানি লাইসেন্স।"
+  },
+  {
+    "id": "corp-41",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Import Registration Certificate (IRC)",
+    "titleBn": "আমদানি নিবন্ধন সনদ (IRC)",
+    "descEn": "Obtaining IRC from the Office of the Chief Controller of Imports & Exports (CCI&E) for commercial/industrial imports.",
+    "descBn": "সিসিআইঅ্যান্ডই (CCI&E) অফিস থেকে নতুন আমদানি নিবন্ধন সনদ সংগ্রহ।"
+  },
+  {
+    "id": "corp-42",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Export Registration Certificate (ERC)",
+    "titleBn": "রপ্তানি নিবন্ধন সনদ (ERC)",
+    "descEn": "Applying for and securing ERC from CCI&E to legally export products from Bangladesh.",
+    "descBn": "সিসিআইঅ্যান্ডই (CCI&E) থেকে নতুন রপ্তানি নিবন্ধন সনদ সংগ্রহ।"
+  },
+  {
+    "id": "corp-43",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "IRC Renewal",
+    "titleBn": "আইআরসি নবায়ন",
+    "descEn": "Annual renewal of IRC and calculation of import slab-wise renewal fees at CCI&E.",
+    "descBn": "সিসিআইঅ্যান্ডই অফিসে বার্ষিক আইআরসি নবায়ন ফি দাখিল ও সম্পাদন।"
+  },
+  {
+    "id": "corp-44",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "ERC Renewal",
+    "titleBn": "ইআরসি নবায়ন",
+    "descEn": "Annual renewal of ERC with statutory declarations and association membership compliance.",
+    "descBn": "চেম্বার মেম্বারশিপ পরিপালন সাপেক্ষে বার্ষিক ইআরসি নবায়ন।"
+  },
+  {
+    "id": "corp-45",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "EPB Registration",
+    "titleBn": "রপ্তানি উন্নয়ন ব্যুরো নিবন্ধন (EPB)",
+    "descEn": "Registering businesses with the Export Promotion Bureau (EPB) for certificates of origin and export incentives.",
+    "descBn": "রপ্তানি প্রণোদনা ও সনদের জন্য রপ্তানি উন্নয়ন ব্যুরোতে নিবন্ধন।"
+  },
+  {
+    "id": "corp-46",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "BIDA Registration",
+    "titleBn": "বিডা নিবন্ধন (BIDA)",
+    "descEn": "Registering industrial projects and foreign/local investment proposals with Bangladesh Investment Development Authority.",
+    "descBn": "বাংলাদেশ বিনিয়োগ উন্নয়ন কর্তৃপক্ষ (বিডা) থেকে লিয়াজোঁ বা প্রকল্প নিবন্ধন।"
+  },
+  {
+    "id": "corp-47",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Health & Sanitary License",
+    "titleBn": "হেলথ অ্যান্ড স্যানিটারি লাইসেন্স",
+    "descEn": "Obtaining sanitary and health clearance certificates from local authorities for food/hospitality businesses.",
+    "descBn": "খাদ্য ও রেস্টুরেন্ট ব্যবসার জন্য স্যানিটারি লাইসেন্স সংগ্রহ।"
+  },
+  {
+    "id": "corp-48",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Increase of Paid-up Capital (RJSC)",
+    "titleBn": "পরিশোধিত মূলধন বৃদ্ধি (আরজেএসসি)",
+    "descEn": "Completing the share allotment (Form XV) and capital declaration filings at RJSC to increase paid-up capital.",
+    "descBn": "কোম্পানির পরিশোধিত মূলধন বৃদ্ধি প্রসেস ও আরজেএসসি-তে ফর্ম দাখিল।"
+  },
+  {
+    "id": "corp-49",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Business Ownership Change",
+    "titleBn": "ব্যবসার মালিকানা পরিবর্তন",
+    "descEn": "Structuring corporate transfer of shares, director updates, and legal changes of ownership for businesses.",
+    "descBn": "কোম্পানির শেয়ার ট্রান্সফার ও আইনি অংশীদারিত্ব পরিবর্তন প্রসেসিং।"
+  },
+  {
+    "id": "corp-50",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Share Allotment (Foreign Director)",
+    "titleBn": "শেয়ার বরাদ্দ (বিদেশি পরিচালক)",
+    "descEn": "Allotting shares to foreign directors, processing BIDA inward remittance certificates, and RJSC compliance reporting.",
+    "descBn": "বিদেশি পরিচালকদের শেয়ার বরাদ্দ, রেমিট্যান্স সার্টিফিকেট ও আরজেএসসি ফাইলিং।"
+  },
+  {
+    "id": "corp-51",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Partnership Firm Ownership Change",
+    "titleBn": "অংশীদারি প্রতিষ্ঠানের মালিকানা পরিবর্তন",
+    "descEn": "Drafting partnership deed modifications, processing partner exit/entry, and updating registrations at RJSC.",
+    "descBn": "সংশোধিত অংশীদারি চুক্তিপত্র প্রস্তুত ও আরজেএসসি-তে মালিকানা আপডেট।"
+  },
+  {
+    "id": "corp-52",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Winding Up of Partnership Firm",
+    "titleBn": "অংশীদারি ফার্ম অবসান",
+    "descEn": "Drafting dissolution deed, settlement of accounts, and official cancellation of registration at RJSC.",
+    "descBn": "অংশীদারি কারবার বন্ধ বা অবসানের চুক্তিপত্র ও আরজেএসসি বাতিল আবেদন।"
+  },
+  {
+    "id": "corp-53",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "RJSC Documentation & Compliance Support",
+    "titleBn": "আরজেএসসি ডকুমেন্টেশন ও কমপ্লায়েন্স সহায়তা",
+    "descEn": "Drafting company resolutions, updating registers, and providing compliance support for RJSC inspections.",
+    "descBn": "বোর্ড রেজুলেশন, সংবিধিবদ্ধ রেকর্ড ও আরজেএসসি কমপ্লায়েন্স সহায়তা।"
+  },
+  {
+    "id": "corp-54",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Removal of Director (RJSC)",
+    "titleBn": "পরিচালক অপসারণ (আরজেএসসি)",
+    "descEn": "Processing director removals, drafting board resolutions, calling extraordinary meetings, and filing Form III with RJSC.",
+    "descBn": "অংশীদারদের রেজুলেশন সাপেক্ষে পরিচালক অপসারণের ফর্ম ৩ আরজেএসসি-তে দাখিল।"
+  },
+  {
+    "id": "corp-55",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "BGBA Membership",
+    "titleBn": "বিজিবিএ মেম্বারশিপ",
+    "descEn": "Assistance in preparing documents, applications, and follow-up for Bangladesh Garments Buying House Association membership.",
+    "descBn": "বাংলাদেশ গার্মেন্টস বায়িং হাউজ অ্যাসোসিয়েশন মেম্বারশিপ সংগ্রহ সহায়তা।"
+  },
+  {
+    "id": "corp-56",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "BASIS Membership Update",
+    "titleBn": "বেসিস মেম্বারশিপ হালনাগাদ",
+    "descEn": "Updating company profile, representative changes, and annual renewals at BASIS.",
+    "descBn": "বেসিস (BASIS) অ্যাসোসিয়েশন প্রোফাইল হালনাগাদ ও নবায়ন ফলোআপ।"
+  },
+  {
+    "id": "corp-57",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "IRC Membership",
+    "titleBn": "চেম্বার বা অ্যাসোসিয়েশন মেম্বারশিপ (IRC)",
+    "descEn": "Securing mandatory chamber of commerce or trade association memberships needed to obtain and renew the IRC.",
+    "descBn": "আইআরসি সংগ্রহ ও নবায়নের জন্য চেম্বার মেম্বারশিপ সার্টিফিকেট সংগ্রহ।"
+  },
+  {
+    "id": "corp-58",
+    "category": "corporate",
+    "filter": "setup",
+    "titleEn": "Association Membership Services",
+    "titleBn": "অ্যাসোসিয়েশন মেম্বারশিপ সেবা",
+    "descEn": "End-to-end consulting for membership in BGMEA, BKMEA, FBCCI, or local chambers of commerce.",
+    "descBn": "বিজিএমইএ, বিকেএমইএ বা বিভিন্ন কমার্শিয়াল চেম্বারে মেম্বারশিপ প্রসেসিং।"
+  },
+  {
+    "id": "corp-59",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "ESG/ESRM Compliance Services",
+    "titleBn": "ইএসজি ও ইএসআরএম কমপ্লায়েন্স",
+    "descEn": "Structuring Environmental, Social & Governance (ESG) guidelines and Environmental & Social Risk Management (ESRM) audits.",
+    "descBn": "কর্পোরেট ইএসজি (পরিবেশ ও সামাজিক গভর্ন্যান্স) অডিট ও ইএসআরএম কমপ্লায়েন্স।"
+  },
+  {
+    "id": "corp-60",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Trademark Registration",
+    "titleBn": "ট্রেডমার্ক নিবন্ধন",
+    "descEn": "Search, application, publication and final registration of trademarks at DPDT.",
+    "descBn": "ডিপিডিটি (DPDT) থেকে নতুন লোগো, ব্র্যান্ড বা ট্রেডমার্ক নিবন্ধন।"
+  },
+  {
+    "id": "corp-61",
+    "category": "corporate",
+    "filter": "rjsc",
+    "titleEn": "Copyright Registration",
+    "titleBn": "কপিরাইট নিবন্ধন",
+    "descEn": "Filing copyright registration applications for software, artistic works, literature, and designs with the Copyright Office.",
+    "descBn": "সফটওয়্যার, সাহিত্য বা ডিজাইনের স্বত্বাধিকার রক্ষার জন্য কপিরাইট নিবন্ধন।"
+  },
+  {
+    "id": "fin-1",
+    "category": "finance",
+    "filter": "bookkeeping",
+    "titleEn": "General Bookkeeping",
+    "titleBn": "সাধারণ হিসাবরক্ষণ",
+    "descEn": "Daily recording of financial transactions and ledger maintenance.",
+    "descBn": "দৈনিক আর্থিক লেনদেন রেকর্ড এবং লেজার রক্ষণাবেক্ষণ।"
+  },
+  {
+    "id": "fin-2",
+    "category": "finance",
+    "filter": "bookkeeping",
+    "titleEn": "Bank Reconciliation",
+    "titleBn": "ব্যাংক সমন্বয়",
+    "descEn": "Periodic verification of bank statements with internal records.",
+    "descBn": "অভ্যন্তরীণ রেকর্ডের সাথে ব্যাংক স্টেটমেন্টের নিয়মিত যাচাইকরণ।"
+  },
+  {
+    "id": "fin-3",
+    "category": "finance",
+    "filter": "bpo",
+    "titleEn": "Accounts Payable & Receivable",
+    "titleBn": "প্রদেয় ও প্রাপ্য হিসাব",
+    "descEn": "Efficient management of invoices, payments, and collections.",
+    "descBn": "ইনভয়েস, পেমেন্ট এবং সংগ্রহের দক্ষ ব্যবস্থাপনা।"
+  },
+  {
+    "id": "fin-4",
+    "category": "finance",
+    "filter": "reporting",
+    "titleEn": "Monthly Financial Reporting",
+    "titleBn": "মাসিক আর্থিক প্রতিবেদন",
+    "descEn": "Detailed profit & loss, balance sheet, and cash flow analysis.",
+    "descBn": "বিস্তারিত লাভ-ক্ষতি, ব্যালেন্স শীট এবং নগদ প্রবাহ বিশ্লেষণ।"
+  },
+  {
+    "id": "fin-5",
+    "category": "finance",
+    "filter": "audit",
+    "titleEn": "Internal Audit Services",
+    "titleBn": "অভ্যন্তরীণ নিরীক্ষা সেবা",
+    "descEn": "Strategic review of internal controls and risk management.",
+    "descBn": "অভ্যন্তরীণ নিয়ন্ত্রণ এবং ঝুঁকি ব্যবস্থাপনার কৌশলগত পর্যালোচনা।"
+  },
+  {
+    "id": "fin-6",
+    "category": "finance",
+    "filter": "bookkeeping",
+    "titleEn": "Accounting Software Setup",
+    "titleBn": "হিসাবরক্ষণ সফটওয়্যার সেটআপ",
+    "descEn": "Implementation and support for QuickBooks, Xero, and Tally.",
+    "descBn": "কুইক বুকস, জেরো এবং ট্যালি সফটওয়্যার সেটআপ ও সহায়তা।"
+  },
+  {
+    "id": "fin-7",
+    "category": "finance",
+    "filter": "reporting",
+    "titleEn": "Financial Statement Preparation",
+    "titleBn": "আর্থিক বিবরণী প্রস্তুত",
+    "descEn": "Statutory financial statements as per IFRS and local regulations.",
+    "descBn": "আইএফআরএস এবং স্থানীয় নিয়ম অনুযায়ী সংবিধিবদ্ধ আর্থিক বিবরণী।"
+  },
+  {
+    "id": "fin-8",
+    "category": "finance",
+    "filter": "bpo",
+    "titleEn": "Finance Outsourcing (BPO)",
+    "titleBn": "ফিন্যান্স আউটসোর্সিং",
+    "descEn": "Comprehensive backend support for all financial operations.",
+    "descBn": "সমস্ত আর্থিক কার্যক্রমের জন্য সম্পূর্ণ ব্যাকএন্ড সহায়তা।"
+  },
+  {
+    "id": "fin-9",
+    "category": "finance",
+    "filter": "reporting",
+    "titleEn": "Audit Report Signing (DVS System)",
+    "titleBn": "অডিট রিপোর্ট সাইনিং (DVS সিস্টেম)",
+    "descEn": "CA-signed audit reports generated and validated via the ICAB Document Verification System (DVS) for bank/NBR use.",
+    "descBn": "ডিভিএস (DVS) সিস্টেমে নিবন্ধিত চার্টার্ড অ্যাকাউন্ট্যান্ট স্বাক্ষরিত অডিট রিপোর্ট।"
+  },
+  {
+    "id": "fin-10",
+    "category": "finance",
+    "filter": "reporting",
+    "titleEn": "Audit Report Signing (Non-DVS)",
+    "titleBn": "অডিট রিপোর্ট সাইনিং (নন-DVS)",
+    "descEn": "Audit report signing and financial validation for institutions/internal audits not requiring NBR DVS codes.",
+    "descBn": "নন-ডিভিএস সিস্টেমে এনজিও বা ইন্টারনাল অডিটের জন্য ফাইন্যান্সিয়াল রিপোর্ট সাইনিং।"
+  },
+  {
+    "id": "fin-11",
+    "category": "finance",
+    "filter": "reporting",
+    "titleEn": "Financial Reporting & Audit Documentation Support",
+    "titleBn": "আর্থিক প্রতিবেদন ও অডিট নথিপত্র প্রস্তুত সহায়তা",
+    "descEn": "Helping businesses prepare trial balances, ledger reconciliations, and notes to accounts before official audit begins.",
+    "descBn": "বার্ষিক নিরীক্ষার পূর্বে লেজার রিকনসিলিয়েশন ও নথিপত্র প্রস্তুত সহায়তা।"
+  },
+  {
+    "id": "fin-12",
+    "category": "finance",
+    "filter": "reporting",
+    "titleEn": "Asset Valuation Report Preparation",
+    "titleBn": "সম্পত্তি মূল্যায়ন প্রতিবেদন প্রস্তুত",
+    "descEn": "Physical inspection, valuation computations, and drafting certified reports of physical/financial assets.",
+    "descBn": "ব্যবসায়িক বা ব্যক্তিগত স্থাবর-অস্থাবর সম্পত্তির পেশাদার মূল্যায়ন রিপোর্ট।"
+  },
+  {
+    "id": "hr-1",
+    "category": "hr",
+    "filter": "payroll",
+    "titleEn": "Payroll Processing",
+    "titleBn": "পেরোল প্রসেসিং",
+    "descEn": "Timely and accurate salary calculation and disbursements.",
+    "descBn": "সময়মতো এবং নির্ভুল বেতন গণনা ও বিতরণ।"
+  },
+  {
+    "id": "hr-2",
+    "category": "hr",
+    "filter": "lifecycle",
+    "titleEn": "Employee Onboarding",
+    "titleBn": "কর্মচারী অনবোর্ডিং",
+    "descEn": "Complete documentation and orientation for new hires.",
+    "descBn": "নতুন নিয়োগকৃতদের জন্য সম্পূর্ণ ডকুমেন্টেশন এবং ওরিয়েন্টেশন।"
+  },
+  {
+    "id": "hr-3",
+    "category": "hr",
+    "filter": "lifecycle",
+    "titleEn": "Attendance & Leave Tracking",
+    "titleBn": "হাজিরা ও ছুটি ট্র্যাকিং",
+    "descEn": "Automated monitoring of employee attendance and leave records.",
+    "descBn": "কর্মচারীদের হাজিরা ও ছুটির রেকর্ডের স্বয়ংক্রিয় তদারকি।"
+  },
+  {
+    "id": "hr-4",
+    "category": "hr",
+    "filter": "policy",
+    "titleEn": "Performance Appraisal",
+    "titleBn": "কর্মমূল্যায়ন",
+    "descEn": "Customizable evaluation systems for employee performance tracking.",
+    "descBn": "কর্মচারীদের কর্মদক্ষতা ট্র্যাকিংয়ের জন্য কাস্টমাইজযোগ্য মূল্যায়ন ব্যবস্থা।"
+  },
+  {
+    "id": "hr-5",
+    "category": "hr",
+    "filter": "policy",
+    "titleEn": "HR Policy Development",
+    "titleBn": "এইচআর পলিসি প্রণয়ন",
+    "descEn": "Formulation of company policies aligned with global standards.",
+    "descBn": "বৈশ্বিক মান অনুযায়ী কোম্পানির পলিসি বা নীতিমালা প্রণয়ন।"
+  },
+  {
+    "id": "hr-6",
+    "category": "hr",
+    "filter": "compliance",
+    "titleEn": "Labor Law Compliance",
+    "titleBn": "শ্রম আইন পরিপালন",
+    "descEn": "Expert guidance to ensure adherence to local labor regulations.",
+    "descBn": "স্থানীয় শ্রম আইন মেনে চলার জন্য বিশেষজ্ঞ নির্দেশনা।"
+  },
+  {
+    "id": "hr-7",
+    "category": "hr",
+    "filter": "payroll",
+    "titleEn": "PF & Gratuity Management",
+    "titleBn": "পিএফ ও গ্র্যাচুইটি ব্যবস্থাপনা",
+    "descEn": "Administration of provident and gratuity funds for employees.",
+    "descBn": "কর্মচারীদের প্রভিডেন্ট ও গ্র্যাচুইটি ফান্ডের প্রশাসনিক ব্যবস্থাপনা।"
+  },
+  {
+    "id": "hr-8",
+    "category": "hr",
+    "filter": "lifecycle",
+    "titleEn": "Exit & Settlement",
+    "titleBn": "অব্যাহতি ও নিষ্পত্তি",
+    "descEn": "Smooth management of employee departures and final settlements.",
+    "descBn": "কর্মচারীদের বিদায় এবং চূড়ান্ত পাওনা নিষ্পত্তির মসৃণ ব্যবস্থাপনা।"
+  },
+  {
+    "id": "tr-1",
+    "category": "training",
+    "filter": "tax-vat",
+    "titleEn": "Income Tax Training",
+    "titleBn": "আয়কর প্রশিক্ষণ",
+    "descEn": "Practical training on income tax return preparation and laws.",
+    "descBn": "আয়কর রিটার্ন প্রস্তুতি এবং আইন নিয়ে ব্যবহারিক প্রশিক্ষণ।"
+  },
+  {
+    "id": "tr-2",
+    "category": "training",
+    "filter": "tax-vat",
+    "titleEn": "VAT & Customs Deep Dive",
+    "titleBn": "ভ্যাট ও কাস্টমস ডিটেইলড কোর্স",
+    "descEn": "Comprehensive course on VAT registration, Mushak and customs.",
+    "descBn": "ভ্যাট নিবন্ধন, মুশক এবং কাস্টমস নিয়ে বিস্তারিত কোর্স।"
+  },
+  {
+    "id": "tr-3",
+    "category": "training",
+    "filter": "legal",
+    "titleEn": "Bar Council Exam Prep",
+    "titleBn": "বার কাউন্সিল পরীক্ষা প্রস্তুতি",
+    "descEn": "Structured course for Bar Council enrollment and MCQ/Written.",
+    "descBn": "বার কাউন্সিল এনরোলমেন্ট এবং এমসিকিউ/লিখিত পরীক্ষার জন্য কোর্স।"
+  },
+  {
+    "id": "tr-4",
+    "category": "training",
+    "filter": "legal",
+    "titleEn": "High Court Enrollment Prep",
+    "titleBn": "হাইকোর্ট এনরোলমেন্ট প্রস্তুতি",
+    "descEn": "Specialized guidance for High Court Division enrollment.",
+    "descBn": "হাইকোর্ট বিভাগে এনরোলমেন্টের জন্য বিশেষ নির্দেশনা।"
+  },
+  {
+    "id": "tr-5",
+    "category": "training",
+    "filter": "academic",
+    "titleEn": "Practical Accounting Workshop",
+    "titleBn": "ব্যবহারিক অ্যাকাউন্টিং ওয়ার্কশপ",
+    "descEn": "Hands-on training using real-world accounting scenarios.",
+    "descBn": "বাস্তব জীবনের অ্যাকাউন্টিং পরিস্থিতি নিয়ে ব্যবহারিক প্রশিক্ষণ।"
+  },
+  {
+    "id": "tr-6",
+    "category": "training",
+    "filter": "academic",
+    "titleEn": "MS Office for Professionals",
+    "titleBn": "প্রফেশনালদের জন্য এমএস অফিস",
+    "descEn": "Advance Excel, Word, and PowerPoint for business logic.",
+    "descBn": "ব্যবসা সংক্রান্ত কাজে অ্যাডভান্স এক্সেল, ওয়ার্ড এবং পাওয়ার পয়েন্ট।"
+  },
+  {
+    "id": "tr-7",
+    "category": "training",
+    "filter": "corporate",
+    "titleEn": "Leadership & Management",
+    "titleBn": "লিডারশিপ ও ম্যানেজমেন্ট",
+    "descEn": "Soft skills and managerial training for aspiring leaders.",
+    "descBn": "নেতৃত্বের গুনাগুন এবং ব্যবস্থাপকীয় দক্ষতা অর্জনের প্রশিক্ষণ।"
+  },
+  {
+    "id": "tr-8",
+    "category": "training",
+    "filter": "corporate",
+    "titleEn": "Corporate Law Seminar",
+    "titleBn": "কর্পোরেট আইন সেমিনার",
+    "descEn": "Updates and insights on corporate regulations and ethics.",
+    "descBn": "কর্পোরেট বিধিবিধান এবং নৈতিকতা সম্পর্কে আপডেট ও ধারণা।"
+  }
+]

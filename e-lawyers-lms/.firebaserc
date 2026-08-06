@@ -1,0 +1,12 @@
+{
+  "projects": {
+    "default": "ekram-erp"
+  },
+  "targets": {
+    "ekram-erp": {
+      "hosting": {
+        "lms": ["lms-elawyersbd"]
+      }
+    }
+  }
+}

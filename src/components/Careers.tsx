@@ -1,5 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import { Helmet } from 'react-helmet-async';
 import { Briefcase, MapPin, Clock, ChevronRight, Mail, ExternalLink, X, CheckCircle2, Upload, Send, User, Phone, FileText, Loader2, Users, Star, ArrowRight } from 'lucide-react';
 import { jobOpenings, JobOpening } from '../data';
 import TextInput from './TextInput';
@@ -56,9 +57,61 @@ const Careers: React.FC = () => {
 
   return (
     <div className="bg-white dark:bg-slate-950 min-h-screen">
+      <Helmet>
+        <title>Careers at E-Lawyers | Legal & Consultancy Jobs in Bangladesh</title>
+        <meta name="description" content="Join E-Lawyers — Bangladesh's premier legal and business consultancy firm. Explore exciting career opportunities for lawyers, tax consultants, RJSC experts, and accountants in Dhaka." />
+        <meta name="keywords" content="legal jobs Bangladesh, lawyer jobs Dhaka, tax consultant jobs Bangladesh, RJSC jobs, law firm careers Bangladesh, E-Lawyers careers" />
+        <link rel="canonical" href="https://elawyersbd.com/careers" />
+        <meta property="og:title" content="Careers at E-Lawyers | Legal & Consultancy Jobs in Bangladesh" />
+        <meta property="og:description" content="Build your legal career with E-Lawyers. We're hiring talented lawyers, tax advisors, and consultants across Dhaka, Bangladesh." />
+        <meta property="og:url" content="https://elawyersbd.com/careers" />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://elawyersbd.com/og-image.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Careers at E-Lawyers Bangladesh" />
+        <meta name="twitter:description" content="Join E-Lawyers — an exciting opportunity to grow your legal and consultancy career in Bangladesh's top law firm." />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://elawyersbd.com/careers/#breadcrumb",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://elawyersbd.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Careers", "item": "https://elawyersbd.com/careers" }
+              ]
+            },
+            ...jobOpenings.map(job => ({
+              "@type": "JobPosting",
+              "@id": `https://elawyersbd.com/careers/#job-${job.id}`,
+              "title": job.title,
+              "description": job.description,
+              "datePosted": "2026-05-30",
+              "validThrough": "2026-12-31",
+              "employmentType": job.type === 'Full-time' ? 'FULL_TIME' : 'PART_TIME',
+              "hiringOrganization": {
+                "@type": "Organization",
+                "name": "E-Lawyers",
+                "sameAs": "https://elawyersbd.com",
+                "logo": "https://i.ibb.co/k6yL8s4X/Logo-E-Layers-03.png"
+              },
+              "jobLocation": {
+                "@type": "Place",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "G-5, BTI Centara Grand, 144-144/1 Green Road, Panthapath",
+                  "addressLocality": "Dhaka",
+                  "postalCode": "1205",
+                  "addressCountry": "BD"
+                }
+              }
+            }))
+          ]
+        })}</script>
+      </Helmet>
       
       {/* Premium Hero Section */}
-      <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
+      <section className="relative h-[54vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <motion.img 
             initial={{ scale: 1.05 }}

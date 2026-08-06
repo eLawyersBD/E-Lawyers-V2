@@ -8,7 +8,8 @@ import type { LandingPageData } from './servicesLandingData';
 
 export const manualOverrides: Record<string, Partial<LandingPageData>> = {
 
-  // ─── 1. INDIVIDUAL INCOME TAX RETURN SUBMISSION ───────�    "individual-income-tax-return-submission": {
+  // ─── 1. INDIVIDUAL INCOME TAX RETURN SUBMISSION ───
+  "individual-income-tax-return-submission": {
     meta: {
       title: { 
         en: "Individual Income Tax Return Submission in Bangladesh | E-Lawyers", 
@@ -684,32 +685,6 @@ export const manualOverrides: Record<string, Partial<LandingPageData>> = {
       ogTitle: { en: "Trademark Registration Bangladesh | E-Lawyers", bn: "ট্রেডমার্ক নিবন্ধন | ই-লয়ার্স বাংলাদেশ" },
       ogDesc: { en: "Protect your brand with trademark registration in Bangladesh. E-Lawyers handles complete DPDT filing. Starting ৳10,000.", bn: "ব্র্যান্ড সুরক্ষায় ট্রেডমার্ক নিবন্ধন করুন। সম্পূর্ণ ডিপিডিটি সেবা।" },
       altText: { en: "Trademark registration Bangladesh DPDT service", bn: "বাংলাদেশে ট্রেডমার্ক নিবন্ধন সেবা ডিপিডিটি" }
-    }
-  },
-
-  // ─── 13. TRADE LICENSE REGISTRATION (NEW) ────────────────────────────────
-  "trade-license-registration": {
-    hero: {
-      h1: { en: "Trade License Registration in Bangladesh", bn: "বাংলাদেশে ট্রেড লাইসেন্স নিবন্ধন সেবা" },
-      subheading: { en: "Get Your Business Trade License from City Corporation or Municipality", bn: "সিটি কর্পোরেশন বা পৌরসভা থেকে আপনার ব্যবসার ট্রেড লাইসেন্স নিন" },
-      shortDesc: {
-        en: "A trade license is the foundational legal document for any business operating in Bangladesh. E-Lawyers prepares and submits your new trade license application to Dhaka City Corporation (North/South), Chattogram City Corporation, or your relevant Municipality — handling all documentation, fee payment coordination, and license collection.",
-        bn: "ট্রেড লাইসেন্স বাংলাদেশে পরিচালিত যেকোনো ব্যবসার ভিত্তিগত আইনি দলিল। ই-লয়ার্স ঢাকা সিটি কর্পোরেশন (উত্তর/দক্ষিণ), চট্টগ্রাম সিটি কর্পোরেশন বা আপনার সংশ্লিষ্ট পৌরসভায় নতুন ট্রেড লাইসেন্স আবেদন প্রস্তুত ও দাখিল করে — সকল নথিপত্র, ফি পেমেন্ট সমন্বয় ও লাইসেন্স সংগ্রহ পরিচালনা করে।"
-      },
-      price: "3,000",
-      sla: { en: "7–14 Business Days", bn: "৭–১৪ কার্যদিবস" },
-      authority: { en: "City Corporation / Municipality", bn: "সিটি কর্পোরেশন / পৌরসভা" }
-    },
-    meta: {
-      title: { en: "Trade License Registration Bangladesh | E-Lawyers", bn: "ট্রেড লাইসেন্স নিবন্ধন বাংলাদেশ | ই-লয়ার্স" },
-      description: {
-        en: "New trade license registration in Dhaka and Bangladesh. E-Lawyers handles City Corporation applications, documentation, and collection. Starting ৳3,000.",
-        bn: "ঢাকায় নতুন ট্রেড লাইসেন্স নিবন্ধন সেবা। শুরু মাত্র ৳৩,০০০।"
-      },
-      keywords: { en: "trade license registration Bangladesh, new trade license Dhaka, Dhaka City Corporation trade license application, business license Bangladesh 2024", bn: "ট্রেড লাইসেন্স নিবন্ধন বাংলাদেশ, নতুন ট্রেড লাইসেন্স ঢাকা" },
-      ogTitle: { en: "Trade License Registration Bangladesh | E-Lawyers", bn: "ট্রেড লাইসেন্স নিবন্ধন | ই-লয়ার্স" },
-      ogDesc: { en: "Get your new trade license registered through Dhaka City Corporation. E-Lawyers handles all paperwork. Starting ৳3,000.", bn: "নতুন ট্রেড লাইসেন্স নিবন্ধন সেবা। শুরু ৳৩,০০০।" },
-      altText: { en: "Trade license registration Dhaka City Corporation Bangladesh", bn: "ঢাকায় ট্রেড লাইসেন্স নিবন্ধন সেবা" }
     }
   },
 

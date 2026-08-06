@@ -1,17 +1,129 @@
 {
+  "firestore": {
+    "rules": "firestore.rules"
+  },
   "hosting": {
-    "site": "erpelawyers",
+    "site": "macplc",
     "public": "dist",
+    "cleanUrls": true,
+    "trailingSlash": true,
     "ignore": [
       "firebase.json",
       "**/.*",
       "**/node_modules/**"
     ],
+    "headers": [
+      {
+        "source": "**/*.@(js|css|woff|woff2|ttf|eot|otf)",
+        "headers": [
+          { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        ]
+      },
+      {
+        "source": "**/*.@(png|jpg|jpeg|gif|svg|webp|avif|ico)",
+        "headers": [
+          { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }
+        ]
+      },
+      {
+        "source": "**/*.html",
+        "headers": [
+          { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
+        ]
+      },
+      {
+        "source": "**",
+        "headers": [
+          { "key": "X-Content-Type-Options", "value": "nosniff" },
+          { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+          { "key": "X-XSS-Protection", "value": "1; mode=block" },
+          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+          { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(self), payment=()" },
+          { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" },
+          { "key": "Cross-Origin-Opener-Policy", "value": "same-origin-allow-popups" },
+          { "key": "Cross-Origin-Resource-Policy", "value": "cross-origin" }
+        ]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/trade-license-registration-in-bangladesh",
+        "destination": "https://tradelicense.elawyersbd.com/",
+        "type": 301
+      },
+      {
+        "source": "/service/trade-license-registration",
+        "destination": "https://tradelicense.elawyersbd.com/",
+        "type": 301
+      },
+      {
+        "source": "/service/trade-license-registration-in-bangladesh",
+        "destination": "https://tradelicense.elawyersbd.com/",
+        "type": 301
+      }
+    ],
     "rewrites": [
+      {
+        "source": "/api/**",
+        "function": "api"
+      },
+      {
+        "source": "/trade-license-registration",
+        "destination": "/trade-license-registration/index.html"
+      },
+      {
+        "source": "/trade-license-renewal",
+        "destination": "/trade-license-renewal/index.html"
+      },
+      {
+        "source": "/trade-license-category-change",
+        "destination": "/trade-license-category-change/index.html"
+      },
+      {
+        "source": "/trade-license-name-change",
+        "destination": "/trade-license-name-change/index.html"
+      },
+      {
+        "source": "/trade-license-cancellation",
+        "destination": "/trade-license-cancellation/index.html"
+      },
+      {
+        "source": "/trade-license-proprietorship",
+        "destination": "/trade-license-proprietorship/index.html"
+      },
+      {
+        "source": "/trade-license-partnership",
+        "destination": "/trade-license-partnership/index.html"
+      },
+      {
+        "source": "/trade-license-private-limited",
+        "destination": "/trade-license-private-limited/index.html"
+      },
+      {
+        "source": "/trade-license-correction",
+        "destination": "/trade-license-correction/index.html"
+      },
+      {
+        "source": "/corporate-tax-return-submission",
+        "destination": "/corporate-tax-return-submission/index.html"
+      },
       {
         "source": "**",
         "destination": "/index.html"
       }
     ]
-  }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
 }

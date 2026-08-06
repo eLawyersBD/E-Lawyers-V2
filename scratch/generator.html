@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Service Banner Generator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f1f5f9;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 600px;
+      text-align: center;
+    }
+    h1 {
+      color: #0f172a;
+      margin-bottom: 10px;
+      font-size: 24px;
+    }
+    .progress-bar-container {
+      background: #e2e8f0;
+      border-radius: 9999px;
+      height: 20px;
+      width: 100%;
+      overflow: hidden;
+      margin: 20px 0;
+    }
+    .progress-bar {
+      background: #007a78;
+      height: 100%;
+      width: 0%;
+      transition: width 0.1s ease;
+    }
+    .status {
+      font-size: 16px;
+      color: #475569;
+      font-weight: 600;
+    }
+    #preview-canvas {
+      margin-top: 20px;
+      border: 2px solid #cbd5e1;
+      border-radius: 8px;
+      max-width: 400px;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>E-Lawyers Infographic Generator</h1>
+  <div class="progress-bar-container">
+    <div class="progress-bar" id="progress-bar"></div>
+  </div>
+  <div class="status" id="status-text">Loading assets...</div>
+  <canvas id="preview-canvas" width="1000" height="1000"></canvas>
+</div>
+
+<script>
+  const teamDetails = {
+    team1: { name: 'Ekramul Islam Khandaker', pos: 'Founding Member, E-Lawyers', label: 'TAX ADVISORY PARTNER' },
+    team2: { name: 'Advocate Anamul Haque', pos: 'Founding Member, E-Lawyers', label: 'LEGAL ADVISORY PARTNER' },
+    team3: { name: 'Md. Abu Hanif', pos: 'CEO, E-Lawyers', label: 'MANAGEMENT HEAD' },
+    team4: { name: 'Advocate Muzammel Haque', pos: 'Senior Consultant, E-Lawyers', label: 'LITIGATION PARTNER' },
+    team5: { name: 'M. A. Kader ACCA', pos: 'Senior Consultant, E-Lawyers', label: 'FINANCE PARTNER' },
+    team6: { name: 'Zohir Uddin', pos: 'Partner, E-Lawyers', label: 'TAX ADVISORY PARTNER' },
+    team7: { name: 'Rafi Rahman ACCA', pos: 'Tax Consultant, E-Lawyers', label: 'TAX ADVISORY PARTNER' },
+    team8: { name: 'Advocate Md. D. Hossain', pos: 'Advocate & Tax Adviser', label: 'TAX LITIGATION PARTNER' },
+    team9: { name: 'Md. Kamrul Hasan', pos: 'Partner, E-Lawyers', label: 'CORPORATE ADVISORY PARTNER' },
+    team10: { name: 'Shofiqul Islam, PhD', pos: 'Partner, E-Lawyers', label: 'LEGAL ADVISORY PARTNER' },
+    team11: { name: 'Kamal Khan', pos: 'VAT Consultant, E-Lawyers', label: 'VAT ADVISORY PARTNER' },
+    team12: { name: 'Fardausi Akter', pos: 'Partner, E-Lawyers', label: 'LEGAL ADVISORY PARTNER' },
+    team13: { name: 'Harunur Rashid', pos: 'Consultant, E-Lawyers', label: 'ACCOUNTING CONSULTANT' },
+    team14: { name: 'Nahid Zaman Siddiqui', pos: 'Consultant, E-Lawyers', label: 'CORPORATE CONSULTANT' },
+    team15: { name: 'Minhazul Islam', pos: 'Senior Executive, E-Lawyers', label: 'TAX ASSOCIATE' },
+    team16: { name: 'Emamul Islam Sayed', pos: 'Executive, E-Lawyers', label: 'COMPLIANCE ASSOCIATE' }
+  };
+
+  const categoryTeamMap = {
+    tax: ['team1', 'team6', 'team8', 'team15'],
+    legal: ['team2', 'team4', 'team10', 'team12'],
+    corporate: ['team3', 'team9', 'team14'],
+    vat: ['team5', 'team7', 'team11', 'team13', 'team16'],
+    finance: ['team5', 'team7', 'team11', 'team13', 'team16'],
+    hr: ['team3', 'team9', 'team14'],
+    training: ['team1', 'team2', 'team3', 'team4']
+  };
+
+  const categoryLabels = {
+    tax: 'TAX & REVENUE ADVISORY',
+    legal: 'LEGAL ADVISORY & ADVOCACY',
+    corporate: 'CORPORATE REGISTRATIONS',
+    vat: 'VAT & CUSTOMS SERVICES',
+    finance: 'FINANCIAL REPORTING & AUDIT',
+    hr: 'HR & CORPORATE COMPLIANCE',
+    training: 'E-LAWYERS ACADEMY'
+  };
+
+  const categoryColors = {
+    tax: '#007A78', // Teal
+    legal: '#4f46e5', // Indigo
+    corporate: '#2563eb', // Blue
+    vat: '#d97706', // Amber
+    finance: '#059669', // Emerald
+    hr: '#db2777', // Pink
+    training: '#7c3aed' // Violet
+  };
+
+  const categoryIndices = { tax: 0, legal: 0, corporate: 0, vat: 0, finance: 0, hr: 0, training: 0 };
+
+  function getMemberForCategory(category) {
+    const list = categoryTeamMap[category] || categoryTeamMap.corporate;
+    const idx = categoryIndices[category] || 0;
+    const memberId = list[idx % list.length];
+    categoryIndices[category] = (idx + 1) % list.length;
+    return memberId;
+  }
+
+  // Draw rounded rect utility
+  function drawRoundedRect(ctx, x, y, width, height, radius, fill, stroke, strokeWidth = 1) {
+    ctx.beginPath();
+    ctx.roundRect(x, y, width, height, radius);
+    if (fill) {
+      ctx.fillStyle = fill;
+      ctx.fill();
+    }
+    if (stroke) {
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = strokeWidth;
+      ctx.stroke();
+    }
+  }
+
+  // Wrapped text utility
+  function wrapText(ctx, text, x, y, maxWidth, lineHeight, align = 'left') {
+    const words = text.split(' ');
+    let line = '';
+    const lines = [];
+    
+    for (let n = 0; n < words.length; n++) {
+      let testLine = line + words[n] + ' ';
+      let metrics = ctx.measureText(testLine);
+      let testWidth = metrics.width;
+      if (testWidth > maxWidth && n > 0) {
+        lines.push(line);
+        line = words[n] + ' ';
+      } else {
+        line = testLine;
+      }
+    }
+    lines.push(line);
+    
+    let currentY = y;
+    ctx.textAlign = align;
+    for (let i = 0; i < lines.length; i++) {
+      ctx.fillText(lines[i].trim(), x, currentY);
+      currentY += lineHeight;
+    }
+    return currentY;
+  }
+
+  function loadImage(src) {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = () => {
+        if (src.endsWith('.png')) {
+          const fallback = src.replace('.png', '.jpg');
+          const fImg = new Image();
+          fImg.onload = () => resolve(fImg);
+          fImg.onerror = () => resolve(null);
+          fImg.src = fallback;
+        } else if (src.endsWith('.jpg')) {
+          const fallback = src.replace('.jpg', '.png');
+          const fImg = new Image();
+          fImg.onload = () => resolve(fImg);
+          fImg.onerror = () => resolve(null);
+          fImg.src = fallback;
+        } else {
+          resolve(null);
+        }
+      };
+      img.src = src;
+    });
+  }
+
+  window.onload = async () => {
+    const statusText = document.getElementById('status-text');
+    const progressBar = document.getElementById('progress-bar');
+    const canvas = document.getElementById('preview-canvas');
+    const ctx = canvas.getContext('2d');
+
+    statusText.innerText = "Waiting for fonts...";
+    await document.fonts.ready;
+
+    statusText.innerText = "Loading template frame...";
+    const templateImg = await loadImage('/media/media__1783545653625.jpg');
+    if (!templateImg) {
+      statusText.innerText = "Error: Template image not found!";
+      return;
+    }
+
+    statusText.innerText = "Loading services metadata...";
+    const response = await fetch('/scratch/services_metadata.json');
+    const services = await response.json();
+
+    const sheetRes = await fetch('/workspace/src/servicesSheetData.json');
+    const sheetData = await sheetRes.json();
+
+    const total = services.length;
+    
+    statusText.innerText = "Preloading team photos...";
+    const photoCache = {};
+    const memberIds = ['team1', 'team2', 'team3', 'team4', 'team5', 'team6', 'team7', 'team8', 'team9', 'team10', 'team11', 'team12', 'team13', 'team14', 'team15', 'team16'];
+    for (const id of memberIds) {
+      photoCache[id] = await loadImage(`/photos/${id}.png`);
+    }
+
+    // Render loop
+    for (let i = 0; i < total; i++) {
+      const service = services[i];
+      const sheetInfo = sheetData[service.titleEn] || {};
+      
+      statusText.innerText = `Generating service banner ${i + 1}/${total}: ${service.titleEn}...`;
+      progressBar.style.width = `${((i + 1) / total) * 100}%`;
+
+      ctx.clearRect(0, 0, 1000, 1000);
+      ctx.drawImage(templateImg, 0, 0, 1000, 1000);
+
+      const memberId = getMemberForCategory(service.category);
+      const teamPhoto = photoCache[memberId];
+      const details = teamDetails[memberId] || { name: 'E-Lawyers Expert', pos: 'Consultant', label: 'OUR PARTNER' };
+      const themeColor = categoryColors[service.category] || '#007A78';
+
+      // --- DRAW LEFT COLUMN (Service Information) ---
+      // 1. Category Badge
+      const catLabel = categoryLabels[service.category] || service.category.toUpperCase();
+      ctx.font = "bold 16px 'Inter', sans-serif";
+      ctx.fillStyle = themeColor;
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'top';
+      
+      // Draw light background for badge
+      const catWidth = ctx.measureText(catLabel).width;
+      drawRoundedRect(ctx, 80, 220, catWidth + 24, 30, 15, themeColor + '15', null);
+      
+      ctx.fillStyle = themeColor;
+      ctx.fillText(catLabel, 92, 227);
+
+      // 2. Service Title (English)
+      ctx.font = "bold 32px 'Inter', sans-serif";
+      ctx.fillStyle = '#0f172a'; // Slate-900
+      ctx.textBaseline = 'top';
+      const endEnglishY = wrapText(ctx, service.titleEn, 80, 270, 480, 42, 'left');
+
+      // 3. Service Title (Bengali)
+      ctx.font = "bold 26px 'Hind Siliguri', sans-serif";
+      ctx.fillStyle = themeColor;
+      const endBengaliY = wrapText(ctx, service.titleBn, 80, endEnglishY + 12, 480, 36, 'left');
+
+      // 4. Description Box (Soft Slate card)
+      const descY = endBengaliY + 20;
+      const descText = service.descEn.length > 150 ? service.descEn.substring(0, 147) + '...' : service.descEn;
+      
+      drawRoundedRect(ctx, 80, descY, 480, 100, 8, '#f8fafc', '#e2e8f0', 1);
+      
+      ctx.font = "500 15px 'Inter', sans-serif";
+      ctx.fillStyle = '#475569'; // Slate-600
+      wrapText(ctx, descText, 95, descY + 15, 450, 22, 'left');
+
+      // 5. Pricing Details Card (Bottom of left column)
+      const priceY = descY + 120;
+      drawRoundedRect(ctx, 80, priceY, 480, 120, 12, themeColor + '08', themeColor + '20', 1);
+
+      // Pricing Header
+      ctx.font = "bold 15px 'Inter', sans-serif";
+      ctx.fillStyle = themeColor;
+      ctx.fillText("ESTIMATED PRICING & DETAILS", 100, priceY + 18);
+
+      // Min/Max Price and Segment details
+      const minPrice = sheetInfo["Minimum Price (BDT)"] || "Varies";
+      const maxPrice = sheetInfo["Maximum Price (BDT)"] || "Varies";
+      const segment = sheetInfo["Market Price Segment"] || "Standard";
+
+      ctx.font = "bold 22px 'Inter', sans-serif";
+      ctx.fillStyle = '#0f172a';
+      ctx.fillText(`BDT ${minPrice} - ${maxPrice}`, 100, priceY + 45);
+
+      ctx.font = "500 14px 'Inter', sans-serif";
+      ctx.fillStyle = '#64748b'; // Slate-500
+      ctx.fillText(`Market pricing segment: ${segment} package`, 100, priceY + 78);
+      
+      // If Notes exist, print a small snippet in Bengali
+      if (sheetInfo["Notes"]) {
+        ctx.font = "italic 13px 'Hind Siliguri', sans-serif";
+        ctx.fillStyle = '#64748b';
+        ctx.fillText(sheetInfo["Notes"].substring(0, 48) + (sheetInfo["Notes"].length > 48 ? '...' : ''), 100, priceY + 98);
+      }
+
+      // --- DRAW RIGHT COLUMN (Specialist Profile) ---
+      if (teamPhoto) {
+        const pCenterX = 760;
+        const pCenterY = 380;
+        const radius = 100;
+
+        // Draw shadow/glow circle
+        ctx.save();
+        ctx.shadowColor = themeColor + '40';
+        ctx.shadowBlur = 20;
+        ctx.shadowOffsetX = 0;
+        ctx.shadowOffsetY = 10;
+        drawRoundedRect(ctx, pCenterX - radius, pCenterY - radius, radius * 2, radius * 2, radius, '#FFFFFF', null);
+        ctx.restore();
+
+        // Draw circular cropped team photo
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(pCenterX, pCenterY, radius, 0, Math.PI * 2);
+        ctx.clip();
+        ctx.drawImage(teamPhoto, pCenterX - radius, pCenterY - radius, radius * 2, radius * 2);
+        ctx.restore();
+
+        // Thick border ring
+        ctx.strokeStyle = themeColor;
+        ctx.lineWidth = 6;
+        ctx.beginPath();
+        ctx.arc(pCenterX, pCenterY, radius, 0, Math.PI * 2);
+        ctx.stroke();
+
+        // Specialist Name
+        ctx.font = "bold 22px 'Inter', sans-serif";
+        ctx.fillStyle = '#0f172a';
+        ctx.textAlign = 'center';
+        ctx.fillText(details.name, pCenterX, 510);
+
+        // Position/Designation
+        ctx.font = "500 14px 'Inter', sans-serif";
+        ctx.fillStyle = '#64748b';
+        ctx.fillText(details.pos, pCenterX, 535);
+
+        // Trusted Partner Pill Badge
+        const partnerLabel = details.label || "YOUR TRUSTED ADVISOR";
+        ctx.font = "bold 13px 'Inter', sans-serif";
+        const partnerWidth = ctx.measureText(partnerLabel).width;
+        
+        drawRoundedRect(ctx, pCenterX - (partnerWidth / 2) - 16, 565, partnerWidth + 32, 28, 14, '#0f172a', null);
+        
+        ctx.fillStyle = '#FFFFFF';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(partnerLabel, pCenterX, 565 + 14);
+      }
+
+      const base64Data = canvas.toDataURL('image/png');
+
+      // Send to server to save
+      await fetch('/save-image', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: service.id, data: base64Data })
+      });
+
+      // Save sample_banner specifically
+      if (service.id === 'tax-1') {
+        await fetch('/save-image', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: 'sample_banner', data: base64Data })
+        });
+      }
+    }
+
+    statusText.innerText = "All images generated! Completing server execution...";
+    await fetch('/complete', { method: 'POST' });
+    statusText.innerText = "Finished successfully! You can close this window now.";
+  };
+</script>
+
+</body>
+</html>

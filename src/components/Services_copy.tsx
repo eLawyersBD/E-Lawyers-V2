@@ -17,7 +17,7 @@ import {
 import ServiceCard, { colorTokens } from './ServiceCard';
 import staticSheetData from '../servicesSheetData.json';
 import { blogDataRaw } from '../data';
-import { slugify, isTaxReturnFilingService, TAX_RETURN_FILING_URL } from '../data/servicesLandingData';
+import { slugify, isTaxReturnFilingService, TAX_RETURN_FILING_URL, isRjscService, RJSC_URL } from '../data/servicesLandingData';
 
 // --- DATA DEFINITION ---
 type MultiLang = { en: string; bn: string };
@@ -1383,6 +1383,10 @@ Client Details:
                     window.open(TAX_RETURN_FILING_URL, '_blank');
                     return;
                   }
+                  if (isRjscService(item, cat.id)) {
+                    window.open(RJSC_URL, '_blank');
+                    return;
+                  }
                   const isTradeLicense = 
                     item.id.startsWith("corp-2") || 
                     item.id === "corp-30" ||
@@ -1394,7 +1398,7 @@ Client Details:
                     itemSlug.includes("trade-license");
 
                   if (isTradeLicense) {
-                    window.open('/trade-license-registration-in-bangladesh', '_blank');
+                    window.open('https://tradelicense.elawyersbd.com/', '_blank');
                   } else {
                     navigate(`/service/${itemSlug}`);
                   }

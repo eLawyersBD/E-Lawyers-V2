@@ -1,4 +1,5 @@
 import React from 'react';
+import { Helmet } from 'react-helmet-async';
 import { motion } from 'motion/react';
 import { FileText, Scale, ShieldCheck, AlertTriangle, RefreshCw, Mail } from 'lucide-react';
 
@@ -43,6 +44,12 @@ const TermsOfService: React.FC = () => {
 
   return (
     <div className="bg-slate-50 dark:bg-slate-950 min-h-screen py-20">
+      <Helmet>
+        <title>Terms of Service | E-Lawyers</title>
+        <meta name="description" content="Review E-Lawyers' Terms of Service governing the use of our website, legal resources, and professional advisory agreements." />
+        <meta name="keywords" content="E-Lawyers terms of service, legal disclaimer, attorney agreement, governing law Bangladesh" />
+        <link rel="canonical" href="https://elawyersbd.com/terms" />
+      </Helmet>
       {/* Hero */}
       <div className="bg-gradient-to-br from-slate-900 to-slate-800 py-20 px-4 text-center mb-16">
         <motion.div

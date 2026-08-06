@@ -1,0 +1,1522 @@
+{
+  "Civil Litigation": {
+    "Service Name": "Civil Litigation",
+    "Details (English)": "We professionally handle strategic legal assistance, necessary documentation, and court representation for civil disputes, contractual claims, property-related complications, and protection of personal rights.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "50,000",
+    "Maximum Price (BDT)": "250,000",
+    "Notes": "প্রতি মামলা; জটিলতা, আদালত পর্যায় ও নথির পরিমাণভেদে ভিন্ন হতে পারে."
+  },
+  "Specific Performance of Contract": {
+    "Service Name": "Specific Performance of Contract",
+    "Details (English)": "If the terms of the contract are not properly implemented, we help establish your rights through notices, petitions, presentation of evidence, and litigation.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "60,000",
+    "Maximum Price (BDT)": "250,000",
+    "Notes": "প্রতি মামলা; চুক্তির ধরন ও প্রতিপক্ষের প্রতিক্রিয়ার ওপর নির্ভরশীল."
+  },
+  "Injunction & Declaratory Suit": {
+    "Service Name": "Injunction & Declaratory Suit",
+    "Details (English)": "We provide prompt legal action, precise drafting, and effective court support in urgent injunction and declaratory cases to protect rights, possession, or property.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "40,000",
+    "Maximum Price (BDT)": "180,000",
+    "Notes": "প্রতি মামলা; ত্বরিত প্রতিকার প্রয়োজন হলে ফি বাড়তে পারে."
+  },
+  "Land & Property Disputes": {
+    "Service Name": "Land & Property Disputes",
+    "Details (English)": "We provide full support in land and property disputes, including document verification, ownership analysis, possession strategies, and court/arbitration stage.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "50,000",
+    "Maximum Price (BDT)": "300,000",
+    "Notes": "জমির দলিল, দাগ, খতিয়ান ও বিরোধের জটিলতার ওপর ফি নির্ভর করে."
+  },
+  "Criminal Case Representation": {
+    "Service Name": "Criminal Case Representation",
+    "Details (English)": "In criminal cases, we ensure strong and responsible representation on your behalf by analyzing the investigation, charges, evidence, and court proceedings.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "40,000",
+    "Maximum Price (BDT)": "250,000",
+    "Notes": "প্রতি মামলা; গ্রেফতার, হাজিরা ও শুনানির পরিমাণভেদে পরিবর্তিত."
+  },
+  "Bail & Anticipatory Bail": {
+    "Service Name": "Bail & Anticipatory Bail",
+    "Details (English)": "We assist in the preparation of bail and anticipatory bail applications, hearings, and the rapid management of necessary documents in emergency situations.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "প্রতি আবেদন/শুনানি; জরুরিতা ও আদালতভেদে ভিন্ন."
+  },
+  "Complaint Case Handling": {
+    "Service Name": "Complaint Case Handling",
+    "Details (English)": "We are there from start to finish with proper petitions, evidence, documentation, and case management in adversarial cases.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "30,000",
+    "Maximum Price (BDT)": "150,000",
+    "Notes": "প্রতি মামলা; অভিযোগের প্রকৃতি ও আদালত পর্যায়ের ওপর নির্ভর করে."
+  },
+  "Police Case Representation": {
+    "Service Name": "Police Case Representation",
+    "Details (English)": "We protect your rights through document preparation, police station follow-up, and court-related assistance in police-related cases.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "20,000",
+    "Maximum Price (BDT)": "120,000",
+    "Notes": "প্রতি মামলা; তদন্ত/চার্জশিট পর্যায়ের ওপর নির্ভরশীল."
+  },
+  "Writ Petition & Constitutional Remedies": {
+    "Service Name": "Writ Petition & Constitutional Remedies",
+    "Details (English)": "We provide full assistance with writ petitions, supporting documents, and court presentations to obtain constitutional remedies against government or administrative decisions.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "100,000",
+    "Maximum Price (BDT)": "500,000",
+    "Notes": "উচ্চ আদালতভিত্তিক জটিল মামলা; কেস স্ট্র্যাটেজি ও শুনানির সংখ্যা গুরুত্বপূর্ণ."
+  },
+  "Fundamental Right Protection": {
+    "Service Name": "Fundamental Right Protection",
+    "Details (English)": "When fundamental rights are violated, we assist with prompt legal remedies, constitutional arguments, and necessary court filings.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "80,000",
+    "Maximum Price (BDT)": "400,000",
+    "Notes": "উচ্চ গুরুত্বের মামলা; রিট/সংশ্লিষ্ট প্রতিকারভেদে ফি পরিবর্তিত."
+  },
+  "Government & Administrative Disputes": {
+    "Service Name": "Government & Administrative Disputes",
+    "Details (English)": "We seek effective solutions in government and administrative disputes through legal analysis, document preparation, and professional presentation.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "60,000",
+    "Maximum Price (BDT)": "300,000",
+    "Notes": "প্রতি মামলা; প্রশাসনিক স্তর ও নথির জটিলতায় ভিন্ন."
+  },
+  "Family & Personal Dispute Litigation": {
+    "Service Name": "Family & Personal Dispute Litigation",
+    "Details (English)": "We provide strategic case management, mediation, and necessary legal support while maintaining sensitivity in family and personal disputes.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "30,000",
+    "Maximum Price (BDT)": "150,000",
+    "Notes": "প্রতি মামলা; বিষয়বস্তুর সংবেদনশীলতা ও শুনানির সংখ্যা অনুযায়ী."
+  },
+  "Divorce & Maintenance Cases": {
+    "Service Name": "Divorce & Maintenance Cases",
+    "Details (English)": "We provide comprehensive assistance for respectful, effective, and legal solutions to divorce, alimony, and related family disputes.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "25,000",
+    "Maximum Price (BDT)": "100,000",
+    "Notes": "প্রতি মামলা; পারিবারিক সমঝোতা থাকলে খরচ কমতে পারে."
+  },
+  "Custody of Children": {
+    "Service Name": "Custody of Children",
+    "Details (English)": "We assist in custody cases by organizing evidence, strategy, and court presentations, prioritizing the best interests of the child.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "40,000",
+    "Maximum Price (BDT)": "150,000",
+    "Notes": "প্রতি মামলা; অভিভাবকত্বের দাবি ও বিবাদভেদে ভিন্ন."
+  },
+  "Family Settlement Cases": {
+    "Service Name": "Family Settlement Cases",
+    "Details (English)": "We help build fair and sustainable solutions through amicable negotiations to restore peace in families.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "20,000",
+    "Maximum Price (BDT)": "80,000",
+    "Notes": "আলোচনা/ড্রাফটিং-ভিত্তিক সেবা; সমঝোতার জটিলতা অনুযায়ী."
+  },
+  "Case Filing & Documentation": {
+    "Service Name": "Case Filing & Documentation",
+    "Details (English)": "We provide professional support to ensure proper filing, form completion, relevant documents, and case setup before the case begins.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "ডকুমেন্টের পরিমাণ ও জরুরিতার ওপর নির্ভরশীল."
+  },
+  "Court Petition Drafting": {
+    "Service Name": "Court Petition Drafting",
+    "Details (English)": "We provide clear, professional, and court-ready petition drafting services to build a strong legal position.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "8,000",
+    "Maximum Price (BDT)": "40,000",
+    "Notes": "ড্রাফটের ধরণ ও রিভিশন সংখ্যার ওপর নির্ভর করে."
+  },
+  "Evidence & Document Management": {
+    "Service Name": "Evidence & Document Management",
+    "Details (English)": "The strength of a case increases when evidence and documents are neatly arranged—that's why we take great care in organizing, verifying, and preserving them.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "প্রতি কেস; ডকুমেন্ট ভলিউম অনুযায়ী."
+  },
+  "Cause List & Case Tracking": {
+    "Service Name": "Cause List & Case Tracking",
+    "Details (English)": "We keep you updated by regularly tracking cause lists, dates, hearings, and case status.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "মাসিক বা কেস-ভিত্তিক মনিটরিং."
+  },
+  "Judgment & Decree Execution": {
+    "Service Name": "Judgment & Decree Execution",
+    "Details (English)": "After receiving the verdict, we handle the execution, follow-up, and necessary legal processes to implement it.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "20,000",
+    "Maximum Price (BDT)": "100,000",
+    "Notes": "প্রতি কেস; রায় ও সম্পদের ধরন অনুযায়ী."
+  },
+  "Arbitration Support": {
+    "Service Name": "Arbitration Support",
+    "Details (English)": "We assist with documentation, strategy, and representation in the arbitration process to resolve disputes quickly and confidentially.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "50,000",
+    "Maximum Price (BDT)": "250,000",
+    "Notes": "প্রতি সালিশ/প্রজেক্ট; বিরোধের মূল্য ও জটিলতা অনুযায়ী."
+  },
+  "Mediation Services": {
+    "Service Name": "Mediation Services",
+    "Details (English)": "We plan the mediation process, prepare for negotiations, and follow-up to reach a peaceful resolution while maintaining relationships.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "20,000",
+    "Maximum Price (BDT)": "100,000",
+    "Notes": "প্রতি সেশন/প্রজেক্ট; পক্ষের সংখ্যা ও সময়ের ওপর নির্ভরশীল."
+  },
+  "Settlement Negotiation": {
+    "Service Name": "Settlement Negotiation",
+    "Details (English)": "We represent clients in strategic negotiations to reach fair agreements, reducing time, cost, and risk.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "20,000",
+    "Maximum Price (BDT)": "100,000",
+    "Notes": "প্রতি আলোচনা/প্রজেক্ট; সমঝোতার জটিলতা অনুযায়ী."
+  },
+  "Dispute Resolution Advisory": {
+    "Service Name": "Dispute Resolution Advisory",
+    "Details (English)": "Getting the right advice early in a conflict minimizes damage—so we design solution-focused strategies, risk analyses, and next steps.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "পরামর্শভিত্তিক; সমস্যার বিস্তৃতি অনুযায়ী."
+  },
+  "Appeal Preparation": {
+    "Service Name": "Appeal Preparation",
+    "Details (English)": "We assist with appeal preparation, drafting, document preparation, and strategy for taking further legal action against the verdict.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "50,000",
+    "Maximum Price (BDT)": "250,000",
+    "Notes": "প্রতি আপিল; মূল মামলার কাগজপত্র ও রেকর্ডের ওপর নির্ভরশীল."
+  },
+  "Revision & Review Petition": {
+    "Service Name": "Revision & Review Petition",
+    "Details (English)": "We provide reasonable representation and thorough preparation in revision and review petitions to reconsider erroneous or incomplete decisions.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "40,000",
+    "Maximum Price (BDT)": "200,000",
+    "Notes": "প্রতি পিটিশন; বিচারিক স্তর ও রেকর্ডভেদে."
+  },
+  "High Court Litigation Support": {
+    "Service Name": "High Court Litigation Support",
+    "Details (English)": "We assist with high-quality drafting, argumentation, document preparation, and representation in complex cases at the High Court level.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "100,000",
+    "Maximum Price (BDT)": "500,000",
+    "Notes": "উচ্চ আদালতভিত্তিক কেস; শুনানি ও সময়সীমা গুরুত্বপূর্ণ."
+  },
+  "Legal Opinion & Strategy": {
+    "Service Name": "Legal Opinion & Strategy",
+    "Details (English)": "We provide clear legal opinions, risk analysis, and realistic strategies to make the right decisions.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "প্রজেক্ট/পরামর্শভিত্তিক; বিষয়বস্তুর গভীরতার ওপর নির্ভর করে."
+  },
+  "Partnership Firm Return": {
+    "Service Name": "Partnership Firm Return",
+    "Details (English)": "We prepare returns according to the partnership firm's income and expenses, partners' contributions, and applicable laws.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "30,000",
+    "Notes": "বার্ষিক রিটার্ন; অংশীদার ও হিসাবের জটিলতা অনুযায়ী."
+  },
+  "TIN Correction / Update": {
+    "Service Name": "TIN Correction / Update",
+    "Details (English)": "We provide full assistance in correcting, updating and fixing incorrect TIN information and online records.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "1,000",
+    "Maximum Price (BDT)": "5,000",
+    "Notes": "এককালীন; সংশোধনের ধরন অনুযায়ী."
+  },
+  "Withholding Tax (TDS) Management": {
+    "Service Name": "Withholding Tax (TDS) Management",
+    "Details (English)": "We provide accurate assistance in tax deduction at source, monthly accounting, timely filing, and record maintenance.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "মাসিক/ত্রৈমাসিক; ট্রানজ্যাকশনের পরিমাণ অনুযায়ী."
+  },
+  "Advance Income Tax (AIT) Advisory": {
+    "Service Name": "Advance Income Tax (AIT) Advisory",
+    "Details (English)": "We provide strategic advice and planning to determine advance income tax calculations, applicable benefits, and liabilities.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "40,000",
+    "Notes": "পরামর্শভিত্তিক; ব্যবসার ধরন ও আমদানি/লেনদেনভেদে."
+  },
+  "Minimum Tax Calculation": {
+    "Service Name": "Minimum Tax Calculation",
+    "Details (English)": "We calculate accurately according to minimum tax determination rules, turnover, and applicable laws.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "এককালীন বা বার্ষিক; সত্তার ধরন অনুযায়ী."
+  },
+  "Legal Tax Minimization Strategy": {
+    "Service Name": "Legal Tax Minimization Strategy",
+    "Details (English)": "We arrange planning, exemptions, investments and structural solutions to reduce the tax burden within the legal framework.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "পরামর্শভিত্তিক; ব্যবসার আকার ও কর জটিলতার ওপর নির্ভরশীল."
+  },
+  "Investment Tax Rebate Planning": {
+    "Service Name": "Investment Tax Rebate Planning",
+    "Details (English)": "We plan, select eligible investments, and analyze accounts to maximize investment-based tax rebates.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "25,000",
+    "Notes": "পরিকল্পনা/পরামর্শ; ব্যক্তিগত বা কর্পোরেট পর্যায়ে."
+  },
+  "Statement of Assets & Liabilities": {
+    "Service Name": "Statement of Assets & Liabilities",
+    "Details (English)": "We present our financial position clearly and precisely by preparing a statement of assets and liabilities.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "25,000",
+    "Notes": "এককালীন; তথ্যের পরিমাণ অনুযায়ী."
+  },
+  "Tax Assessment & Hearing Support": {
+    "Service Name": "Tax Assessment & Hearing Support",
+    "Details (English)": "We provide full assistance in tax assessments, notices, explanations, hearing preparation, and presentations before authorities.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "80,000",
+    "Notes": "প্রতি কেস; আপত্তি/শুনানির পর্যায় অনুযায়ী."
+  },
+  "Transfer Pricing Advisory": {
+    "Service Name": "Transfer Pricing Advisory",
+    "Details (English)": "We provide transfer pricing advice, taking into account associated party transactions, documentation, and compliance.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "100,000",
+    "Maximum Price (BDT)": "500,000",
+    "Notes": "বিশেষায়িত কর সেবা; বড় কর্পোরেট/ক্রস-বর্ডার লেনদেনভিত্তিক."
+  },
+  "Tax Audit Support": {
+    "Service Name": "Tax Audit Support",
+    "Details (English)": "We systematically manage the necessary records, explanations, reports, and reconciliations during tax audits.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "30,000",
+    "Maximum Price (BDT)": "150,000",
+    "Notes": "প্রতি অডিট; রেকর্ডের প্রস্তুতি ও ঝুঁকিভেদে."
+  },
+  "Capital Gain Tax Advisory": {
+    "Service Name": "Capital Gain Tax Advisory",
+    "Details (English)": "We clearly organize capital gains tax calculations and planning in the event of the sale of property or investments.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "পরামর্শভিত্তিক; সম্পদ বিক্রয়ের ধরন অনুযায়ী."
+  },
+  "Tax Refund Processing": {
+    "Service Name": "Tax Refund Processing",
+    "Details (English)": "We assist with the refund process, paperwork, application, and follow-up if overpayment of taxes occurs.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "30,000",
+    "Notes": "প্রতি আবেদন; রিফান্ড দাবির জটিলতার ওপর নির্ভরশীল."
+  },
+  "Tax Health Check": {
+    "Service Name": "Tax Health Check",
+    "Details (English)": "We perform a comprehensive tax health check by analyzing current tax compliance, risks, deficiencies, and optimization opportunities.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "40,000",
+    "Notes": "পরীক্ষা/অডিট-স্টাইল রিভিউ; ব্যবসার আকারভেদে."
+  },
+  "Mushak 9.1 Return": {
+    "Service Name": "Mushak 9.1 Return",
+    "Details (English)": "We ensure compliance by preparing, verifying and submitting monthly VAT returns (Mushak 9.1).",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "30,000",
+    "Notes": "মাসিক; VAT ট্রানজ্যাকশনের ওপর নির্ভরশীল."
+  },
+  "VAT Deduction at Source (VDS)": {
+    "Service Name": "VAT Deduction at Source (VDS)",
+    "Details (English)": "We provide full assistance in VAT deduction at source, determination of correct rates, record keeping, and filing.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "25,000",
+    "Notes": "মাসিক/ত্রৈমাসিক; পেমেন্ট ভলিউমভেদে."
+  },
+  "Input Tax Credit (ITC) Calculation": {
+    "Service Name": "Input Tax Credit (ITC) Calculation",
+    "Details (English)": "We calculate input tax credit, verify the amount claimable, and prepare consolidated accounts.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "মাসিক/কেস-ভিত্তিক; নথির পরিমাণ অনুযায়ী."
+  },
+  "Industry-wise VAT Planning": {
+    "Service Name": "Industry-wise VAT Planning",
+    "Details (English)": "We offer custom plans for industry-specific VAT structures, risk, savings, and compliance optimization.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "পরামর্শভিত্তিক; শিল্পভেদে সেবা কাস্টমাইজড."
+  },
+  "VAT Audit Support": {
+    "Service Name": "VAT Audit Support",
+    "Details (English)": "We provide full support during VAT audits in record preparation, explanations, replies, and coordination with authorities.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "30,000",
+    "Maximum Price (BDT)": "150,000",
+    "Notes": "প্রতি অডিট; স্কোপ ও নথির জটিলতা অনুযায়ী."
+  },
+  "VAT Refund & Adjustment": {
+    "Service Name": "VAT Refund & Adjustment",
+    "Details (English)": "We handle the documentation, application, and follow-up process for additional VAT refunds or adjustments.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "প্রজেক্ট-ভিত্তিক; রিফান্ড দাবির জটিলতায় ভিন্ন."
+  },
+  "Import VAT & Customs Advisory": {
+    "Service Name": "Import VAT & Customs Advisory",
+    "Details (English)": "We provide strategic advice on VAT, customs duties, documentation and clearance risks at the import stage.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "প্রজেক্টভিত্তিক; আমদানি পণ্য ও HS কোড অনুযায়ী."
+  },
+  "Board Meeting & AGM Documentation": {
+    "Service Name": "Board Meeting & AGM Documentation",
+    "Details (English)": "We legally prepare notices, agendas, attendance lists, records and related documents for board meetings and AGMs.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "প্রতি সভা/বার্ষিক প্রক্রিয়া; কোম্পানির আকার অনুযায়ী."
+  },
+  "Minutes Preparation & Resolution Drafting": {
+    "Service Name": "Minutes Preparation & Resolution Drafting",
+    "Details (English)": "We provide drafting services for meeting minutes, resolutions, and corporate authorizations in the correct format.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "প্রতি ডকুমেন্ট/সেশন; সংশোধনের পরিমাণ অনুযায়ী."
+  },
+  "Share Register Maintenance": {
+    "Service Name": "Share Register Maintenance",
+    "Details (English)": "We ensure legal records by regularly updating, verifying, and maintaining the shareholder register.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "মাসিক/বার্ষিক; শেয়ার ট্রান্স্যাকশনের ওপর নির্ভরশীল."
+  },
+  "Statutory Register Maintenance": {
+    "Service Name": "Statutory Register Maintenance",
+    "Details (English)": "We accurately create, update and maintain statutory registers in accordance with applicable corporate regulations.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "মাসিক/বার্ষিক; রেকর্ডের পরিমাণ অনুযায়ী."
+  },
+  "Corporate Record Keeping": {
+    "Service Name": "Corporate Record Keeping",
+    "Details (English)": "We help you organize and maintain meetings, decisions, shares, registers, and compliance records.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "25,000",
+    "Notes": "চলমান কমপ্লায়েন্স সাপোর্ট; ডকুমেন্ট ভলিউমভেদে."
+  },
+  "Share Transfer & Allotment": {
+    "Service Name": "Share Transfer & Allotment",
+    "Details (English)": "We properly prepare resolutions, forms, entries and RJSC adjustments in case of share transfer or allotment.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "প্রতি ট্রানজ্যাকশন; শেয়ারের সংখ্যার ওপর নির্ভরশীল."
+  },
+  "Company Name Change": {
+    "Service Name": "Company Name Change",
+    "Details (English)": "We complete the necessary searches, approvals, resolutions, and RJSC submissions for company name changes.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "এককালীন; নাম অনুমোদন ও ফাইলিংয়ের ওপর নির্ভরশীল."
+  },
+  "Memorandum & Articles Amendment": {
+    "Service Name": "Memorandum & Articles Amendment",
+    "Details (English)": "We professionally handle the legal drafting, approval, and filing process for MOA and AOA amendments.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "20,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "সংশোধনের পরিধি অনুযায়ী; ডকুমেন্ট জটিল হলে ফি বাড়তে পারে."
+  },
+  "Business Structure Advisory": {
+    "Service Name": "Business Structure Advisory",
+    "Details (English)": "We provide strategic advice on selecting the right legal structure for your business, risk analysis, and compliance planning.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "পরামর্শভিত্তিক; ব্যবসার ধরন, অংশীদার ও স্কেল অনুযায়ী."
+  },
+  "Joint Venture (JV) Formation": {
+    "Service Name": "Joint Venture (JV) Formation",
+    "Details (English)": "We assist with agreements, structures, approvals, and relevant filings for the formation of JVs between domestic and foreign partners.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "50,000",
+    "Maximum Price (BDT)": "200,000",
+    "Notes": "প্রজেক্টভিত্তিক; আন্তর্জাতিক শর্ত ও অংশীদারি কাঠামো অনুযায়ী."
+  },
+  "Foreign Company Branch Office": {
+    "Service Name": "Foreign Company Branch Office",
+    "Details (English)": "We provide approvals, documentation, compliance, and filing support for establishing a branch office of a foreign company in Bangladesh.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "50,000",
+    "Maximum Price (BDT)": "200,000",
+    "Notes": "প্রজেক্টভিত্তিক; BOI/অনুমোদন ও সরকারি ফি আলাদা হতে পারে."
+  },
+  "General Bookkeeping": {
+    "Service Name": "General Bookkeeping",
+    "Details (English)": "Maintain daily transactions, journals, ledgers, and general accounting in an orderly manner.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "মাসিক; ছোট ব্যবসার জন্য বাজারে সাধারণত এই পরিসর দেখা যায়."
+  },
+  "Bank Reconciliation": {
+    "Service Name": "Bank Reconciliation",
+    "Details (English)": "We create accurate reconciliations by combining bank statements, cash books, and books of accounts.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "12,000",
+    "Notes": "মাসিক; ট্রানজ্যাকশন সংখ্যা অনুযায়ী."
+  },
+  "Accounts Payable & Receivable": {
+    "Service Name": "Accounts Payable & Receivable",
+    "Details (English)": "We provide complete support in managing accounts receivable, billing, collection, and payment schedules.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "মাসিক; ইনভয়েস ভলিউম অনুযায়ী."
+  },
+  "Monthly Financial Reporting": {
+    "Service Name": "Monthly Financial Reporting",
+    "Details (English)": "We prepare regular reports, summaries, and analyses to get a clear picture of your financial position every month.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "25,000",
+    "Notes": "মাসিক; রিপোর্টের গভীরতা অনুযায়ী."
+  },
+  "Accounting Software Setup": {
+    "Service Name": "Accounting Software Setup",
+    "Details (English)": "We do accounting software setup, chart of accounts, configuration, and user training.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "30,000",
+    "Notes": "এককালীন; সফটওয়্যার ও কাস্টমাইজেশনের স্তর অনুযায়ী."
+  },
+  "Financial Statement Preparation": {
+    "Service Name": "Financial Statement Preparation",
+    "Details (English)": "We prepare income and expenditure statements, balance sheets, cash flows, and necessary financial statements.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "বার্ষিক/প্রজেক্টভিত্তিক; হিসাবের জটিলতা অনুযায়ী."
+  },
+  "Finance Outsourcing (BPO)": {
+    "Service Name": "Finance Outsourcing (BPO)",
+    "Details (English)": "We handle accounting, reporting, coordination, and support through full or partial finance team outsourcing.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "25,000",
+    "Maximum Price (BDT)": "150,000",
+    "Notes": "মাসিক; টিম সাইজ ও আউটসোর্সড স্কোপ অনুযায়ী."
+  },
+  "Payroll Processing": {
+    "Service Name": "Payroll Processing",
+    "Details (English)": "We manage payroll to ensure employee payroll calculations, deductions, allowances, overtime, and timely payments.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "25,000",
+    "Notes": "মাসিক; কর্মীর সংখ্যা ও পে-কম্পোনেন্ট অনুযায়ী."
+  },
+  "Employee Onboarding": {
+    "Service Name": "Employee Onboarding",
+    "Details (English)": "We provide professional assistance with new employee post-hire documents, orientation, policies, and office setup.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "প্রতি নিয়োগ; অনবোর্ডিং ধাপের সংখ্যার ওপর নির্ভরশীল."
+  },
+  "Attendance & Leave Tracking": {
+    "Service Name": "Attendance & Leave Tracking",
+    "Details (English)": "We provide systematic tracking support to control attendance, leave, absence, and recording systems.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "12,000",
+    "Notes": "মাসিক; কর্মীর সংখ্যা ও সফটওয়্যার ব্যবহারের ওপর নির্ভরশীল."
+  },
+  "Performance Appraisal": {
+    "Service Name": "Performance Appraisal",
+    "Details (English)": "We assist in employee performance evaluation, scoring, feedback, and development planning.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "মাসিক/বার্ষিক; appraisal কাঠামো অনুযায়ী."
+  },
+  "HR Policy Development": {
+    "Service Name": "HR Policy Development",
+    "Details (English)": "We prepare effective HR policies, handbooks and SOPs according to the organization's culture and laws.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "এককালীন/প্রজেক্ট; নীতির গভীরতা অনুযায়ী."
+  },
+  "Labor Law Compliance": {
+    "Service Name": "Labor Law Compliance",
+    "Details (English)": "We help maintain employee-related compliance, documentation, and processes in accordance with Bangladesh Labor Law.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "চলমান কমপ্লায়েন্স; প্রতিষ্ঠানের আকারভেদে."
+  },
+  "PF & Gratuity Management": {
+    "Service Name": "PF & Gratuity Management",
+    "Details (English)": "We handle the administrative management of provident funds, gratuity, and related accounting.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "40,000",
+    "Notes": "মাসিক/বার্ষিক; নীতিমালা ও কর্মী কাঠামো অনুযায়ী."
+  },
+  "Exit & Settlement": {
+    "Service Name": "Exit & Settlement",
+    "Details (English)": "We professionally complete employee departures, final accounts, benefit settlements, and document closeouts.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "25,000",
+    "Notes": "প্রতি এক্সিট; সেবার ধাপ ও কর্মীর স্তর অনুযায়ী."
+  },
+  "Income Tax Training": {
+    "Service Name": "Income Tax Training",
+    "Details (English)": "We provide training on personal and corporate income tax, return preparation, practical compliance, and case-based examples.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "প্রতি ব্যাচ/সেশন; অংশগ্রহণকারী সংখ্যা ও মেয়াদ অনুযায়ী."
+  },
+  "VAT & Customs Deep Dive": {
+    "Service Name": "VAT & Customs Deep Dive",
+    "Details (English)": "We conduct in-depth and practical training on the principles, practical application, filing, and problem solving of VAT and customs.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "প্রতি ব্যাচ/ওয়ার্কশপ; বিষয়বস্তুর গভীরতা অনুযায়ী."
+  },
+  "Bar Council Exam Prep": {
+    "Service Name": "Bar Council Exam Prep",
+    "Details (English)": "We teach law concepts, mock tests, guidelines, and exam-focused strategies in preparation for the Bar Council exam.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "40,000",
+    "Notes": "প্রতি কোর্স/ব্যাচ; কোর্স ডিউরেশন অনুযায়ী."
+  },
+  "High Court Enrollment Prep": {
+    "Service Name": "High Court Enrollment Prep",
+    "Details (English)": "We provide the necessary legal knowledge, question-based practice, and practical guidelines in preparation for High Court Enrollment.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "প্রতি কোর্স/ব্যাচ; প্রস্তুতির স্তর অনুযায়ী."
+  },
+  "Practical Accounting Workshop": {
+    "Service Name": "Practical Accounting Workshop",
+    "Details (English)": "We conduct hands-on workshops on real business examples, bookkeeping, reporting, and software-based accounting.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "প্রতি ওয়ার্কশপ; মডিউল ও সফটওয়্যার কভারেজ অনুযায়ী."
+  },
+  "MS Office for Professionals": {
+    "Service Name": "MS Office for Professionals",
+    "Details (English)": "We provide practical training to develop Excel, Word, PowerPoint, and professional documentation skills.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "25,000",
+    "Notes": "প্রতি কোর্স/ব্যাচ; সফটওয়্যার ও মডিউলভেদে."
+  },
+  "Leadership & Management": {
+    "Service Name": "Leadership & Management",
+    "Details (English)": "We provide developmental training on leadership, team management, decision-making, and effective communication in the workplace.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "প্রতি সেমিনার/ওয়ার্কশপ; অংশগ্রহণকারী প্রোফাইল অনুযায়ী."
+  },
+  "Corporate Law Seminar": {
+    "Service Name": "Corporate Law Seminar",
+    "Details (English)": "We organize seminars on corporate law, RJSC, board governance, and real case studies.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "75,000",
+    "Notes": "প্রতি সেমিনার; অতিথি বক্তা/আয়োজনের স্কেল অনুযায়ী."
+  },
+  "Mushak 4.3 – Declaration of Input-Output Coefficient": {
+    "Service Name": "Mushak 4.3 – Declaration of Input-Output Coefficient",
+    "Details (English)": "The Declaration of Input-Output Coefficient is a mandatory VAT document that specifies the quantity of raw materials, inputs, and packaging materials required to produce a specific quantity of finished goods. It serves as the basis for VAT compliance, production monitoring, and input tax credit verification by the VAT authority. E-Lawyers can assist businesses in preparing, reviewing, updating, and submitting Input-Output Coefficient declarations in accordance with the VAT and SD Act, 2012, ensuring full compliance and minimizing VAT-related risks.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "সহগের জটিলতা ও উৎপাদন খাতের ওপর নির্ভরশীল।"
+  },
+  "Mushak 4.4 – Application for Disposal of Unused or Unusable Input": {
+    "Service Name": "Mushak 4.4 – Application for Disposal of Unused or Unusable Input",
+    "Details (English)": "This form is used when a business seeks approval from the VAT authority to dispose of unused, obsolete, damaged, or unusable inputs that can no longer be utilized in production or business operations. Proper approval is essential to avoid future VAT disputes and penalties. E-Lawyers can help prepare the application, compile supporting documents, coordinate with VAT officials, and ensure that the disposal process is conducted in compliance with applicable VAT regulations.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "8,000",
+    "Maximum Price (BDT)": "30,000",
+    "Notes": "ধ্বংস প্রক্রিয়ার পরিধি ও সময়ের ওপর নির্ভরশীল।"
+  },
+  "Mushak 4.5 – Application for Disposal of Goods Damaged or Destroyed by Accident": {
+    "Service Name": "Mushak 4.5 – Application for Disposal of Goods Damaged or Destroyed by Accident",
+    "Details (English)": "This form is required when goods are damaged, destroyed, or rendered unusable due to accidents, natural disasters, fire, or other unforeseen circumstances. Businesses must obtain approval before disposal to maintain proper VAT records. E-Lawyers can support clients by preparing the necessary documentation, communicating with VAT authorities, and ensuring compliance with legal and procedural requirements related to damaged inventory disposal.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "40,000",
+    "Notes": "ক্ষয়ক্ষতির পরিমাণ ও কর্তৃপক্ষের সমন্বয় সাপেক্ষে।"
+  },
+  "Mushak 6.1 – Purchase Account Register": {
+    "Service Name": "Mushak 6.1 – Purchase Account Register",
+    "Details (English)": "The Purchase Account Register records all purchases made by a VAT-registered business, including information about suppliers, invoices, VAT amounts, and input tax credits. Maintaining an accurate register is crucial for VAT return preparation and compliance. E-Lawyers can assist in designing, maintaining, reviewing, and auditing purchase records to ensure accuracy and compliance with VAT laws.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "25,000",
+    "Notes": "ক্রয় চালানের পরিমাণ ও জটিলতার ওপর নির্ভরশীল।"
+  },
+  "Mushak 6.2 – Sales Account Register": {
+    "Service Name": "Mushak 6.2 – Sales Account Register",
+    "Details (English)": "The Sales Account Register contains detailed information regarding all sales transactions conducted by a business. It records sales value, VAT charged, customer information, and invoice details. This register serves as a key source for preparing VAT returns and verifying tax liabilities. E-Lawyers can help businesses establish compliant record-keeping systems and conduct regular VAT reviews to ensure proper reporting.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "25,000",
+    "Notes": "বিক্রয় চালানের পরিমাণ ও জটিলতার ওপর নির্ভরশীল।"
+  },
+  "Mushak 6.2.1 – Purchase-Sales Account Register": {
+    "Service Name": "Mushak 6.2.1 – Purchase-Sales Account Register",
+    "Details (English)": "The Purchase-Sales Account Register is a consolidated record that combines both purchase and sales information in a single register. It provides a comprehensive overview of business transactions and facilitates VAT compliance and reporting. E-Lawyers can assist in maintaining this register, reconciling transaction records, and ensuring consistency between accounting records and VAT returns.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "6,000",
+    "Maximum Price (BDT)": "30,000",
+    "Notes": "ক্রয় ও বিক্রয় উভয় খাতের লেনদেনের পরিমাণভেদে।"
+  },
+  "Mushak 6.3 – Tax Invoice": {
+    "Service Name": "Mushak 6.3 – Tax Invoice",
+    "Details (English)": "A Tax Invoice is the primary VAT document issued by a registered business for taxable supplies. It contains essential information such as supplier details, buyer details, VAT registration number, invoice value, and VAT amount. Proper issuance of tax invoices is mandatory under VAT law. E-Lawyers can provide guidance on invoice formatting, compliance requirements, and VAT documentation procedures.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "4,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "এককালীন সেটআপ ও ফরম্যাটিং নির্দেশিকা।"
+  },
+  "Mushak 6.4 – Invoice for Contractual Manufacturing": {
+    "Service Name": "Mushak 6.4 – Invoice for Contractual Manufacturing",
+    "Details (English)": "This invoice is used when goods are manufactured on behalf of another party under a contractual manufacturing arrangement. It records the movement and processing of goods under the contract manufacturing framework. E-Lawyers can advise on contractual manufacturing compliance, documentation requirements, and VAT implications associated with such transactions.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "40,000",
+    "Notes": "চুক্তির ধরন ও উৎপাদন প্রক্রিয়ার ওপর নির্ভরশীল।"
+  },
+  "Mushak 6.5 – Invoice for Transfer of Goods for Entity with Central Registration": {
+    "Service Name": "Mushak 6.5 – Invoice for Transfer of Goods for Entity with Central Registration",
+    "Details (English)": "This invoice is used for transferring goods between different units, branches, or establishments operating under a Central VAT Registration. It helps maintain proper documentation of internal stock movements and VAT compliance. E-Lawyers can assist businesses in implementing appropriate transfer documentation procedures and ensuring compliance with central registration requirements.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "25,000",
+    "Notes": "শাখার সংখ্যা ও স্থানান্তর প্রক্রিয়াভেদে ভিন্ন।"
+  },
+  "Mushak 6.6 – Withholding VAT Certificate (VDS Certificate)": {
+    "Service Name": "Mushak 6.6 – Withholding VAT Certificate (VDS Certificate)",
+    "Details (English)": "A Withholding VAT Certificate is issued when VAT is deducted at source by an authorized withholding entity. This certificate serves as proof of VAT deduction and is essential for claiming adjustments and maintaining accurate VAT records. E-Lawyers can assist in obtaining, verifying, reconciling, and documenting VDS certificates for proper VAT compliance.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "উৎস কর্তন ও চালানের পরিমাণের ওপর নির্ভরশীল।"
+  },
+  "Mushak 6.7 – Credit Note": {
+    "Service Name": "Mushak 6.7 – Credit Note",
+    "Details (English)": "A Credit Note is issued to reduce the value of a previously issued tax invoice due to returns, discounts, cancellations, or pricing adjustments. It ensures that VAT liabilities are adjusted accurately. E-Lawyers can help businesses prepare compliant credit notes and maintain proper VAT adjustment records.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "4,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "সমন্বয় চালানের পরিমাণের ওপর নির্ভরশীল।"
+  },
+  "Mushak 6.8 – Debit Note": {
+    "Service Name": "Mushak 6.8 – Debit Note",
+    "Details (English)": "A Debit Note is issued when the value of a previously issued tax invoice needs to be increased due to additional charges, price revisions, or correction of under-billed amounts. It ensures proper VAT accounting and reporting. E-Lawyers can provide guidance on issuing debit notes and ensuring accurate VAT treatment of adjustments.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "4,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "সমন্বয় চালানের পরিমাণের ওপর নির্ভরশীল।"
+  },
+  "Mushak 6.9 – Turnover Tax Invoice": {
+    "Service Name": "Mushak 6.9 – Turnover Tax Invoice",
+    "Details (English)": "A Turnover Tax Invoice is issued by businesses operating under the turnover tax scheme instead of the standard VAT regime. It documents taxable supplies made by turnover taxpayers and supports compliance with turnover tax regulations. E-Lawyers can assist businesses in determining eligibility, maintaining proper documentation, and ensuring compliance with turnover tax obligations.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "4,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "টার্নওভারের পরিমাণ ও প্রযোজ্যতা সাপেক্ষে।"
+  },
+  "Individual Income Tax Return Submission": {
+    "Service Name": "Individual Income Tax Return Submission",
+    "Details (English)": "We prepare and file accurate income tax returns by verifying personal income, expenses, investments, deductions, and compliance.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "10,000",
+    "Notes": "একক করদাতা; সাধারণ থেকে মাঝারি জটিলতা."
+  },
+  "Corporate Tax Return Submission": {
+    "Service Name": "Corporate Tax Return Submission",
+    "Details (English)": "We prepare tax returns by analyzing the company's income statement, expense records, taxable income, and necessary attachments.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "বার্ষিক রিটার্ন; কোম্পানির লেনদেনের পরিমাণভেদে."
+  },
+  "NGO Tax Return Submission": {
+    "Service Name": "NGO Tax Return Submission",
+    "Details (English)": "We file returns for NGOs and trusts, taking into account their special compliance, transparency of income and expenditure, and legal requirements.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "40,000",
+    "Notes": "বার্ষিক ফাইলিং; সংস্থা-ভেদে নীতিগত ভিন্নতা থাকে."
+  },
+  "Tax Certificate Withdrawal": {
+    "Service Name": "Tax Certificate Withdrawal",
+    "Details (English)": "After completing the necessary verification, we complete the application, documentation, and follow-up for the tax clearance certificate.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "এককালীন; প্রয়োজনীয় যাচাইয়ের স্তর অনুযায়ী."
+  },
+  "RJSC Company Registration (Private Limited)": {
+    "Service Name": "RJSC Company Registration (Private Limited)",
+    "Details (English)": "We provide name clearance, incorporation documents, form submission, and post-registration support for new company registration.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "এককালীন; সরকারি ফি আলাদা, কোম্পানির ধরনভেদে."
+  },
+  "Partnership Firm Registration (RJSC)": {
+    "Service Name": "Partnership Firm Registration (RJSC)",
+    "Details (English)": "We complete the agreement, documentation, and applicable filing process for partnership firm registration.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "এককালীন; পার্টনারসংখ্যা ও ড্রাফটের জটিলতা অনুযায়ী."
+  },
+  "E-TIN Registration": {
+    "Service Name": "E-TIN Registration",
+    "Details (English)": "Collect the necessary information, complete the online application and follow-up for registering a new Tax Identification Number (e-TIN).",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "1,000",
+    "Maximum Price (BDT)": "5,000",
+    "Notes": "এককালীন সেবা; ডকুমেন্ট প্রস্তুতি অনুযায়ী."
+  },
+  "Company BIN Registration": {
+    "Service Name": "Company BIN Registration",
+    "Details (English)": "We handle the entire process from BIN registration, document verification, online application, and follow-up for new businesses.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "এককালীন; ফাইল প্রস্তুতি ও ডকুমেন্টভেদে."
+  },
+  "Monthly VAT Return Submission": {
+    "Service Name": "Monthly VAT Return Submission",
+    "Details (English)": "We provide full support for analyzing business transactions and preparing and filing appropriate VAT returns.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "30,000",
+    "Notes": "মাসিক; লেনদেনের ভলিউম অনুযায়ী."
+  },
+  "Internal Audit Services": {
+    "Service Name": "Internal Audit Services",
+    "Details (English)": "We provide professional support to the audit team in internal controls, verification, risk checks, and reporting.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "প্রজেক্ট/মাসিক; প্রতিষ্ঠানের স্কেল অনুযায়ী."
+  },
+  "Increase of Authorized Capital (RJSC)": {
+    "Service Name": "Increase of Authorized Capital (RJSC)",
+    "Details (English)": "We handle resolutions, related filings, and RJSC compliance to increase authorized capital.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "এককালীন; মূলধন বৃদ্ধির পরিমাণ অনুযায়ী."
+  },
+  "Appointment of Director (RJSC)": {
+    "Service Name": "Appointment of Director (RJSC)",
+    "Details (English)": "We complete the decision, documentation, and RJSC filing process for director appointment or resignation.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "এককালীন; কাগজপত্রের প্রস্তুতি অনুযায়ী."
+  },
+  "Winding Up of Company (RJSC)": {
+    "Service Name": "Winding Up of Company (RJSC)",
+    "Details (English)": "We assist with legal roadmaps, filings, and necessary follow-up during the company closure or winding up process.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "30,000",
+    "Maximum Price (BDT)": "150,000",
+    "Notes": "জটিল কর্পোরেট প্রক্রিয়া; সম্পদ/দায় নিষ্পত্তির ওপর নির্ভরশীল."
+  },
+  "RJSC Annual Return Filing": {
+    "Service Name": "RJSC Annual Return Filing",
+    "Details (English)": "We handle the forms, documents, verification and submission process required for RJSC annual returns.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "বার্ষিক; সরকারি ফি আলাদা হতে পারে."
+  },
+  "Foundation Tax Return Submission": {
+    "Service Name": "Foundation Tax Return Submission",
+    "Details (English)": "We file tax returns for foundations, complying with tax exemptions, audit requirements, and statutory filings.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "40,000",
+    "Notes": "বার্ষিক রিটার্ন; ফাউন্ডেশনের আয়-ব্যয়ের পরিমাণ ও জটিলতার ওপর ভিত্তি করে।"
+  },
+  "Withholding Tax Return Submission": {
+    "Service Name": "Withholding Tax Return Submission",
+    "Details (English)": "Preparation and submission of periodic withholding tax (TDS) returns under NBR guidelines, ensuring compliance.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "প্রতি রিটার্ন; ট্রানজ্যাকশন ও চালানের সংখ্যার ওপর ভিত্তি করে।"
+  },
+  "Tax Payment with Return Filing": {
+    "Service Name": "Tax Payment with Return Filing",
+    "Details (English)": "Assistance in computing final tax liability, processing tax payments via e-payment/challan, and submitting return.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "4,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "পেমেন্ট প্রসেসিং ও রিটার্ন ফাইলিংয়ের সমন্বিত সেবা।"
+  },
+  "Tax Advisory Services": {
+    "Service Name": "Tax Advisory Services",
+    "Details (English)": "Professional tax planning, compliance audits, structuring opinions, and strategic advisory to minimize legal tax risks.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "পরামর্শভিত্তিক; জটিলতা ও সময়সীমার ওপর নির্ভরশীল।"
+  },
+  "Previous Tax Due Processing": {
+    "Service Name": "Previous Tax Due Processing",
+    "Details (English)": "Resolving outstanding tax liabilities, processing delayed returns, and handling penalty computations with the tax office.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "বকেয়া কর ও জরিমানা সংক্রান্ত নিষ্পত্তি প্রক্রিয়া।"
+  },
+  "Withdrawal of Individual Tax Return": {
+    "Service Name": "Withdrawal of Individual Tax Return",
+    "Details (English)": "Processing applications for correction, amendment, or official withdrawal of submitted individual tax returns under rules.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "রিটার্ন সংশোধন বা প্রত্যাহারের আবেদন প্রক্রিয়া।"
+  },
+  "Foundation Incorporation By RJSC": {
+    "Service Name": "Foundation Incorporation By RJSC",
+    "Details (English)": "End-to-end registration of foundations, including MoA/AoA preparation, name clearance, and RJSC registration.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "35,000",
+    "Maximum Price (BDT)": "100,000",
+    "Notes": "নিবন্ধন ও সরকারি ফি অতিরিক্ত; জটিলতা অনুযায়ী নির্ধারিত।"
+  },
+  "NGO Registration by RJSC": {
+    "Service Name": "NGO Registration by RJSC",
+    "Details (English)": "Registration of Non-Governmental Organizations under the societies/companies framework of RJSC, ensuring compliance.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "40,000",
+    "Maximum Price (BDT)": "150,000",
+    "Notes": "এনজিও বিষয়ক ব্যুরো ও আরজেএসসি নিবন্ধন সমন্বয়।"
+  },
+  "Digital Business Identification (DBID) Registration": {
+    "Service Name": "Digital Business Identification (DBID) Registration",
+    "Details (English)": "Obtaining DBID registration from the Ministry of Commerce for e-commerce, f-commerce, and digital business entities.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "4,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "এককালীন সেবা; প্রয়োজনীয় কাগজপত্র ভেরিফিকেশনসহ।"
+  },
+  "RJSC Company Registration (OPC)": {
+    "Service Name": "RJSC Company Registration (OPC)",
+    "Details (English)": "Full registration of One Person Companies (OPC) at RJSC, including MOA/AOA drafting and certificate collection.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "20,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "সরকারি ফি অতিরিক্ত; এককালীন পূর্ণাঙ্গ সেটআপ।"
+  },
+  "RJSC Company Registration (Foreign Shareholder)": {
+    "Service Name": "RJSC Company Registration (Foreign Shareholder)",
+    "Details (English)": "Incorporating private limited companies with foreign equity ownership, branch capital controls, and BIDA liaison support.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "60,000",
+    "Maximum Price (BDT)": "250,000",
+    "Notes": "বিদেশি অংশীদারিত্বের জন্য বিশেষায়িত কর্পোরেট সেবা।"
+  },
+  "Society Registration By RJSC": {
+    "Service Name": "Society Registration By RJSC",
+    "Details (English)": "Registration of non-profit associations, societies, and clubs at RJSC under the Societies Registration Act.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "30,000",
+    "Maximum Price (BDT)": "120,000",
+    "Notes": "সমিতি বা ক্লাবের বিধিমালা ও আরজেএসসি অনুমোদন।"
+  },
+  "E-TIN Recovery": {
+    "Service Name": "E-TIN Recovery",
+    "Details (English)": "Retrieving lost or forgotten Tax Identification Numbers (e-TIN) and updating registered credentials on the NBR portal.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "1,000",
+    "Maximum Price (BDT)": "4,000",
+    "Notes": "টিআইএন পুনরুদ্ধার ও পাসওয়ার্ড রিসেট সেবা।"
+  },
+  "Partnership Firm TIN Registration": {
+    "Service Name": "Partnership Firm TIN Registration",
+    "Details (English)": "Applying for and obtaining the 12-digit Tax Identification Number (e-TIN) for registered partnership firms.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "2,000",
+    "Maximum Price (BDT)": "6,000",
+    "Notes": "অংশীদারি প্রতিষ্ঠানের অংশীদারদের টিআইএন সাপেক্ষে।"
+  },
+  "Company TIN Registration": {
+    "Service Name": "Company TIN Registration",
+    "Details (English)": "Obtaining corporate e-TIN for newly incorporated private limited or public companies from NBR.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "2,000",
+    "Maximum Price (BDT)": "8,000",
+    "Notes": "আরজেএসসি ইনকর্পোরেশন সনদের ভিত্তিতে দ্রুত আবেদন।"
+  },
+  "Proprietorship BIN Registration": {
+    "Service Name": "Proprietorship BIN Registration",
+    "Details (English)": "Obtaining 13-digit Business Identification Number (VAT BIN) for sole proprietorships under the VAT Act 2012.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "10,000",
+    "Notes": "ট্রেড লাইসেন্স ও ব্যাংক অ্যাকাউন্ট ভেরিফিকেশন সাপেক্ষে।"
+  },
+  "Partnership BIN Registration": {
+    "Service Name": "Partnership BIN Registration",
+    "Details (English)": "Obtaining corporate Business Identification Number (VAT BIN) for partnership firms from the NBR VAT system.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "4,000",
+    "Maximum Price (BDT)": "12,000",
+    "Notes": "অংশীদারি দলিল ও ব্যাংক হিসাবের বিবরণ সাপেক্ষে।"
+  },
+  "BIN Correction": {
+    "Service Name": "BIN Correction",
+    "Details (English)": "Correcting errors in business name, address, or details in the online 13-digit VAT BIN profile.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "12,000",
+    "Notes": "এনবিআর অনলাইন ভ্যাট পোর্টালে তথ্য সংশোধন।"
+  },
+  "Category Correction (BIN)": {
+    "Service Name": "Category Correction (BIN)",
+    "Details (English)": "Modifying or correcting the registered service/manufacturing category in the NBR VAT registration profile.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "4,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "ব্যবসায়িক ক্যাটাগরি ও সংশ্লিষ্ট হার সংশোধন।"
+  },
+  "BIN Number Connect to C&F Agent": {
+    "Service Name": "BIN Number Connect to C&F Agent",
+    "Details (English)": "Connecting the 13-digit VAT BIN with the ASYCUDA World system for customs clearance and C&F agent authorization.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "10,000",
+    "Notes": "কাস্টমস পোর্টে আমদানির উদ্দেশ্যে বিআইএন লঙ্কিং।"
+  },
+  "Category Correction (Trade License)": {
+    "Service Name": "Category Correction (Trade License)",
+    "Details (English)": "Correcting or updating the business category listed in city corporation or municipality trade licenses.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "10,000",
+    "Notes": "লাইসেন্সের ধরন সংশোধন ও ফি সমন্বয়।"
+  },
+  "Trade License Renewal": {
+    "Service Name": "Trade License Renewal",
+    "Details (English)": "Filing annual renewals for business trade licenses with city corporations, municipalities, and local governments.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "2,000",
+    "Maximum Price (BDT)": "8,000",
+    "Notes": "বার্ষিক নবায়ন; সরকারি ট্যাক্স ও নবায়ন ফি আলাদা।"
+  },
+  "Trade License Category Update": {
+    "Service Name": "Trade License Category Update",
+    "Details (English)": "Updating or expanding the scope of business operations listed under the trade license category.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "10,000",
+    "Notes": "ব্যবসায়িক ক্ষেত্র পরিবর্তন বা বৃদ্ধির ক্ষেত্রে প্রযোজ্য।"
+  },
+  "Trade License Name Update / Renaming": {
+    "Service Name": "Trade License Name Update / Renaming",
+    "Details (English)": "Processing official business name changes or renaming on the local government trade license.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "4,000",
+    "Maximum Price (BDT)": "12,000",
+    "Notes": "নাম পরিবর্তনের প্রমাণপত্র ও এফিডেভিট প্রয়োজন।"
+  },
+  "Trade License Cancellation": {
+    "Service Name": "Trade License Cancellation",
+    "Details (English)": "Filing applications for official cancellation or surrender of trade licenses for closed business entities.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "10,000",
+    "Notes": "ব্যবসা বন্ধের ঘোষণা ও অনাপত্তি সনদ সংগ্রহ।"
+  },
+  "Trade License for Proprietorship": {
+    "Service Name": "Trade License for Proprietorship",
+    "Details (English)": "Obtaining trade license specifically tailored for sole proprietorship businesses with quick processing.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "10,000",
+    "Notes": "মালিকের আইডি ও ঠিকানার ভিত্তিতে তৈরি।"
+  },
+  "Trade License for Partnership": {
+    "Service Name": "Trade License for Partnership",
+    "Details (English)": "Obtaining trade license for partnership firms, utilizing partnership deed copies and local office setups.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "4,000",
+    "Maximum Price (BDT)": "12,000",
+    "Notes": "অংশীদারিত্বের ভিত্তিতে ট্রেড লাইসেন্স প্রসেসিং।"
+  },
+  "Trade License for Private Limited Company": {
+    "Service Name": "Trade License for Private Limited Company",
+    "Details (English)": "Applying for trade licenses for private limited companies, utilizing incorporation certificates and Form XII.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "কোম্পানি নিবন্ধনের নথিপত্রসহ আবেদন।"
+  },
+  "Trade License Correction": {
+    "Service Name": "Trade License Correction",
+    "Details (English)": "Correcting clerical errors, names, addresses, or structural information on issued trade licenses.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "2,000",
+    "Maximum Price (BDT)": "8,000",
+    "Notes": "ভুল বানান বা তথ্য সংশোধন প্রক্রিয়া।"
+  },
+  "Fire License": {
+    "Service Name": "Fire License",
+    "Details (English)": "Obtaining Fire Safety Clearance Certificate and Fire License from the Fire Service & Civil Defence department.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "কারখানা ও গুদামের ফায়ার সেফটি প্ল্যান অনুমোদন সাপেক্ষে।"
+  },
+  "Factory License": {
+    "Service Name": "Factory License",
+    "Details (English)": "Registration and licensing of factories under DIFE (Department of Inspection for Factories and Establishments).",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "20,000",
+    "Maximum Price (BDT)": "80,000",
+    "Notes": "লেআউট প্ল্যান ও কারখানা পরিদর্শনের মাধ্যমে লাইসেন্স।"
+  },
+  "Environmental License / Clearance Certificate": {
+    "Service Name": "Environmental License / Clearance Certificate",
+    "Details (English)": "Securing Environmental Clearance Certificate (ECC) from the Department of Environment (DoE) for green/orange/red classes.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "30,000",
+    "Maximum Price (BDT)": "150,000",
+    "Notes": "পরিবেশগত ছাড়পত্র; প্রকল্পের প্রকৃতির ওপর নির্ভরশীল।"
+  },
+  "BSTI Certification / Packaging Approval": {
+    "Service Name": "BSTI Certification / Packaging Approval",
+    "Details (English)": "Obtaining product quality standard certification marks and packaging clearance from BSTI.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "70,000",
+    "Notes": "পণ্যের ল্যাব টেস্ট ও মান যাচাইয়ের ওপর ভিত্তি করে।"
+  },
+  "Drug License": {
+    "Service Name": "Drug License",
+    "Details (English)": "Registration and drug licensing from Directorate General of Drug Administration (DGDA) for retail/wholesale pharmacy.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "25,000",
+    "Maximum Price (BDT)": "100,000",
+    "Notes": "ফার্মাসিস্ট নিয়োগ ও ড্রাগ সুপারভাইজার রিপোর্ট সাপেক্ষে।"
+  },
+  "DOT License": {
+    "Service Name": "DOT License",
+    "Details (English)": "Registration and licensing under the Department of Textiles (DoT) for buying houses and textile mills.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "বস্ত্র অধিদপ্তরে নিবন্ধন; রপ্তানি সহায়ক সেবা।"
+  },
+  "Explosive License": {
+    "Service Name": "Explosive License",
+    "Details (English)": "Specialized licensing for storage, import, or handling of hazardous chemicals/explosives from the Dept of Explosives.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "40,000",
+    "Maximum Price (BDT)": "200,000",
+    "Notes": "বিশেষ সেফটি ভেরিফিকেশন ও পরিদর্শন সাপেক্ষে।"
+  },
+  "Import Registration Certificate (IRC)": {
+    "Service Name": "Import Registration Certificate (IRC)",
+    "Details (English)": "Obtaining IRC from the Office of the Chief Controller of Imports & Exports (CCI&E) for commercial/industrial imports.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "সরকারি নবায়ন ও উৎস কর ফি অতিরিক্ত।"
+  },
+  "Export Registration Certificate (ERC)": {
+    "Service Name": "Export Registration Certificate (ERC)",
+    "Details (English)": "Applying for and securing ERC from CCI&E to legally export products from Bangladesh.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "12,000",
+    "Maximum Price (BDT)": "40,000",
+    "Notes": "ট্রেড লাইসেন্স ও মেম্বারশিপ সার্টিফিকেট সাপেক্ষে।"
+  },
+  "IRC Renewal": {
+    "Service Name": "IRC Renewal",
+    "Details (English)": "Annual renewal of IRC and calculation of import slab-wise renewal fees at CCI&E.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "বার্ষিক নবায়ন; সরকারি স্ল্যাব ভিত্তিক ফি আলাদা।"
+  },
+  "ERC Renewal": {
+    "Service Name": "ERC Renewal",
+    "Details (English)": "Annual renewal of ERC with statutory declarations and association membership compliance.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "4,000",
+    "Maximum Price (BDT)": "12,000",
+    "Notes": "বার্ষিক নবায়ন; দ্রুত ডেলিভারি সমন্বয়।"
+  },
+  "EPB Registration": {
+    "Service Name": "EPB Registration",
+    "Details (English)": "Registering businesses with the Export Promotion Bureau (EPB) for certificates of origin and export incentives.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "30,000",
+    "Notes": "রপ্তানি উদ্দীপক ও সরকারি স্বীকৃতির জন্য।"
+  },
+  "BIDA Registration": {
+    "Service Name": "BIDA Registration",
+    "Details (English)": "Registering industrial projects and foreign/local investment proposals with Bangladesh Investment Development Authority.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "30,000",
+    "Maximum Price (BDT)": "120,000",
+    "Notes": "বিডা ইনভেস্টমেন্ট ও লিয়াজোঁ পারমিশন প্রসেস।"
+  },
+  "Health & Sanitary License": {
+    "Service Name": "Health & Sanitary License",
+    "Details (English)": "Obtaining sanitary and health clearance certificates from local authorities for food/hospitality businesses.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "খাদ্য ও রেস্টুরেন্ট ব্যবসার ক্ষেত্রে বাধ্যতামূলক।"
+  },
+  "Affidavit & Declaration Services": {
+    "Service Name": "Affidavit & Declaration Services",
+    "Details (English)": "Drafting and legal execution of affidavits, name change declarations, and formal statements for official use.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "10,000",
+    "Notes": "ম্যাজিস্ট্রেট বা নোটারি পাবলিক দ্বারা সত্যায়ন খরচ অতিরিক্ত।"
+  },
+  "Deed Preparation & Documentation": {
+    "Service Name": "Deed Preparation & Documentation",
+    "Details (English)": "Professional drafting and legal compilation of property deeds, sales contracts, leases, and agreements.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "8,000",
+    "Maximum Price (BDT)": "30,000",
+    "Notes": "চুক্তি বা দলিলের ধরণ ও পৃষ্ঠা সংখ্যার ওপর নির্ভরশীল।"
+  },
+  "Deed Summary Preparation": {
+    "Service Name": "Deed Summary Preparation",
+    "Details (English)": "Extracting abstract titles, covenants, ownership records, and key provisions from large registry deeds.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "4,000",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "জমির মূল দলিলের সারসংক্ষেপ তৈরি।"
+  },
+  "Legal Notice Drafting": {
+    "Service Name": "Legal Notice Drafting",
+    "Details (English)": "Drafting and sending formal legal notices/registry warnings to resolve disputes pre-litigation.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "নোটিশ প্রেরণ ও রিসিভ কপি নিশ্চিতকরণসহ।"
+  },
+  "Notary Services": {
+    "Service Name": "Notary Services",
+    "Details (English)": "Notarization and legal attestation of documents, affidavits, passports, and transcripts by licensed notaries.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "1,000",
+    "Maximum Price (BDT)": "5,000",
+    "Notes": "প্রতি কপি বা ডিক্লারেশন হিসেবে চার্জ।"
+  },
+  "Case Drafting": {
+    "Service Name": "Case Drafting",
+    "Details (English)": "Professional legal drafting of plaint (Arzi), written statements, applications, and court petitions.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "মামলার ধরণ ও আদালতের স্তর অনুযায়ী নির্ধারিত।"
+  },
+  "NOC (No Objection Certificate)": {
+    "Service Name": "NOC (No Objection Certificate)",
+    "Details (English)": "Drafting and processing No Objection Certificates for property, partition, employment, or municipal approvals.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "2,000",
+    "Maximum Price (BDT)": "8,000",
+    "Notes": "এককালীন অনাপত্তিপত্র প্রস্তুত।"
+  },
+  "High Court Permission": {
+    "Service Name": "High Court Permission",
+    "Details (English)": "Processing credentials and high court license permissions for lower-court advocates or constitutional representation.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "30,000",
+    "Maximum Price (BDT)": "150,000",
+    "Notes": "উচ্চ আদালতে শুনানির জন্য অনুমতিপত্র।"
+  },
+  "Court Hazira": {
+    "Service Name": "Court Hazira",
+    "Details (English)": "Managing court appearance representation, schedule attendance tracking, and daily hazira submissions.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "12,000",
+    "Notes": "প্রতি হাজিরা বা শুনানি ভিত্তিক সেবা।"
+  },
+  "Translation Services": {
+    "Service Name": "Translation Services",
+    "Details (English)": "Official and certified translation of academic transcripts, certificates, and business documentation.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "2,000",
+    "Maximum Price (BDT)": "8,000",
+    "Notes": "নথির পৃষ্ঠা সংখ্যা ও ভাষার ধরনভেদে ভিন্ন হতে পারে।"
+  },
+  "Land Deed Translation": {
+    "Service Name": "Land Deed Translation",
+    "Details (English)": "Accurate, legally compliant English/Bangla translation of registered land deeds, bayna contracts, and registry records.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "4,050",
+    "Maximum Price (BDT)": "15,000",
+    "Notes": "দলিলের পরিভাষা ও দলিলের আকারের ওপর নির্ভরশীল।"
+  },
+  "Nikahnama Translation": {
+    "Service Name": "Nikahnama Translation",
+    "Details (English)": "Official English translation and legal attestation of Islamic marriage contracts (Nikahnama) for visa purposes.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "2,000",
+    "Maximum Price (BDT)": "6,000",
+    "Notes": "সরকারি রেজিষ্ট্রেশন ফি ও নোটারি অতিরিক্ত।"
+  },
+  "Name Declaration": {
+    "Service Name": "Name Declaration",
+    "Details (English)": "Preparing official name corrections, dual-name declarations, and affidavits for passport or bank updates.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "2,000",
+    "Maximum Price (BDT)": "7,000",
+    "Notes": "নাম সংশোধনের এফিডেভিট ও বিজ্ঞপ্তি প্রকাশ।"
+  },
+  "Audit Report Signing (DVS System)": {
+    "Service Name": "Audit Report Signing (DVS System)",
+    "Details (English)": "CA-signed audit reports generated and validated via the ICAB Document Verification System (DVS) for bank/NBR use.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "30,000",
+    "Maximum Price (BDT)": "150,000",
+    "Notes": "আইসিএবি ডিভিএস সিস্টেম অনুযায়ী চার্জ।"
+  },
+  "Audit Report Signing (Non-DVS)": {
+    "Service Name": "Audit Report Signing (Non-DVS)",
+    "Details (English)": "Audit report signing and financial validation for institutions/internal audits not requiring NBR DVS codes.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "এনজিও, ট্রাস্ট ও ইন্টারনাল রিপোর্ট ফাইলিংয়ে প্রযোজ্য।"
+  },
+  "Financial Reporting & Audit Documentation Support": {
+    "Service Name": "Financial Reporting & Audit Documentation Support",
+    "Details (English)": "Helping businesses prepare trial balances, ledger reconciliations, and notes to accounts before official audit begins.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "70,000",
+    "Notes": "অডিট ফেস করার জন্য রেডিমেড বুককিপিং ও সাপোর্ট।"
+  },
+  "Increase of Paid-up Capital (RJSC)": {
+    "Service Name": "Increase of Paid-up Capital (RJSC)",
+    "Details (English)": "Completing the share allotment (Form XV) and capital declaration filings at RJSC to increase paid-up capital.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "মূলধন বৃদ্ধির রিটার্ন ও আরজেএসসি ফাইলিং সাপোর্ট।"
+  },
+  "Business Ownership Change": {
+    "Service Name": "Business Ownership Change",
+    "Details (English)": "Structuring corporate transfer of shares, director updates, and legal changes of ownership for businesses.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "30,000",
+    "Maximum Price (BDT)": "150,000",
+    "Notes": "শেয়ার ট্রান্সফার, এওএ সংশোধন ও লাইসেন্স আপডেট।"
+  },
+  "Business Transfer Compliance (VAT Laws)": {
+    "Service Name": "Business Transfer Compliance (VAT Laws)",
+    "Details (English)": "Ensuring VAT liability declarations, transfer of VAT BIN, and compliance with NBR rules during business acquisition.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "20,000",
+    "Maximum Price (BDT)": "80,000",
+    "Notes": "ভ্যাট আইন অনুযায়ী ব্যবসা স্থানান্তরের ট্যাক্স ছাড়পত্র।"
+  },
+  "Share Allotment (Foreign Director)": {
+    "Service Name": "Share Allotment (Foreign Director)",
+    "Details (English)": "Allotting shares to foreign directors, processing BIDA inward remittance certificates, and RJSC compliance reporting.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "40,000",
+    "Maximum Price (BDT)": "180,000",
+    "Notes": "রেমিট্যান্স প্রুফ ও বিদেশি বিনিয়োগকারীদের কমপ্লায়েন্স।"
+  },
+  "Partnership Firm Ownership Change": {
+    "Service Name": "Partnership Firm Ownership Change",
+    "Details (English)": "Drafting partnership deed modifications, processing partner exit/entry, and updating registrations at RJSC.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "সংশোধিত অংশীদারি চুক্তিপত্র ও আরজেএসসি ফাইলিং।"
+  },
+  "Winding Up of Partnership Firm": {
+    "Service Name": "Winding Up of Partnership Firm",
+    "Details (English)": "Drafting dissolution deed, settlement of accounts, and official cancellation of registration at RJSC.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "অংশীদারি কারবার বন্ধের আইনি নোটিশ ও চুক্তিপত্র।"
+  },
+  "RJSC Documentation & Compliance Support": {
+    "Service Name": "RJSC Documentation & Compliance Support",
+    "Details (English)": "Drafting company resolutions, updating registers, and providing compliance support for RJSC inspections.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "40,000",
+    "Notes": "আরজেএসসি এর নানাবিধ কমপ্লায়েন্স ডকুমেন্টেশন।"
+  },
+  "Removal of Director (RJSC)": {
+    "Service Name": "Removal of Director (RJSC)",
+    "Details (English)": "Processing director removals, drafting board resolutions, calling extraordinary meetings, and filing Form III with RJSC.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "পরিচালক অপসারণের নোটিশ, এজিএম/ইজিএম রেজুলেশন।"
+  },
+  "BGBA Membership": {
+    "Service Name": "BGBA Membership",
+    "Details (English)": "Assistance in preparing documents, applications, and follow-up for Bangladesh Garments Buying House Association membership.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "50,000",
+    "Notes": "নথি সংগ্রহ ও অ্যাসোসিয়েশন আবেদনের সহায়তা।"
+  },
+  "BASIS Membership Update": {
+    "Service Name": "BASIS Membership Update",
+    "Details (English)": "Updating company profile, representative changes, and annual renewals at BASIS (Bangladesh Association of Software and Information Services).",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "8,000",
+    "Maximum Price (BDT)": "30,000",
+    "Notes": "বেসিস প্রোফাইল ও নবায়ন আবেদনের ফলোআপ।"
+  },
+  "IRC Membership": {
+    "Service Name": "IRC Membership",
+    "Details (English)": "Securing mandatory chamber of commerce or trade association memberships needed to obtain and renew the IRC.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "5,000",
+    "Maximum Price (BDT)": "20,000",
+    "Notes": "চেম্বার মেম্বারশিপ বা অ্যাসোসিয়েশন সনদ সংগ্রহ।"
+  },
+  "Association Membership Services": {
+    "Service Name": "Association Membership Services",
+    "Details (English)": "End-to-end consulting for membership in BGMEA, BKMEA, FBCCI, or local chambers of commerce.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "15,000",
+    "Maximum Price (BDT)": "60,000",
+    "Notes": "অ্যাসোসিয়েশন মেম্বারশিপ আবেদন ও ফলোআপ।"
+  },
+  "Professional Fees": {
+    "Service Name": "Professional Fees",
+    "Details (English)": "General advisory, contract review, or specialized consultation hourly and retainer fee packages.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "100,000",
+    "Notes": "পেশাদার আইন ও ব্যবসায়িক পরামর্শ ফি।"
+  },
+  "Legal Fees": {
+    "Service Name": "Legal Fees",
+    "Details (English)": "Hourly rates and case-specific retainer services for litigation, legal opinions, and court representations.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "20,000",
+    "Maximum Price (BDT)": "200,000",
+    "Notes": "মামলা পরিচালনা ও শুনানির কোর্ট ফি অতিরিক্ত।"
+  },
+  "Asset Valuation Report Preparation": {
+    "Service Name": "Asset Valuation Report Preparation",
+    "Details (English)": "Physical inspection, valuation computations, and drafting certified reports of physical/financial assets.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "30,000",
+    "Maximum Price (BDT)": "200,000",
+    "Notes": "সম্পদের মূল্যমান ও পরিমাণের ওপর ভিত্তি করে।"
+  },
+  "ESG/ESRM Compliance Services": {
+    "Service Name": "ESG/ESRM Compliance Services",
+    "Details (English)": "Structuring Environmental, Social & Governance (ESG) guidelines and Environmental & Social Risk Management (ESRM) audits.",
+    "Market Price Segment": "Premium / Custom",
+    "Minimum Price (BDT)": "50,000",
+    "Maximum Price (BDT)": "250,000",
+    "Notes": "কর্পোরেট ইএসজি গাইডলাইন ও অডিট রিপোর্ট।"
+  },
+  "Sponsorship Declaration": {
+    "Service Name": "Sponsorship Declaration",
+    "Details (English)": "Legal drafting and attestation of sponsorship declarations and financial support undertakings for travel/visas.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "10,000",
+    "Notes": "স্পন্সর এফিডেভিট ও নোটারি সত্যায়ন ফি।"
+  },
+  "Relationship Declaration": {
+    "Service Name": "Relationship Declaration",
+    "Details (English)": "Drafting legal declarations of kinship, marital status, or dependency for visa and estate settlement purposes.",
+    "Market Price Segment": "Starter",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "10,000",
+    "Notes": "পারিবারিক সম্পর্কের ঘোষণাপত্র ও এফিডেভিট।"
+  },
+  "Trademark Registration": {
+    "Service Name": "Trademark Registration",
+    "Details (English)": "Search, application, publication and final registration of trademarks at the Department of Patents, Designs and Trademarks (DPDT).",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "10,000",
+    "Maximum Price (BDT)": "35,000",
+    "Notes": "প্রতিটি ক্লাস নবায়ন ও সরকারি গেজেট ফি অতিরিক্ত।"
+  },
+  "Copyright Registration": {
+    "Service Name": "Copyright Registration",
+    "Details (English)": "Filing copyright registration applications for software, artistic works, literature, and designs with the Copyright Office.",
+    "Market Price Segment": "Advanced",
+    "Minimum Price (BDT)": "8,000",
+    "Maximum Price (BDT)": "25,000",
+    "Notes": "পণ্যের স্বত্বাধিকার নিবন্ধন; এককালীন।"
+  },
+  "Certified Copy of Tax File": {
+    "Service Name": "Certified Copy of Tax File",
+    "Details (English)": "Applying for and obtaining certified copies of submitted tax returns and files from the tax authority.",
+    "Market Price Segment": "Standard",
+    "Minimum Price (BDT)": "3,000",
+    "Maximum Price (BDT)": "10,000",
+    "Notes": "আয়কর অফিস থেকে সার্টিফাইড ফাইল কপি উত্তোলনের প্রয়োজনীয় সরকারি ফি ও নোটারি অতিরিক্ত।"
+  }
+}

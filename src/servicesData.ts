@@ -14,7 +14,7 @@ export const serviceCategories = [
     head: "Tax & VAT Management",
     subheads: [
       "Corporate Tax Return Filing", "Tax Compliance & Reporting", "Tax Planning & Advisory",
-      "Individual Tax Services", "VAT Registration & Compliance", "VAT Return Filing",
+      "Individual Tax Services", "NGO Tax Return Submission", "VAT Registration & Compliance", "VAT Return Filing",
       "VAT Advisory", "Tax Audit Support", "Tax Dispute Resolution", "Customs & Duty Consulting",
       "Tax Incentives & Exemptions"
     ]

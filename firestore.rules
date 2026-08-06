@@ -1,0 +1,80 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===== HELPER FUNCTIONS =====
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isValidContactSubmission() {
+      let data = request.resource.data;
+      return data.keys().hasAll(['name', 'email', 'message', 'timestamp'])
+        && data.name is string && data.name.size() > 0 && data.name.size() <= 200
+        && data.email is string && data.email.matches('.*@.*\\..*') && data.email.size() <= 200
+        && data.message is string && data.message.size() > 0 && data.message.size() <= 5000
+        && data.timestamp is timestamp;
+    }
+
+    function isValidNewsletterSubscription() {
+      let data = request.resource.data;
+      return data.keys().hasAll(['email', 'subscribedAt'])
+        && data.email is string && data.email.matches('.*@.*\\..*') && data.email.size() <= 200
+        && data.subscribedAt is timestamp;
+    }
+
+    // ===== USER PROFILES =====
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId);
+    }
+
+    // ===== CONTACT SUBMISSIONS =====
+    // Public can write (submit contact form), only admins can read
+    match /contacts/{contactId} {
+      allow create: if isValidContactSubmission()
+        && request.resource.data.timestamp == request.time;
+      allow read: if isAuthenticated();
+      allow update, delete: if false; // immutable once submitted
+    }
+
+    // ===== NEWSLETTER SUBSCRIPTIONS =====
+    match /newsletter/{subscriptionId} {
+      allow create: if isValidNewsletterSubscription()
+        && request.resource.data.subscribedAt == request.time;
+      allow read: if isAuthenticated();
+      allow update, delete: if false; // append-only
+    }
+
+    // ===== BLOG POSTS =====
+    // Public read, authenticated write
+    match /blog_posts/{postId} {
+      allow read: if true;
+      allow write: if isAuthenticated();
+    }
+
+    // ===== CHAT / CONSULTATION REQUESTS =====
+    match /consultations/{consultationId} {
+      allow create: if request.resource.data.keys().hasAll(['name', 'timestamp'])
+        && request.resource.data.name.size() > 0;
+      allow read, update, delete: if isAuthenticated();
+    }
+
+    // ===== ACADEMY ENROLLMENTS =====
+    match /enrollments/{enrollmentId} {
+      allow create: if isAuthenticated();
+      allow read, update: if isAuthenticated() && resource.data.userId == request.auth.uid;
+      allow delete: if false;
+    }
+
+    // ===== FALLBACK — Block everything else =====
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

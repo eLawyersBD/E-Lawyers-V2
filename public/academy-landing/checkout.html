@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Checkout | E-Lawyers Academy</title>
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="checkout-body">
+
+    <!-- Top Simplified Header -->
+    <header class="checkout-header">
+        <div class="container header-flex-simple">
+            <a href="index.html" class="logo text-decoration-none">
+                <span class="logo-accent">E-Lawyers</span> Academy
+            </a>
+            <div class="secure-badge"><i class="fa-solid fa-lock text-green"></i> <span>SSL Encrypted Checkout</span></div>
+        </div>
+    </header>
+
+    <!-- Main Checkout Section -->
+    <section class="checkout-section section-padding-bottom">
+        <div class="container">
+            <div class="checkout-grid">
+                
+                <!-- Left Column: Value Stack & Summary -->
+                <div class="checkout-left-col">
+                    <!-- Course Summary -->
+                    <div class="summary-box glass-card">
+                        <span class="category-tag">Recorded Program</span>
+                        <h2>Personal Income Tax e-Return Course</h2>
+                        <div class="title-bar text-left margin-left-0"></div>
+                        
+                        <div class="summary-details-list">
+                            <div class="summary-detail-item">
+                                <i class="fa-regular fa-clock"></i>
+                                <div>
+                                    <strong>Duration</strong>
+                                    <span>15+ Hours</span>
+                                </div>
+                            </div>
+                            <div class="summary-detail-item">
+                                <i class="fa-solid fa-cubes"></i>
+                                <div>
+                                    <strong>Modules count</strong>
+                                    <span>09 Comprehensive Modules</span>
+                                </div>
+                            </div>
+                            <div class="summary-detail-item">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                <div>
+                                    <strong>Certificate</strong>
+                                    <span>Verifiable Certificate Included</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Value Stack -->
+                    <div class="value-stack-box glass-card">
+                        <h3>What You Will Get (Value Stack):</h3>
+                        <ul class="value-stack-list">
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <strong>Full Recorded Course Access:</strong>
+                                    <span>24/7 lifetime access on mobile and desktop portals.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <strong>Downloadable Class Notes:</strong>
+                                    <span>Detailed PDF study booklets for offline reading.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <strong>Class PPT Slides:</strong>
+                                    <span>Slide decks with NBR rules & calculator guides.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <strong>Practical Case Studies:</strong>
+                                    <span>Assess salary, rentals, and business records step-by-step.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <strong>e-Return Submission Flow:</strong>
+                                    <span>Guided screen walkthroughs of the online tax system.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <strong>Module-wise Quizzes:</strong>
+                                    <span>Interactive test sheets to challenge your skills.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <strong>Verifiable Certificate:</strong>
+                                    <span>E-Lawyers Academy validation badge for LinkedIn.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right Column: Enrollment Form & Payment -->
+                <div class="checkout-right-col">
+                    
+                    <!-- Pricing Banner -->
+                    <div class="checkout-pricing-card">
+                        <div class="chk-pricing-row">
+                            <span class="chk-price-label">Regular Price:</span>
+                            <span class="chk-price-val strike-through">BDT 5,000</span>
+                        </div>
+                        <div class="chk-pricing-row highlight-pricing">
+                            <span class="chk-price-label">Today Special Offer:</span>
+                            <span class="chk-price-val accent-color font-bold">BDT 2,999</span>
+                        </div>
+                        <p class="savings-note"><i class="fa-solid fa-sparkles"></i> Limited Seats Remaining at BDT 2,999</p>
+                    </div>
+
+                    <!-- Enrollment Form Card -->
+                    <div class="checkout-form-card glass-card">
+                        <h3>Enrollment Form</h3>
+                        <p class="form-instructions-desc">Provide your information below to register your E-Lawyers student account credentials.</p>
+                        
+                        <form id="funnelCheckoutForm" class="checkout-funnel-form" action="success.html">
+                            <div class="form-group">
+                                <label for="fullName">Full Name <span class="required">*</span></label>
+                                <input type="text" id="fullName" placeholder="Enter your full name" required class="form-input">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="emailAddr">Email Address <span class="required">*</span></label>
+                                <input type="email" id="emailAddr" placeholder="e.g. name@domain.com" required class="form-input">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phoneNum">Mobile Number (For access SMS & confirmations) <span class="required">*</span></label>
+                                <input type="tel" id="phoneNum" placeholder="e.g. 017XXXXXXXX" required class="form-input">
+                            </div>
+
+                            <!-- Payment Channels Selector -->
+                            <div class="payment-method-selector">
+                                <label>Select Payment Channel <span class="required">*</span></label>
+                                <div class="payment-channels">
+                                    <label class="channel-option active" data-channel="bkash">
+                                        <input type="radio" name="checkout_payment_channel" value="bkash" checked>
+                                        <span class="channel-lbl"><i class="fa-solid fa-wallet text-pink"></i> bKash Personal</span>
+                                    </label>
+                                    <label class="channel-option" data-channel="nagad">
+                                        <input type="radio" name="checkout_payment_channel" value="nagad">
+                                        <span class="channel-lbl"><i class="fa-solid fa-wallet text-orange"></i> Nagad Personal</span>
+                                    </label>
+                                    <label class="channel-option" data-channel="bank">
+                                        <input type="radio" name="checkout_payment_channel" value="bank">
+                                        <span class="channel-lbl"><i class="fa-solid fa-building-columns"></i> Bank Transfer</span>
+                                    </label>
+                                    <label class="channel-option" data-channel="sslcommerz">
+                                        <input type="radio" name="checkout_payment_channel" value="sslcommerz">
+                                        <span class="channel-lbl"><i class="fa-regular fa-credit-card"></i> Visa/Mastercard (SSLCommerz)</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Dynamic Payment Instructions Panel -->
+                            <div class="payment-instructions-panel" id="paymentInstructions">
+                                <!-- Default (bKash) -->
+                                <div class="instruction-box active" id="inst-bkash">
+                                    <h4>bKash Payment Instructions:</h4>
+                                    <p>১. আপনার বিকাশ অ্যাপ থেকে নিচের নাম্বারে <strong>Send Money</strong> করুন:</p>
+                                    <div class="number-copy-box">
+                                        <span class="number-val">০১৭০-০০০০০০০</span>
+                                        <button type="button" class="btn-copy" onclick="navigator.clipboard.writeText('01700000000'); alert('Number Copied!')">Copy</button>
+                                    </div>
+                                    <p>২. রেফারেন্স (Reference) অপশনে আপনার মোবাইল নম্বরটি লিখুন।</p>
+                                    <p>৩. পেমেন্ট সম্পন্ন হলে নিচের বক্সে ট্রানজেকশন আইডি (TrxID) লিখুন এবং সফল স্ক্রিনশটটি আপলোড করুন।</p>
+                                    
+                                    <div class="form-group margin-top-12">
+                                        <label>Transaction ID (TrxID) <span class="required">*</span></label>
+                                        <input type="text" placeholder="e.g. 8N79XTY6P" required class="form-input trx-input">
+                                    </div>
+                                </div>
+
+                                <!-- Nagad -->
+                                <div class="instruction-box" id="inst-nagad">
+                                    <h4>Nagad Payment Instructions:</h4>
+                                    <p>১. আপনার নগদ অ্যাপ বা ডায়াল কোড থেকে নিচের নাম্বারে <strong>Send Money</strong> করুন:</p>
+                                    <div class="number-copy-box">
+                                        <span class="number-val">০১৮০-০০০০০০০</span>
+                                        <button type="button" class="btn-copy" onclick="navigator.clipboard.writeText('01800000000'); alert('Number Copied!')">Copy</button>
+                                    </div>
+                                    <p>২. রেফারেন্সে আপনার ফোন নম্বরটি প্রদান করুন।</p>
+                                    <p>৩. সফল ট্রানজেকশন সম্পন্ন করে TrxID ও স্ক্রিনশট প্রদান করুন।</p>
+                                    
+                                    <div class="form-group margin-top-12">
+                                        <label>Transaction ID (TrxID) <span class="required">*</span></label>
+                                        <input type="text" placeholder="e.g. 9F84HG78Y" class="form-input trx-input">
+                                    </div>
+                                </div>
+
+                                <!-- Bank -->
+                                <div class="instruction-box" id="inst-bank">
+                                    <h4>Bank Transfer Instructions:</h4>
+                                    <p>নিচের ব্যাংক অ্যাকাউন্টে মোট <strong>BDT ২,৯৯৯</strong> টাকা ডিপোজিট/ট্রান্সফার করুন:</p>
+                                    <div class="bank-details-box">
+                                        <p><strong>Bank Name:</strong> Dutch-Bangla Bank PLC</p>
+                                        <p><strong>Account Name:</strong> E-Lawyers Academy Limited</p>
+                                        <p><strong>Account No:</strong> ১২৩-৪৫৬৭-৮৯০</p>
+                                        <p><strong>Branch:</strong> Motijheel Branch, Dhaka</p>
+                                    </div>
+                                    <p>পেমেন্ট সম্পন্ন করার পর ব্যাংক ডিপোজিট স্লিপের ছবি বা অনলাইন ব্যাংকিং সফল স্ক্রিনশট নিচে আপলোড করুন।</p>
+                                </div>
+
+                                <!-- SSLCommerz -->
+                                <div class="instruction-box" id="inst-sslcommerz">
+                                    <h4>SSLCommerz Automatic Payment:</h4>
+                                    <p class="text-green"><i class="fa-solid fa-circle-check"></i> Instant Automatic Confirmation</p>
+                                    <p>নিচের বাটনে ক্লিক করার সাথে সাথে আপনাকে SSLCommerz-এর নিরাপদ সার্ভারে রিডাইরেক্ট করা হবে। সেখানে আপনি bKash, Nagad, Visa, MasterCard বা অন্য যেকোনো মাধ্যমে টাকা পরিশোধ করে সাথে সাথেই অ্যাকাউন্ট অ্যাক্টিভ করতে পারবেন।</p>
+                                </div>
+                            </div>
+
+                            <!-- Screen Upload & Confirmation -->
+                            <div class="screenshot-upload-container" id="screenshotUploadArea">
+                                <label>Upload Payment Receipt/Screenshot (Optional)</label>
+                                <div class="file-drop-area" id="fileDropArea">
+                                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                                    <span class="file-msg">Drag & drop files or click to browse</span>
+                                    <span class="file-name" id="fileNamePlaceholder">No file chosen</span>
+                                    <input type="file" id="screenshotFile" accept="image/*" class="file-input">
+                                </div>
+                            </div>
+
+                            <div class="checkbox-container">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" required checked>
+                                    <span class="checkmark"></span>
+                                    <span class="chk-text">I confirm that all details provided are correct and I agree to E-Lawyers Academy's terms of service.</span>
+                                </label>
+                            </div>
+
+                            <!-- Submit CTA Button -->
+                            <div class="form-submit-action">
+                                <button type="submit" class="btn btn-lg btn-primary btn-block pulse-btn" id="confirmBtn">Confirm Enrollment & Access Course <i class="fa-solid fa-arrow-right-to-bracket"></i></button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Secure Trust Badges -->
+                    <div class="checkout-trust-footer">
+                        <div class="trust-badge-item"><i class="fa-solid fa-shield-halved"></i> <span>Secure Gateway</span></div>
+                        <div class="trust-badge-item"><i class="fa-solid fa-clock-rotate-left"></i> <span>24hr Confirmations</span></div>
+                        <div class="trust-badge-item"><i class="fa-solid fa-circle-check"></i> <span>Lifetime Validity</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Simple -->
+    <footer class="footer-simple">
+        <div class="container text-center">
+            <p>&copy; 2021 E-Lawyers Academy. All payments are secured with SSL 128-bit encryption.</p>
+        </div>
+    </footer>
+
+    <!-- JS script -->
+    <script src="app.js"></script>
+</body>
+</html>

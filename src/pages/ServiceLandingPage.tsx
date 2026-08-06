@@ -8,9 +8,10 @@ import {
   Clock, Phone, Mail, FileText, CheckCircle2, ListChecks, Download,
   Check, AlertTriangle, HelpCircle, UserPlus, Info, Calendar, ArrowLeftRight
 } from 'lucide-react';
-import { getLandingPageData, LandingPageData, slugify, isTaxReturnFilingSlug, TAX_RETURN_FILING_URL } from '../data/servicesLandingData';
+import { getLandingPageData, LandingPageData, slugify, isTaxReturnFilingSlug, TAX_RETURN_FILING_URL, isRjscSlug, RJSC_URL } from '../data/servicesLandingData';
 import { serviceCategories } from '../servicesData';
 import { members } from '../data';
+import { sendLeadToCRM } from '../lib/crmWebhook';
 
 // ── Tracking helpers ───────────────────────────────────────────────────────
 function fbPixel(event: string, params?: Record<string, unknown>) {
@@ -68,9 +69,13 @@ const ServiceLandingPage: React.FC = () => {
         window.location.href = TAX_RETURN_FILING_URL;
         return;
       }
+      if (isRjscSlug(slug)) {
+        window.location.href = RJSC_URL;
+        return;
+      }
       const lowerSlug = slug.toLowerCase();
       if (lowerSlug.includes('trade-license-registration') || lowerSlug === 'trade-license-registration-in-bangladesh') {
-        navigate('/trade-license-registration-in-bangladesh', { replace: true });
+        window.location.replace('https://tradelicense.elawyersbd.com/');
         return;
       }
       const pageData = getLandingPageData(slug);
@@ -159,6 +164,16 @@ Client Details:
       });
 
       if (!response.ok) throw new Error("Submission failed");
+
+      // Dispatch lead directly to CRM Lead Webhook
+      sendLeadToCRM({
+        name: clientName,
+        phone: clientPhone,
+        email: clientEmail,
+        message: clientMessage,
+        product: data.sheetKey || 'Income Tax & Corporate Advisory',
+        source: `elawyersbd.com Service Landing Page (${data.sheetKey})`
+      }).catch(err => console.warn('ServiceLandingPage CRM Webhook dispatch notice:', err));
       
       // ── Lead Event ────────────────────────────────────────────
       fbPixel('Lead', {
@@ -300,6 +315,32 @@ Client Details:
     "complaint-case-handling": "/services_banners/leg-7.png",
     "case-filing-documentation": "/services_banners/leg-16.png",
     "court-petition-drafting": "/services_banners/leg-17.png",
+    "rjsc-annual-return-filing": "https://i.ibb.co.com/20fVQZyV/f31f97f7-362a-462f-8929-c0339019afae.png",
+    "appointment-of-director-rjsc": "https://i.ibb.co.com/4gRL4YDy/28f631ac-9284-4394-aff6-e13193aaf75c.png",
+    "director-appointment-change": "https://i.ibb.co.com/4gRL4YDy/28f631ac-9284-4394-aff6-e13193aaf75c.png",
+    "share-transfer-allotment": "https://i.ibb.co.com/tw8LpJRy/2f0083d0-ce85-40b4-8507-91a849b8467f.png",
+    "share-transfer-share-allotment": "https://i.ibb.co.com/tw8LpJRy/2f0083d0-ce85-40b4-8507-91a849b8467f.png",
+    "increase-of-authorized-capital-rjsc": "https://i.ibb.co.com/CKddJRxN/55941a29-3331-437b-ab5e-28cf083e22ea.png",
+    "authorized-capital-increase": "https://i.ibb.co.com/CKddJRxN/55941a29-3331-437b-ab5e-28cf083e22ea.png",
+    "company-name-change": "https://i.ibb.co.com/bjLgvRgJ/06968e5f-30b7-4187-8613-f2806636d533.png",
+    "memorandum-articles-amendment": "https://i.ibb.co.com/d0PnGsP4/9915dbaf-a9a6-42b9-bfda-fcef511cdef6.png",
+    "increase-of-paid-up-capital-rjsc": "https://i.ibb.co.com/bjxvcLvY/146d1f53-b266-4a6e-b1e7-8f5288b56744.png",
+    "paid-up-capital-increase": "https://i.ibb.co.com/bjxvcLvY/146d1f53-b266-4a6e-b1e7-8f5288b56744.png",
+    "winding-up-of-company-rjsc": "https://i.ibb.co.com/hxykwnPd/d3ad3b76-3456-4e78-8e55-2e87ff96ddcf.png",
+    "company-winding-up-closure": "https://i.ibb.co.com/hxykwnPd/d3ad3b76-3456-4e78-8e55-2e87ff96ddcf.png",
+    "business-ownership-change": "https://i.ibb.co.com/4RZ47NV0/ef8d99b8-c7b4-49b5-86c8-079c28538318.png",
+    "rjsc-company-registration-foreign-shareholder": "https://i.ibb.co.com/cqxFVRm/2300bf6b-c9a2-47dd-bb42-71eec5cff399.png",
+    "share-allotment-foreign-director": "https://i.ibb.co.com/cqxFVRm/2300bf6b-c9a2-47dd-bb42-71eec5cff399.png",
+    "foreign-director-investor-compliance": "https://i.ibb.co.com/cqxFVRm/2300bf6b-c9a2-47dd-bb42-71eec5cff399.png",
+    "partnership-firm-registration-rjsc": "https://i.ibb.co.com/1fChnVpg/0e0d0ffb-250f-4004-9830-875c25216878.png",
+    "partnership-firm-return": "https://i.ibb.co.com/1fChnVpg/0e0d0ffb-250f-4004-9830-875c25216878.png",
+    "partnership-firm-compliance": "https://i.ibb.co.com/1fChnVpg/0e0d0ffb-250f-4004-9830-875c25216878.png",
+    "winding-up-of-partnership-firm": "https://i.ibb.co.com/ZRfRtPjC/d6cc8324-562e-4653-9326-a3c59539578f.png",
+    "partnership-firm-dissolution": "https://i.ibb.co.com/ZRfRtPjC/d6cc8324-562e-4653-9326-a3c59539578f.png",
+    "rjsc-documentation-compliance-support": "https://i.ibb.co.com/whxWGkgL/350c37a1-405c-4eae-a783-647c697b9e5d.png",
+    "corporate-documentation-support": "https://i.ibb.co.com/whxWGkgL/350c37a1-405c-4eae-a783-647c697b9e5d.png",
+    "removal-of-director-rjsc": "https://i.ibb.co.com/HfL5JGGS/2aff04a2-2ab7-453e-84c0-1e58b45b9e12.png",
+    "director-removal": "https://i.ibb.co.com/HfL5JGGS/2aff04a2-2ab7-453e-84c0-1e58b45b9e12.png",
   };
   const serviceImage = data.image || SERVICE_BANNERS[data.slug];
 
