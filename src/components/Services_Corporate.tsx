@@ -887,6 +887,10 @@ Client Details:
       for (const cat of categoriesData) {
         const item = cat.items.find(i => i.title.en === serviceName);
         if (item) {
+          if (isRjscService(item, cat.id)) {
+            window.location.href = RJSC_URL;
+            break;
+          }
           navigate(`/service/${slugify(item.title.en)}`);
           break;
         }

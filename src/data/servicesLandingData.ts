@@ -88,12 +88,41 @@ export const isTaxReturnFilingService = (item: { id: string; filter?: string }, 
   return isTax && item.filter === 'return';
 };
 
-export const isRjscService = (item: { id: string; filter?: string; title?: { en: string } }, catId?: string): boolean => {
+const RJSC_ITEM_IDS = new Set([
+  'corp-6', 'corp-7', 'corp-8', 'corp-9', 'corp-10', 'corp-11', 'corp-12',
+  'corp-14', 'corp-15', 'corp-18', 'corp-19', 'corp-21', 'corp-22', 'corp-23',
+  'corp-48', 'corp-49', 'corp-50', 'corp-51', 'corp-52', 'corp-53', 'corp-54',
+  'corp-59', 'corp-60', 'corp-61'
+]);
+
+export const isRjscService = (item: { id?: string; filter?: string; title?: { en: string; bn?: string } }, catId?: string): boolean => {
   if (!item) return false;
+  if (item.id && RJSC_ITEM_IDS.has(item.id)) return true;
   if (item.filter === 'rjsc') return true;
-  const titleEn = item.title?.en?.toLowerCase() || '';
-  if (titleEn.includes('(rjsc)') || titleEn.includes('rjsc annual return') || titleEn.includes('rjsc documentation')) {
-    return true;
+
+  const titleEn = item.title?.en || '';
+  if (titleEn) {
+    const slug = slugify(titleEn);
+    if (isRjscSlug(slug)) return true;
+    const titleLower = titleEn.toLowerCase();
+    if (
+      titleLower.includes('rjsc') ||
+      titleLower.includes('director') ||
+      titleLower.includes('share transfer') ||
+      titleLower.includes('authorized capital') ||
+      titleLower.includes('paid-up capital') ||
+      titleLower.includes('company name change') ||
+      titleLower.includes('memorandum') ||
+      titleLower.includes('articles amendment') ||
+      titleLower.includes('business ownership change') ||
+      titleLower.includes('partnership firm ownership') ||
+      titleLower.includes('winding up') ||
+      titleLower.includes('esg/esrm') ||
+      titleLower.includes('trademark registration') ||
+      titleLower.includes('copyright registration')
+    ) {
+      return true;
+    }
   }
   return false;
 };
@@ -119,16 +148,22 @@ export const isRjscSlug = (slug: string): boolean => {
   const rjscSlugs = [
     'rjsc-annual-return-filing',
     'appointment-of-director-rjsc',
+    'appointment-of-director',
     'director-appointment-change',
     'share-transfer-allotment',
+    'share-transfer-and-allotment',
     'share-transfer-share-allotment',
     'increase-of-authorized-capital-rjsc',
+    'increase-of-authorized-capital',
     'authorized-capital-increase',
     'company-name-change',
     'memorandum-articles-amendment',
+    'memorandum-and-articles-amendment',
     'winding-up-of-company-rjsc',
+    'winding-up-of-company',
     'company-winding-up-closure',
     'increase-of-paid-up-capital-rjsc',
+    'increase-of-paid-up-capital',
     'paid-up-capital-increase',
     'business-ownership-change',
     'share-allotment-foreign-director',
@@ -137,12 +172,22 @@ export const isRjscSlug = (slug: string): boolean => {
     'winding-up-of-partnership-firm',
     'partnership-firm-dissolution',
     'rjsc-documentation-compliance-support',
+    'rjsc-documentation-and-compliance-support',
     'corporate-documentation-support',
     'removal-of-director-rjsc',
+    'removal-of-director',
     'director-removal',
     'esg-esrm-compliance-services',
+    'esg-esrm-compliance',
     'trademark-registration',
-    'copyright-registration'
+    'copyright-registration',
+    'rjsc-company-registration-private-limited',
+    'partnership-firm-registration-rjsc',
+    'foundation-incorporation-by-rjsc',
+    'ngo-registration-by-rjsc',
+    'rjsc-company-registration-opc',
+    'rjsc-company-registration-foreign-shareholder',
+    'society-registration-by-rjsc'
   ];
   return rjscSlugs.includes(lower);
 };
