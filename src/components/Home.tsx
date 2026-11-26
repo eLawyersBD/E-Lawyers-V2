@@ -1257,6 +1257,369 @@ const Home: React.FC = () => {
         </div>
       </section>
 
+      {/* ============================================================
+           eLawyers BD — Digital Income Tax Act 2023 Portal Promo
+           ============================================================ */}
+      <section className="itp-promo" aria-labelledby="itp-promo-title">
+        <div className="itp-promo__inner">
+
+          {/* ================= LEFT ================= */}
+          <div className="itp-promo__content">
+
+            <p className="itp-promo__eyebrow">
+              <span className="itp-pulse" aria-hidden="true"></span>
+              New · eLawyers BD Release
+            </p>
+
+            <h2 className="itp-promo__title" id="itp-promo-title">
+              Digital Income Tax Act 2023 Portal{' '}
+              <span className="itp-accent">বাংলা &amp; English</span>
+            </h2>
+
+            <p className="itp-promo__lede">
+              Read the complete <strong>Income Tax Act, 2023</strong> in Bangla and English — side by side,
+              fully searchable, and available offline.{' '}
+              <span className="bn">পুরো আইন এখন আপনার হাতের মুঠোয় — দুই ভাষায়, পাশাপাশি।</span>
+            </p>
+
+            <ul className="itp-features">
+              <li className="itp-feature">
+                <span className="itp-feature__icon" aria-hidden="true">
+                  {/* language / globe */}
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M3 12h18M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18Z" />
+                  </svg>
+                </span>
+                <span className="itp-feature__text">
+                  <span className="itp-feature__title">Bilingual Section Reading</span>
+                  <span className="itp-feature__desc">Every section in authentic <span className="bn">বাংলা</span> and official English.</span>
+                </span>
+              </li>
+
+              <li className="itp-feature">
+                <span className="itp-feature__icon" aria-hidden="true">
+                  {/* split columns */}
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                    <rect x="3" y="4" width="7.5" height="16" rx="1.6" />
+                    <rect x="13.5" y="4" width="7.5" height="16" rx="1.6" />
+                  </svg>
+                </span>
+                <span className="itp-feature__text">
+                  <span className="itp-feature__title">Parallel Legal Comparison</span>
+                  <span className="itp-feature__desc">Bangla &amp; English clause-by-clause, side by side.</span>
+                </span>
+              </li>
+
+              <li className="itp-feature">
+                <span className="itp-feature__icon" aria-hidden="true">
+                  {/* search */}
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="m16 16 4.5 4.5" />
+                  </svg>
+                </span>
+                <span className="itp-feature__text">
+                  <span className="itp-feature__title">Instant Search</span>
+                  <span className="itp-feature__desc">Blazing-fast lookup across all 25 Parts &amp; 345+ sections.</span>
+                </span>
+              </li>
+
+              <li className="itp-feature">
+                <span className="itp-feature__icon" aria-hidden="true">
+                  {/* bookmark */}
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4-6.5 4v-16a1 1 0 0 1 1-1Z" />
+                  </svg>
+                </span>
+                <span className="itp-feature__text">
+                  <span className="itp-feature__title">Offline Highlight &amp; Bookmarks</span>
+                  <span className="itp-feature__desc">Mark clauses, save sections — works without internet.</span>
+                </span>
+              </li>
+            </ul>
+
+            <div className="itp-cta-row">
+              <a
+                className="itp-cta"
+                href="https://incometaxact.elawyersbd.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Explore Income Tax Act 2023 — opens in a new tab"
+              >
+                Explore Income Tax Act 2023
+                <span className="itp-cta__arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <p className="itp-cta-note">
+                <span><strong>Free to use</strong> · No sign-up required</span>
+                <span className="bn">সম্পূর্ণ বিনামূল্যে · রেজিস্ট্রেশন লাগবে না</span>
+              </p>
+            </div>
+
+          </div>
+
+          {/* ================= RIGHT: preview ================= */}
+          <div className="itp-preview-wrap" aria-hidden="true">
+            <div className="itp-preview">
+
+              <div className="itp-preview__bar">
+                <span className="itp-preview__dot"></span>
+                <span className="itp-preview__dot"></span>
+                <span className="itp-preview__dot"></span>
+                <span className="itp-preview__url">incometaxact.elawyersbd.com</span>
+              </div>
+
+              <div className="itp-preview__body">
+
+                <div className="itp-preview__chips">
+                  <span className="itp-chip">Part I</span>
+                  <span className="itp-chip">Chapter 1</span>
+                  <span className="itp-chip itp-chip--gold">Section 2</span>
+                </div>
+
+                <div className="itp-preview__cols">
+                  <div className="itp-col itp-col--bn">
+                    <span className="itp-col__label">বাংলা</span>
+                    <p className="itp-col__text">
+                      এই আইনে, বিষয় বা প্রসঙ্গের বিপরীতে অন্যরূপ না থাকলে,—{' '}
+                      <span className="itp-hl">“আয়” অর্থ</span> অর্থবছরে অর্জিত যেকোনো লাভ বা মুনাফা।
+                    </p>
+                  </div>
+
+                  <div className="itp-col itp-col--en">
+                    <span className="itp-col__label">English</span>
+                    <p className="itp-col__text">
+                      In this Act, unless there is anything repugnant in the subject or context,—{' '}
+                      <span className="itp-hl">“income” means</span> any profit or gain arising in an income year.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="itp-preview__footer">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4-6.5 4v-16a1 1 0 0 1 1-1Z" />
+                  </svg>
+                  Bookmarked · Highlighted · Saved offline
+                </div>
+
+              </div>
+            </div>
+
+            <div className="itp-float-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="11" cy="11" r="6.5" />
+                <path d="m16 16 4.5 4.5" />
+              </svg>
+              345+ sections <span>indexed</span>
+            </div>
+          </div>
+
+        </div>
+
+        {/* ================= STAT STRIP ================= */}
+        <div className="itp-stats">
+          <div className="itp-stat">
+            <span className="itp-stat__num">25</span>
+            <span className="itp-stat__label">Parts</span>
+          </div>
+          <div className="itp-stat">
+            <span className="itp-stat__num">345+</span>
+            <span className="itp-stat__label">Sections</span>
+          </div>
+          <div className="itp-stat">
+            <span className="itp-stat__num">2</span>
+            <span className="itp-stat__label">Languages</span>
+          </div>
+          <div className="itp-stat">
+            <span className="itp-stat__num">100%</span>
+            <span className="itp-stat__label">Offline Ready</span>
+          </div>
+        </div>
+
+      </section>
+
+      {/* ============================================================
+           CAREERS HIGHLIGHT SECTION — E-Lawyers
+           Placed after Essential Resources & Calculators Section
+           ============================================================ */}
+      <section className="careers-section py-10 sm:py-14 px-4 bg-[#f3f6f9] dark:bg-slate-900/60 transition-colors">
+        <div className="max-w-6xl mx-auto">
+          <div className="relative rounded-3xl overflow-hidden shadow-2xl border-2 border-[#c7a76b]/50 bg-gradient-to-br from-[#0b1726] via-[#10243a] to-[#16445a]">
+
+            {/* Ambient glows */}
+            <div className="absolute top-0 right-0 w-80 h-80 bg-[#c7a76b]/20 rounded-full blur-3xl pointer-events-none" />
+            <div className="absolute bottom-0 left-0 w-80 h-80 bg-teal-400/10 rounded-full blur-3xl pointer-events-none" />
+
+            <div className="relative z-10 p-6 sm:p-8 lg:p-10">
+              <div className="flex flex-col lg:flex-row lg:items-center gap-8">
+
+                {/* ==================== LEFT: Copy + CTA ==================== */}
+                <div className="lg:w-[52%]">
+
+                  {/* Hiring Badge */}
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-[11px] font-bold uppercase tracking-wider mb-4">
+                    <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
+                    <span>We&apos;re Hiring · 4 Career Tracks Open</span>
+                  </div>
+
+                  {/* Heading */}
+                  <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-white leading-[1.15] mb-3">
+                    Build Your Career at{' '}
+                    <span className="bg-gradient-to-r from-[#ddc38f] via-[#c7a76b] to-[#ddc38f] bg-clip-text text-transparent">
+                      E-Lawyers
+                    </span>
+                  </h2>
+
+                  {/* Description */}
+                  <p className="text-sm sm:text-base text-slate-300 leading-relaxed mb-5 max-w-md">
+                    Join a premier corporate legal &amp; business consultancy in Dhaka. 4 career
+                    tracks now open for fresh graduates &amp; experienced professionals.
+                  </p>
+
+                  {/* CTA Buttons */}
+                  <div className="flex flex-wrap items-center gap-3">
+                    <a
+                      href="https://blog.accounticca.com/Careers"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group inline-flex items-center gap-2 px-5 py-3 bg-gradient-to-r from-[#c7a76b] via-[#d5b67b] to-[#c7a76b] hover:from-[#d5b67b] hover:to-[#c7a76b] text-[#10243a] font-black text-sm rounded-xl shadow-lg hover:shadow-xl transition-all hover:scale-[1.02] active:scale-[0.98]"
+                    >
+                      <span>Explore All Careers</span>
+                      <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                      </svg>
+                    </a>
+                    <span className="inline-flex items-center gap-1.5 text-xs text-slate-400 font-medium">
+                      <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9" />
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M12 7v5l3 2" />
+                      </svg>
+                      Deadline: Oct 31, 2026
+                    </span>
+                  </div>
+                </div>
+
+                {/* ==================== RIGHT: 4 Role Mini-Cards ==================== */}
+                <div className="lg:w-[48%]">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+
+                    {/* Role 1: MTO */}
+                    <a
+                      href="https://blog.accounticca.com/Careers"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-center gap-3 p-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-amber-400/60 backdrop-blur-sm transition-all hover:scale-[1.02] active:scale-[0.98]"
+                    >
+                      <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#10243a] to-[#1c3c5d] flex items-center justify-center shrink-0 shadow-sm">
+                        <svg className="w-5 h-5 text-amber-300" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" d="M12 3l2.4 5.5 5.9.5-4.5 3.9 1.4 5.8L12 15.8l-5.2 3 1.4-5.8L3.7 9l5.9-.5L12 3z" />
+                        </svg>
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="text-xs font-bold text-white truncate">MTO Trainee</div>
+                        <div className="text-[11px] text-[#ddc38f] font-semibold truncate">Multiple Openings</div>
+                      </div>
+                      <svg className="w-3.5 h-3.5 text-white/30 group-hover:text-[#ddc38f] group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                      </svg>
+                    </a>
+
+                    {/* Role 2: Sales & Marketing */}
+                    <a
+                      href="https://blog.accounticca.com/Careers"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-center gap-3 p-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-emerald-400/60 backdrop-blur-sm transition-all hover:scale-[1.02] active:scale-[0.98]"
+                    >
+                      <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-700 to-teal-900 flex items-center justify-center shrink-0 shadow-sm">
+                        <svg className="w-5 h-5 text-emerald-300" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" d="M3 17l6-6 4 4 8-8M21 7v6h-6" />
+                        </svg>
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="text-xs font-bold text-white truncate">Sales &amp; Marketing</div>
+                        <div className="text-[11px] text-[#ddc38f] font-semibold truncate">Multiple Openings</div>
+                      </div>
+                      <svg className="w-3.5 h-3.5 text-white/30 group-hover:text-[#ddc38f] group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                      </svg>
+                    </a>
+
+                    {/* Role 3: Accountant */}
+                    <a
+                      href="https://blog.accounticca.com/Careers"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-center gap-3 p-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-teal-400/60 backdrop-blur-sm transition-all hover:scale-[1.02] active:scale-[0.98]"
+                    >
+                      <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#167d83] to-[#0c4e52] flex items-center justify-center shrink-0 shadow-sm">
+                        <svg className="w-5 h-5 text-emerald-300" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                          <rect x="2" y="7" width="20" height="14" rx="2" />
+                          <path strokeLinecap="round" strokeLinejoin="round" d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16" />
+                        </svg>
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="text-xs font-bold text-white truncate">Accountant</div>
+                        <div className="text-[11px] text-[#ddc38f] font-semibold truncate">২ জন (Accounts Division)</div>
+                      </div>
+                      <svg className="w-3.5 h-3.5 text-white/30 group-hover:text-[#ddc38f] group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                      </svg>
+                    </a>
+
+                    {/* Role 4: Customer Care */}
+                    <a
+                      href="https://blog.accounticca.com/Careers"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-center gap-3 p-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-[#c7a76b] backdrop-blur-sm transition-all hover:scale-[1.02] active:scale-[0.98]"
+                    >
+                      <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#c7a76b] to-[#9e7a33] flex items-center justify-center shrink-0 shadow-sm">
+                        <svg className="w-5 h-5 text-[#10243a]" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" d="M3 18v-6a9 9 0 0118 0v6M21 19a2 2 0 01-2 2h-1v-6h3v4zM3 19a2 2 0 002 2h1v-6H3v4z" />
+                        </svg>
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="text-xs font-bold text-white truncate">Customer Care</div>
+                        <div className="text-[11px] text-[#ddc38f] font-semibold truncate">২ জন (Female Only)</div>
+                      </div>
+                      <svg className="w-3.5 h-3.5 text-white/30 group-hover:text-[#ddc38f] group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                      </svg>
+                    </a>
+
+                  </div>
+                </div>
+              </div>
+
+              {/* ==================== Bottom Strip ==================== */}
+              <div className="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 text-xs">
+                <span className="flex items-center gap-1.5 text-slate-300 font-medium">
+                  <svg className="w-3.5 h-3.5 text-[#c7a76b]" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                    <circle cx="12" cy="11" r="3" />
+                  </svg>
+                  Panthapath, Dhaka · Full-Time In-Person Positions
+                </span>
+                <a
+                  href="https://blog.accounticca.com/Careers"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#ddc38f] font-bold hover:text-white flex items-center gap-1 transition-colors"
+                >
+                  Already applied? Check Status
+                  <svg className="w-3 h-3" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ===== ACCOUNTICA CLOUD ERP PROMO BANNER ===== */}
       <section className="py-10 sm:py-14 bg-white dark:bg-slate-950 relative overflow-hidden">
         {/* Subtle background glow */}
@@ -1803,7 +2166,7 @@ const Home: React.FC = () => {
             {[
               {
                 name: "Ekramul Islam Khandaker",
-                role: "Founding Member",
+                role: "Co-Founder & Managing Partner",
                 image: "https://elawyersbd.com/wp-content/uploads/2024/12/10.png",
                 quote: "E-Lawyers provides expert financial and legal support across borders, delivering tailored solutions to ensure your enterprise's success.",
                 specialty: "Corporate & Tax Law"

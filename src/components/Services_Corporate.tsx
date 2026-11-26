@@ -887,10 +887,6 @@ Client Details:
       for (const cat of categoriesData) {
         const item = cat.items.find(i => i.title.en === serviceName);
         if (item) {
-          if (isRjscService(item, cat.id)) {
-            window.location.href = RJSC_URL;
-            break;
-          }
           navigate(`/service/${slugify(item.title.en)}`);
           break;
         }
@@ -1383,14 +1379,6 @@ Client Details:
                 searchQuery={searchQuery}
                 onCardClick={(item) => {
                   const itemSlug = slugify(item.title.en);
-                  if (isTaxReturnFilingService(item, cat.id)) {
-                    window.open(TAX_RETURN_FILING_URL, '_blank');
-                    return;
-                  }
-                  if (isRjscService(item, cat.id)) {
-                    window.open(RJSC_URL, '_blank');
-                    return;
-                  }
                   const isTradeLicense = 
                     item.id.startsWith("corp-2") || 
                     item.id === "corp-30" ||
@@ -1402,7 +1390,7 @@ Client Details:
                     itemSlug.includes("trade-license");
 
                   if (isTradeLicense) {
-                    window.open('https://tradelicense.elawyersbd.com/', '_blank');
+                    navigate('/trade-license-registration-in-bangladesh');
                   } else {
                     navigate(`/service/${itemSlug}`);
                   }

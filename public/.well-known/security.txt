@@ -1,0 +1,25 @@
+# ==============================================================================
+# E-Lawyers BD Security Disclosure Policy (RFC 9116)
+# https://elawyersbd.com/.well-known/security.txt
+# ==============================================================================
+
+# Contact URIs for reporting security vulnerabilities
+Contact: mailto:security@elawyersbd.com
+Contact: mailto:info@elawyersbd.com
+Contact: https://elawyersbd.com/contact
+Contact: tel:+8801313583838
+
+# Expiration date for this security.txt (RFC 3339 format)
+Expires: 2027-10-31T23:59:59.000Z
+
+# Canonical location of this file
+Canonical: https://elawyersbd.com/.well-known/security.txt
+
+# Preferred communication languages
+Preferred-Languages: en, bn
+
+# Security and data protection policy
+Policy: https://elawyersbd.com/privacy-policy
+
+# Acknowledgments and firm profile
+Acknowledgments: https://elawyersbd.com/about

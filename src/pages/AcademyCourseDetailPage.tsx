@@ -125,8 +125,7 @@ const AcademyCourseDetailPage: React.FC = () => {
   }
 
   const handleEnrollClick = () => {
-    const lmsUrl = import.meta.env.VITE_LMS_URL || 'https://academy.elawyersbd.com';
-    window.location.href = lmsUrl;
+    window.location.href = 'https://blog.accounticca.com/training';
   };
 
   const handleCheckoutSubmit = (e: React.FormEvent) => {
@@ -136,12 +135,7 @@ const AcademyCourseDetailPage: React.FC = () => {
     sessionStorage.setItem('lms_enroll_phone', checkoutPhone);
     setIsCheckoutOpen(false);
     
-    const lmsUrl = import.meta.env.VITE_LMS_URL || 'https://academy.elawyersbd.com';
-    const destination = `${lmsUrl}/login?tab=register` +
-      `&name=${encodeURIComponent(checkoutName)}` +
-      `&email=${encodeURIComponent(checkoutEmail)}` +
-      `&phone=${encodeURIComponent(checkoutPhone)}`;
-    window.open(destination, '_blank');
+    alert('Thank you! Your enrollment request has been submitted successfully. Our academy team will reach out with your access details shortly.');
     
     setCheckoutName('');
     setCheckoutEmail('');

@@ -5,6 +5,7 @@
 
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import { submitWebsiteRequest, updateWebsiteRequest } from '../../lib/websiteRequestIntake';
 import { 
   Scale, 
   User, 
@@ -223,6 +224,31 @@ export default function App() {
     setIsBookingOpen(false);
     setCurrentRole('client');
     addNotification(`Success: Appointment ${newAppointment.id} registered! Confirmed in client queue.`);
+
+    // Sync new appointment booking to unified intake & Notion
+    const bookedService = services.find(s => s.id === newAppointment.serviceId);
+    const bookedConsultant = consultants.find(c => c.id === newAppointment.consultantId);
+    submitWebsiteRequest({
+      requestId: newAppointment.id,
+      requestType: 'Meeting Request',
+      name: newAppointment.clientInfo.name,
+      email: newAppointment.clientInfo.email,
+      phone: newAppointment.clientInfo.phone,
+      subject: newAppointment.clientInfo.subject || bookedService?.name || 'Appointment Consultation',
+      consultant: bookedConsultant?.name || 'General Chambers',
+      meetingDateTime: `${newAppointment.date} ${newAppointment.timeSlot}`,
+      status: 'Scheduled',
+      priority: newAppointment.type === AppointmentType.PAID ? 'High' : 'Medium',
+      message: newAppointment.clientInfo.description || `Booked ${newAppointment.type} appointment via Appointment Portal.`,
+      extraFields: {
+        'Appointment Type': newAppointment.type,
+        'Time Slot': newAppointment.timeSlot,
+        'Date': newAppointment.date,
+        ...(newAppointment.clientInfo.companyName ? { 'Company Name': newAppointment.clientInfo.companyName } : {}),
+        ...(newAppointment.clientInfo.address ? { Address: newAppointment.clientInfo.address } : {}),
+        ...(newAppointment.invoiceId ? { 'Invoice ID': newAppointment.invoiceId } : {}),
+      },
+    }).catch((err) => console.warn('Appointment booking Notion sync notice:', err));
   };
 
   // Handler: Cancel Booking
@@ -245,6 +271,12 @@ export default function App() {
     };
     setAuditLogs(prev => [newLog, ...prev]);
     addNotification(`Notification: Appointment ${id} cancelled by client.`);
+
+    // Update existing Notion page status to Cancelled
+    updateWebsiteRequest(id, {
+      status: 'Cancelled',
+      updateNote: 'Appointment cancelled by client from Client Portal.',
+    }).catch((err) => console.warn('Appointment cancel Notion sync notice:', err));
   };
 
   // Handler: Reschedule Booking
@@ -272,6 +304,17 @@ export default function App() {
     };
     setAuditLogs(prev => [newLog, ...prev]);
     addNotification(`Notification: Appointment ${id} rescheduled to ${newDate} @ ${newTime}.`);
+
+    // Update existing Notion page with new schedule
+    updateWebsiteRequest(id, {
+      status: 'Scheduled',
+      meetingDateTime: `${newDate} ${newTime}`,
+      updateNote: `Rescheduled by client to ${newDate} @ ${newTime}.`,
+      extraFields: {
+        'Rescheduled Date': newDate,
+        'Rescheduled Time Slot': newTime,
+      },
+    }).catch((err) => console.warn('Appointment reschedule Notion sync notice:', err));
   };
 
   // Handler: Upload client document
@@ -293,6 +336,14 @@ export default function App() {
       details: `Uploaded ${newDoc.name} under Category ${newDoc.category} in vault files.`
     };
     setAuditLogs(prev => [newLog, ...prev]);
+
+    // Append document upload log to existing Notion page
+    updateWebsiteRequest(appointmentId, {
+      updateNote: `Client uploaded document "${newDoc.name}" (Category: ${newDoc.category}).`,
+      extraFields: {
+        'Latest Document': `${newDoc.name} (${newDoc.category})`,
+      },
+    }).catch((err) => console.warn('Appointment document Notion sync notice:', err));
   };
 
   // Handler: Accept free appointment request

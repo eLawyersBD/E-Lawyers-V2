@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import './AcademyLandingPage.css';
+import { submitWebsiteRequest } from '../lib/websiteRequestIntake';
 import { auth } from '../firebase';
 import { 
   onAuthStateChanged, 
@@ -192,25 +193,34 @@ const AcademyLandingPage: React.FC = () => {
 
 
   const handleEnrollClick = () => {
-    const lmsUrl = import.meta.env.VITE_LMS_URL || 'https://academy.elawyersbd.com';
-    window.location.href = lmsUrl;
+    window.location.href = 'https://blog.accounticca.com/training';
   };
 
   const handleCheckoutSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Store enrollment data for LMS pre-fill (local same-origin fallback)
     sessionStorage.setItem('lms_enroll_name', checkoutName);
     sessionStorage.setItem('lms_enroll_email', checkoutEmail);
     sessionStorage.setItem('lms_enroll_phone', checkoutPhone);
+
+    // Sync course enrollment request to unified intake & Notion
+    submitWebsiteRequest({
+      requestType: 'Academy Enrollment',
+      name: checkoutName.trim(),
+      email: checkoutEmail.trim(),
+      phone: checkoutPhone.trim(),
+      subject: 'Personal Income Tax e-Return Course (BDT 2,999)',
+      message: `Course enrollment checkout submitted via ${paymentChannel === 'mobile' ? 'Mobile Banking (bKash/Nagad)' : 'Card (Visa/Mastercard)'}.`,
+      extraFields: {
+        Course: 'Personal Income Tax e-Return Course',
+        'Course Code': 'TAX-101',
+        Price: 'BDT 2,999',
+        'Payment Channel': paymentChannel === 'mobile' ? 'Mobile Banking (bKash/Nagad)' : 'Card (Visa/Mastercard)',
+      },
+    }).catch((err) => console.warn('Academy enrollment Notion sync notice:', err));
+
     setIsCheckoutOpen(false);
     
-    // Redirect to LMS registration portal with pre-fill query parameters (cross-origin support)
-    const lmsUrl = import.meta.env.VITE_LMS_URL || 'https://academy.elawyersbd.com';
-    const destination = `${lmsUrl}/login?tab=register` +
-      `&name=${encodeURIComponent(checkoutName)}` +
-      `&email=${encodeURIComponent(checkoutEmail)}` +
-      `&phone=${encodeURIComponent(checkoutPhone)}`;
-    window.open(destination, '_blank');
+    alert('Thank you! Your enrollment request has been submitted successfully. Our academy team will reach out with your access details shortly.');
     
     setCheckoutName('');
     setCheckoutEmail('');

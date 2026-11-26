@@ -34,6 +34,8 @@ import {
 import { motion, AnimatePresence } from 'motion/react';
 import { JitsiMeeting } from '@jitsi/react-sdk';
 import { sendLeadToCRM } from '../lib/crmWebhook';
+import { submitWebsiteRequest } from '../lib/websiteRequestIntake';
+import { getStoredUTMs } from '../lib/utm';
 import { QRCodeSVG } from 'qrcode.react';
 import { members } from '../data';
 
@@ -54,7 +56,6 @@ const Contact: React.FC = () => {
   const [submitError, setSubmitError] = useState('');
   const [showThankYouModal, setShowThankYouModal] = useState(false);
   const [summaryData, setSummaryData] = useState<any>(null);
-  const [showFloatWA, setShowFloatWA] = useState(false);
   
   // Interactive UI states
   const [activeTab, setActiveTab] = useState<'inquiry' | 'consultation' | 'portal' | 'meeting' | 'whatsapp' | 'sms'>('inquiry');
@@ -101,8 +102,28 @@ const Contact: React.FC = () => {
     e.preventDefault();
     if (!jitsiDisplayName.trim()) return;
     const randomSuffix = Math.random().toString(36).substring(2, 8).toUpperCase();
-    setJitsiRoom(`ELawyers-Room-${randomSuffix}`);
+    const roomName = `ELawyers-Room-${randomSuffix}`;
+    setJitsiRoom(roomName);
     setJitsiJoined(true);
+
+    // Sync instant video meeting request to unified intake & Notion
+    submitWebsiteRequest({
+      requestId: `EL-MEET-${randomSuffix}-${Date.now()}`,
+      requestType: 'Meeting Request',
+      name: jitsiDisplayName.trim(),
+      email: jitsiEmail?.trim() || undefined,
+      subject: jitsiTopic || 'Instant Video Consultation',
+      meetingDateTime: new Date().toISOString(),
+      meetingLink: `https://meet.jit.si/${roomName}`,
+      status: 'Scheduled',
+      priority: 'High',
+      message: `Client started an instant Jitsi video consultation room (${roomName}).`,
+      extraFields: {
+        'Meeting Platform': 'Jitsi Instant Video',
+        'Room Name': roomName,
+        ...(jitsiTopic ? { Topic: jitsiTopic } : {}),
+      },
+    }).catch((err) => console.warn('Jitsi intake sync notice:', err));
   };
 
   const handleEndJitsi = () => {
@@ -212,13 +233,6 @@ const Contact: React.FC = () => {
     return () => clearInterval(interval);
   }, []);
 
-  // Show floating WhatsApp button after scrolling 300px
-  useEffect(() => {
-    const onScroll = () => setShowFloatWA(window.scrollY > 300);
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
-
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
@@ -250,10 +264,22 @@ const Contact: React.FC = () => {
         submissionData.dateTime = '';
       }
 
+      const utm = getStoredUTMs();
       const response = await fetch('/api/contact-submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(submissionData),
+        body: JSON.stringify({
+          ...submissionData,
+          requestType: activeTab === 'consultation' ? 'Consultation' : 'Contact Inquiry',
+          sourcePage: window.location.href,
+          utm: {
+            source: utm.utm_source || null,
+            medium: utm.utm_medium || null,
+            campaign: utm.utm_campaign || null,
+            term: utm.utm_term || null,
+            content: utm.utm_content || null,
+          },
+        }),
       });
 
       if (!response.ok) {
@@ -295,6 +321,7 @@ const Contact: React.FC = () => {
       }
 
       setSubmitSuccess(true);
+      setCharCount(0);
       setFormData({
         name: '',
         email: '',
@@ -302,7 +329,8 @@ const Contact: React.FC = () => {
         phone: '',
         consultant: '',
         dateTime: '',
-        message: ''
+        message: '',
+        honeypot: ''
       });
 
       setTimeout(() => setSubmitSuccess(false), 5000);
@@ -383,11 +411,11 @@ const Contact: React.FC = () => {
         <meta property="og:description" content="Get in touch with E-Lawyers — Bangladesh's leading legal, tax, and business consultancy. Office at BTI Centara Grand, Green Road, Dhaka. Fast 2–4hr response." />
         <meta property="og:url" content="https://elawyersbd.com/contact" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://i.ibb.co/k6yL8s4X/Logo-E-Layers-03.png" />
+        <meta property="og:image" content="https://i.ibb.co/xTnDkSS/Logo-E-Layers-02.png" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Contact E-Lawyers Bangladesh" />
         <meta name="twitter:description" content="Reach out to E-Lawyers for legal, tax, VAT, RJSC and business advisory services in Bangladesh. Fast response, expert team." />
-        <meta name="twitter:image" content="https://i.ibb.co/k6yL8s4X/Logo-E-Layers-03.png" />
+        <meta name="twitter:image" content="https://i.ibb.co/xTnDkSS/Logo-E-Layers-02.png" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LegalService",
@@ -397,7 +425,7 @@ const Contact: React.FC = () => {
           "url": "https://elawyersbd.com",
           "telephone": "+8801313583838",
           "email": "info@elawyersbd.com",
-          "image": "https://i.ibb.co/k6yL8s4X/Logo-E-Layers-03.png",
+          "image": "https://i.ibb.co/xTnDkSS/Logo-E-Layers-02.png",
           "priceRange": "$$",
           "currenciesAccepted": "BDT",
           "openingHoursSpecification": [
@@ -421,7 +449,7 @@ const Contact: React.FC = () => {
             "https://linkedin.com/company/elawyersbd",
             "https://www.youtube.com/@elawyerssbd",
             "https://blog.elawyersbd.com",
-            "https://academy.elawyersbd.com"
+            "https://elawyersbd.com/academy"
           ]
         })}</script>
         <script type="application/ld+json">{JSON.stringify({
@@ -446,26 +474,6 @@ const Contact: React.FC = () => {
       {/* Decorative Floating Blobs */}
       <div className="absolute top-1/4 left-0 w-96 h-96 bg-blue-600/5 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-1/3 right-0 w-96 h-96 bg-indigo-600/5 rounded-full blur-3xl pointer-events-none" />
-
-      {/* Sticky Floating WhatsApp Button */}
-      <AnimatePresence>
-        {showFloatWA && (
-          <motion.a
-            href="https://wa.me/8801313583838"
-            target="_blank"
-            rel="noopener noreferrer"
-            initial={{ opacity: 0, scale: 0.6, y: 20 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.6, y: 20 }}
-            whileHover={{ scale: 1.08 }}
-            aria-label="Chat with E-Lawyers on WhatsApp"
-            className="fixed bottom-6 right-6 z-[300] flex items-center gap-2.5 px-5 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-full shadow-2xl shadow-emerald-600/40 font-black text-sm transition-colors no-underline"
-          >
-            <MessageCircle className="h-5 w-5" aria-hidden="true" />
-            <span className="hidden sm:inline">WhatsApp Us</span>
-          </motion.a>
-        )}
-      </AnimatePresence>
 
       {/* Premium Hero Section */}
       <section className="relative py-16 md:py-24 lg:py-32 overflow-hidden">

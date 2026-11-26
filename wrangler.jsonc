@@ -1,0 +1,55 @@
+{
+  "name": "e-lawyers-v2",
+  "account_id": "aef8b2e969bdc8e53282512ac75ea870",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2026-06-24",
+  "routes": [
+    { "pattern": "elawyersbd.com", "custom_domain": true },
+    { "pattern": "www.elawyersbd.com", "custom_domain": true }
+  ],
+  "assets": {
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/api/*",
+      "/careers",
+      "/careers/*",
+      "/Careers",
+      "/Careers/*"
+    ]
+  },
+  "vars": {
+    "API_ORIGIN": "https://us-central1-elawyers-portal-v2.cloudfunctions.net/api"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "e-lawyers-v2-db",
+      "database_id": "7ef64794-e61e-4439-a389-555da9f2e5e2",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "UPLOADS",
+      "bucket_name": "e-lawyers-v2-uploads"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "BOOKING_LOCKS",
+        "class_name": "AppointmentSlotLocker"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["AppointmentSlotLocker"]
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

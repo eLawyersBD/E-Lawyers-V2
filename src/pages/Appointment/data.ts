@@ -908,7 +908,7 @@ export const INITIAL_CONSULTANTS: Consultant[] = [
     availableDays: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday'],
     availableTimeSlots: ['09:00', '10:00', '11:00', '14:00', '15:00', '16:00'],
     rating: 4.9,
-    image: 'https://i.ibb.co.com/zvPdDqt/16.jpg'
+    image: 'https://i.ibb.co/tTskLmG0/17-removebg-preview.png'
   },
   {
     id: 'con-2',

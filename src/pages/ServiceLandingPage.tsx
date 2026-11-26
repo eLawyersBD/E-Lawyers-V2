@@ -8,7 +8,7 @@ import {
   Clock, Phone, Mail, FileText, CheckCircle2, ListChecks, Download,
   Check, AlertTriangle, HelpCircle, UserPlus, Info, Calendar, ArrowLeftRight
 } from 'lucide-react';
-import { getLandingPageData, LandingPageData, slugify, isTaxReturnFilingSlug, TAX_RETURN_FILING_URL, isRjscSlug, RJSC_URL } from '../data/servicesLandingData';
+import { getLandingPageData, LandingPageData, slugify } from '../data/servicesLandingData';
 import { serviceCategories } from '../servicesData';
 import { members } from '../data';
 import { sendLeadToCRM } from '../lib/crmWebhook';
@@ -65,17 +65,9 @@ const ServiceLandingPage: React.FC = () => {
   // Load landing page data based on slug
   useEffect(() => {
     if (slug) {
-      if (isTaxReturnFilingSlug(slug)) {
-        window.location.href = TAX_RETURN_FILING_URL;
-        return;
-      }
-      if (isRjscSlug(slug)) {
-        window.location.href = RJSC_URL;
-        return;
-      }
       const lowerSlug = slug.toLowerCase();
       if (lowerSlug.includes('trade-license-registration') || lowerSlug === 'trade-license-registration-in-bangladesh') {
-        window.location.replace('https://tradelicense.elawyersbd.com/');
+        navigate('/trade-license-registration-in-bangladesh', { replace: true });
         return;
       }
       const pageData = getLandingPageData(slug);

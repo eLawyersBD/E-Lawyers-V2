@@ -2,6 +2,7 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
+import { submitWebsiteRequest, maskSensitiveId } from '../../lib/websiteRequestIntake';
 import { 
   UserCheck, 
   ArrowRight, 
@@ -38,7 +39,7 @@ interface TINFormData {
 const STORAGE_KEY = 'tinRegistrationFormData';
 
 export default function TINRegistrationForm() {
-  const lmsUrl = import.meta.env.VITE_LMS_URL || 'https://academy.elawyersbd.com';
+  const lmsUrl = '/academy';
   const [lang, setLang] = useState<'en' | 'bn'>('en');
   const [step, setStep] = useState(1);
   const [formData, setFormData] = useState<TINFormData>({
@@ -211,6 +212,25 @@ export default function TINRegistrationForm() {
           body: JSON.stringify(submissionData),
         });
       }
+
+      // Sync to unified intake & Notion (with masked NID for privacy)
+      submitWebsiteRequest({
+        requestId: refId,
+        requestType: 'TIN Registration',
+        name: formData.name,
+        email: formData.email,
+        phone: formData.phone,
+        subject: `e-TIN Registration (${formData.taxpayerType})`,
+        message: `Online e-TIN registration request submitted (${refId}).`,
+        extraFields: {
+          'Application Number': refId,
+          'Taxpayer Type': formData.taxpayerType,
+          'NID (Masked)': maskSensitiveId(formData.nid),
+          District: formData.district,
+          'Income Source': formData.incomeSource,
+          ...(formData.businessName ? { 'Business Name': formData.businessName } : {}),
+        },
+      }).catch((err) => console.warn('TIN intake sync notice:', err));
 
       setTimeout(() => {
         setIsSubmitting(false);

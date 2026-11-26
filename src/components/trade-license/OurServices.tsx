@@ -124,14 +124,12 @@ export default function OurServices({ onSelectService, onActiveServiceChange, ac
                       className="bg-white border border-slate-200 hover:border-blue-600 rounded-3xl p-6 sm:p-8 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between text-left group"
                     >
                       <div className="space-y-4">
-                        {/* Service Picture linking to target website in a new tab */}
+                        {/* Service Picture */}
                         {service.imageUrl ? (
-                          <a
-                            href={service.redirectUrl || "https://tradelicense.elawyersbd.com/"}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                          <div
+                            onClick={() => setSelectedService(service)}
                             className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden border border-slate-100 shadow-sm bg-slate-900 mb-2 block cursor-pointer group/picture"
-                            title={`Open ${service.title} link in new tab`}
+                            title={`View ${service.title} details`}
                           >
                             <img
                               src={service.imageUrl}
@@ -141,10 +139,9 @@ export default function OurServices({ onSelectService, onActiveServiceChange, ac
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-transparent opacity-60 group-hover/picture:opacity-40 transition-opacity" />
                             <div className="absolute top-3 right-3 bg-slate-900/80 backdrop-blur-md text-white p-1.5 rounded-full opacity-0 group-hover/picture:opacity-100 transition-all duration-300 shadow-md transform translate-y-1 group-hover/picture:translate-y-0 flex items-center gap-1 text-[10px] px-2 py-1 font-medium">
-                              <span>Open</span>
-                              <ExternalLink className="h-3 w-3 text-amber-400" />
+                              <span>Details</span>
                             </div>
-                          </a>
+                          </div>
                         ) : (
                           <div className="p-3 bg-blue-50 text-blue-600 rounded-2xl w-fit group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
                             <IconComponent className="h-6 w-6" />
@@ -265,12 +262,9 @@ export default function OurServices({ onSelectService, onActiveServiceChange, ac
                 <div className="lg:col-span-5 space-y-6">
                   
                   {/* Poster Image Container */}
-                  <a 
-                    href={selectedService.redirectUrl || "https://tradelicense.elawyersbd.com/"}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="relative rounded-2xl overflow-hidden shadow-md aspect-4/3 group border border-slate-100 bg-slate-900 block cursor-pointer"
-                    title={`Open ${selectedService.title} link in new tab`}
+                  <div 
+                    className="relative rounded-2xl overflow-hidden shadow-md aspect-4/3 group border border-slate-100 bg-slate-900 block"
+                    title={`${selectedService.title} Poster`}
                   >
                     <img 
                       src={selectedService.imageUrl} 
@@ -286,11 +280,10 @@ export default function OurServices({ onSelectService, onActiveServiceChange, ac
                     <div className="absolute bottom-4 left-4 right-4 text-white space-y-1">
                       <p className="text-[9px] font-bold tracking-widest text-amber-400 uppercase font-mono flex items-center gap-1">
                         <span>Service Poster Visual</span>
-                        <ExternalLink className="h-3 w-3" />
                       </p>
                       <h4 className="text-sm font-bold truncate">{selectedService.title}</h4>
                     </div>
-                  </a>
+                  </div>
 
                   {/* Fast timeline card */}
                   <div className="p-5 bg-slate-50 border border-slate-200 rounded-2xl space-y-4">

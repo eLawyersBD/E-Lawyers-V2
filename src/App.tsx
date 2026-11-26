@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate, useLocation, Routes, Route, Link, useParams } from 'react-router-dom';
+import { useNavigate, useLocation, Routes, Route, Link, useParams, Navigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import { Helmet } from 'react-helmet-async';
 import { 
@@ -47,7 +47,6 @@ const ServicesCorporate = React.lazy(() => import('./components/Services_Corpora
 const ServicesFinance = React.lazy(() => import('./components/Services_Finance'));
 const ServicesHR = React.lazy(() => import('./components/Services_HR'));
 const ServicesAcademy = React.lazy(() => import('./components/Services_Academy'));
-const Contact = React.lazy(() => import('./components/Contact'));
 const ResourcesPage = React.lazy(() => import('./pages/ResourcesPage'));
 const AcademyPage = React.lazy(() => import('./pages/AcademyPage'));
 const AcademyLandingPage = React.lazy(() => import('./pages/AcademyLandingPage'));
@@ -74,7 +73,17 @@ const PayrollCalculator = React.lazy(() => import('./pages/tools/PayrollCalculat
 const RJSCDecDeadlineFinder = React.lazy(() => import('./pages/tools/RJSCDecDeadlineFinder'));
 const TINRegistrationForm = React.lazy(() => import('./pages/tools/TINRegistrationForm'));
 
-// Legacy Post Redirect — sends old /:slug links to the standalone blog app
+const Contact = React.lazy(() => import('./components/Contact'));
+
+// Careers External Redirect Component
+const CareersRedirect = () => {
+  useEffect(() => {
+    window.location.replace('https://blog.accounticca.com/Careers');
+  }, []);
+  return null;
+};
+
+// Legacy Post Redirect — sends old /:slug links to the external blog
 const LegacyPostRedirect = () => {
   const { slug } = useParams();
   const blogUrl = import.meta.env.VITE_BLOG_URL || 'https://blog.elawyersbd.com';
@@ -97,13 +106,6 @@ const TeamRedirect = () => {
   return null;
 };
 
-// Trade License External Redirect Component
-const TradeLicenseRedirect = () => {
-  useEffect(() => {
-    window.location.replace('https://tradelicense.elawyersbd.com/');
-  }, []);
-  return null;
-};
 
 
 export default function App() {
@@ -111,9 +113,11 @@ export default function App() {
   const [hoveredPath, setHoveredPath] = useState<string | null>(null);
   const navigate = useNavigate();
   const location = useLocation();
-  const isStandaloneRoute = 
-    location.pathname.toLowerCase() === '/appointment' || 
-    location.pathname.toLowerCase() === '/trade-license-registration-in-bangladesh';
+  const normalizedPath = location.pathname.replace(/\/+$/, '').toLowerCase();
+  const isAdminRoute =
+    normalizedPath === '/admin' || normalizedPath.startsWith('/admin/');
+  const isStandaloneRoute =
+    normalizedPath === '/trade-license-registration-in-bangladesh' || isAdminRoute;
   const isLightHero = location.pathname === '/';
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -131,6 +135,27 @@ export default function App() {
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  // Global Keyboard Shortcuts: Escape closes drawers/search, Ctrl+K/Cmd+K toggles search
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setIsSearchOpen((prev) => !prev);
+        return;
+      }
+      if (e.key === 'Escape') {
+        setIsSearchOpen(false);
+        setIsMobileMenuOpen(false);
+        setIsServicesDropdownOpen(false);
+        setIsAboutDropdownOpen(false);
+        setIsToolsDropdownOpen(false);
+        setIsAcademyDropdownOpen(false);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
   }, []);
 
   // Close mobile menu and track page view / UTM parameters on route change
@@ -200,6 +225,38 @@ export default function App() {
     navigate(targetUrl);
   };
 
+  // Universal Search filtering across Services, Calculators/Tools, Academy, and Insights
+  const searchResults = React.useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    if (q.length < 2) return null;
+
+    const matchedServices = serviceCategories.filter(s => 
+      s.name.toLowerCase().includes(q) || s.id.toLowerCase().includes(q)
+    );
+
+    const matchedTools = toolsLinks.filter(t => 
+      t.name.toLowerCase().includes(q) || t.description.toLowerCase().includes(q)
+    );
+
+    const matchedAcademy = academyLinks.filter(a => 
+      a.name.toLowerCase().includes(q) || a.description.toLowerCase().includes(q)
+    );
+
+    const matchedBlogs = blogData.filter(p => 
+      p.title.toLowerCase().includes(q) || p.category.toLowerCase().includes(q)
+    ).slice(0, 4);
+
+    const totalCount = matchedServices.length + matchedTools.length + matchedAcademy.length + matchedBlogs.length;
+
+    return {
+      services: matchedServices,
+      tools: matchedTools,
+      academy: matchedAcademy,
+      blogs: matchedBlogs,
+      totalCount,
+    };
+  }, [searchQuery, serviceCategories, toolsLinks, academyLinks]);
+
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-slate-950 font-sans text-slate-800 dark:text-slate-200 transition-colors duration-300">
       <Helmet>
@@ -217,13 +274,13 @@ export default function App() {
         }`}>
           <div className="flex items-center justify-between">
             {/* Logo */}
-            <Link to="/" className="hidden sm:flex items-center space-x-2 md:space-x-3 group/logo">
+            <Link to="/" className="flex items-center space-x-2 md:space-x-3 group/logo" aria-label="E-Lawyers Homepage">
               <div className="flex flex-col">
-                <span className={`font-black tracking-tighter transition-all duration-300 ${isScrolled ? 'text-base md:text-xl text-slate-900 dark:text-white' : 'text-lg md:text-2xl text-white'} leading-none`}>
+                <span className={`font-black tracking-tighter transition-all duration-300 ${isScrolled ? 'text-base sm:text-lg md:text-xl text-slate-900 dark:text-white' : 'text-base sm:text-xl md:text-2xl text-white'} leading-none`}>
                   E-LAWYERS
                 </span>
-                <span className={`text-[8px] sm:text-[9px] md:text-[10px] font-bold uppercase tracking-widest mt-0.5 transition-colors duration-300 ${isScrolled ? 'text-blue-600 dark:text-blue-400' : 'text-blue-400'}`}>
-                  Legal &amp; Business Consultancy Firm
+                <span className={`text-[7.5px] sm:text-[9px] md:text-[10px] font-bold uppercase tracking-widest mt-0.5 transition-colors duration-300 ${isScrolled ? 'text-blue-600 dark:text-blue-400' : 'text-blue-400'}`}>
+                  Legal &amp; Business Consultancy
                 </span>
               </div>
             </Link>
@@ -244,6 +301,8 @@ export default function App() {
                 }}
               >
                 <button 
+                  aria-haspopup="true"
+                  aria-expanded={isServicesDropdownOpen}
                   className={`relative px-4 py-2 rounded-xl text-sm font-bold transition-all flex items-center gap-1.5 ${
                     location.pathname === '/services' 
                       ? (isScrolled ? 'text-blue-600 dark:text-blue-400 bg-blue-50/50 dark:bg-blue-900/20' : 'text-white bg-white/10') 
@@ -310,6 +369,8 @@ export default function App() {
                 onMouseLeave={() => { setIsAboutDropdownOpen(false); setHoveredPath(null); }}
               >
                 <button
+                  aria-haspopup="true"
+                  aria-expanded={isAboutDropdownOpen}
                   className={`relative px-4 py-2 rounded-xl text-sm font-bold transition-all flex items-center gap-1.5 ${
                     ['/about-us', '/our-team', '/our-clients'].includes(location.pathname)
                       ? (isScrolled ? 'text-blue-600 dark:text-blue-400 bg-blue-50/50 dark:bg-blue-900/20' : 'text-white bg-white/10')
@@ -361,6 +422,8 @@ export default function App() {
                 onMouseLeave={() => { setIsToolsDropdownOpen(false); setHoveredPath(null); }}
               >
                 <button
+                  aria-haspopup="true"
+                  aria-expanded={isToolsDropdownOpen}
                   className={`relative px-4 py-2 rounded-xl text-sm font-bold transition-all flex items-center gap-1.5 ${
                     location.pathname === '/resources'
                       ? (isScrolled ? 'text-blue-600 dark:text-blue-400 bg-blue-50/50 dark:bg-blue-900/20' : 'text-white bg-white/10')
@@ -414,6 +477,8 @@ export default function App() {
                 onMouseLeave={() => { setIsAcademyDropdownOpen(false); setHoveredPath(null); }}
               >
                 <button
+                  aria-haspopup="true"
+                  aria-expanded={isAcademyDropdownOpen}
                   className={`relative px-4 py-2 rounded-xl text-sm font-bold transition-all flex items-center gap-1.5 ${
                     location.pathname.startsWith('/academy')
                       ? (isScrolled ? 'text-blue-600 dark:text-blue-400 bg-blue-50/50 dark:bg-blue-900/20' : 'text-white bg-white/10')
@@ -537,14 +602,14 @@ export default function App() {
                 )}
               </button>
               
-              {/* Free ERP Button with Shimmer Gradient */}
+              {/* Client Portal Button with Shimmer Gradient */}
               <a 
-                href="https://erp.elawyersbd.com" 
+                href="https://client.accounticca.com/login" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="hidden md:flex items-center gap-2 px-6 py-2.5 bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-600 bg-[length:200%_auto] animate-gradient hover:scale-[1.03] active:scale-[0.98] text-white rounded-xl font-black text-sm transition-all shadow-xl shadow-blue-600/10 hover:shadow-indigo-500/20 group/erp"
               >
-                Free ERP <Zap className="h-4 w-4 fill-white group-hover/erp:scale-110 group-hover/erp:rotate-12 transition-transform duration-300" />
+                Client Portal <ArrowRight className="h-4 w-4 text-white group-hover/erp:translate-x-0.5 transition-transform duration-300" />
               </a>
 
               <button 
@@ -573,6 +638,9 @@ export default function App() {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: '100%' }}
             transition={{ type: 'tween', duration: 0.3 }}
+            role="dialog"
+            aria-modal="true"
+            aria-label="Mobile Navigation Menu"
             className="fixed inset-0 z-[150] bg-white/95 dark:bg-slate-950/95 backdrop-blur-2xl lg:hidden overflow-y-auto"
           >
             <div className="flex items-center justify-between p-4 border-b border-slate-100 dark:border-slate-800">
@@ -593,6 +661,7 @@ export default function App() {
                 <button 
                   onClick={() => setIsMobileMenuOpen(false)}
                   className="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
+                  aria-label="Close navigation menu"
                 >
                   <X className="h-5 w-5" />
                 </button>
@@ -751,10 +820,12 @@ export default function App() {
                   <MessageCircle className="h-5 w-5" /> WhatsApp Us
                 </a>
                 <a 
-                  href="https://erp.elawyersbd.com" 
+                  href="https://client.accounticca.com/login" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
                   className="w-full py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-2xl font-black text-sm text-center block transition-all shadow-lg shadow-blue-600/20 no-underline"
                 >
-                  Free ERP
+                  Client Portal
                 </a>
               </motion.div>
             </motion.div>
@@ -764,7 +835,7 @@ export default function App() {
       )}
 
       {/* --- Main Content --- */}
-      <main className="min-h-screen pb-16 lg:pb-0">
+      <main className="min-h-screen pb-[max(4.5rem,calc(4.5rem+env(safe-area-inset-bottom)))] lg:pb-0">
         <React.Suspense fallback={
           <div className="flex h-[80vh] items-center justify-center bg-slate-950">
             <div className="text-center flex flex-col items-center gap-4">
@@ -791,7 +862,10 @@ export default function App() {
             <Route path="/our-team" element={<Team />} />
             <Route path="/about-us" element={<AboutUs />} />
             <Route path="/our-clients" element={<Clients />} />
-            <Route path="/careers" element={<Careers />} />
+            <Route path="/careers" element={<CareersRedirect />} />
+            <Route path="/careers/*" element={<CareersRedirect />} />
+            <Route path="/Careers" element={<CareersRedirect />} />
+            <Route path="/Careers/*" element={<CareersRedirect />} />
             <Route path="/resources" element={<ResourcesPage />} />
             <Route path="/academy" element={<AcademyPage />} />
             <Route path="/academy/tax-course" element={<AcademyLandingPage />} />
@@ -809,16 +883,19 @@ export default function App() {
 
             <Route path="/admin" element={<AdminSubmissions />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/contact/*" element={<Contact />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="/terms-of-service" element={<TermsOfService />} />
             <Route path="/our-team/:name" element={<TeamMemberPage />} />
             <Route path="/team/:id" element={<TeamMemberPage />} />
             <Route path="/team" element={<TeamRedirect />} />
-            <Route path="/Appointment" element={<AppointmentPage />} />
-            <Route path="/appointment" element={<AppointmentPage />} />
-            <Route path="/trade-license-registration-in-bangladesh" element={<TradeLicenseRedirect />} />
-            <Route path="/service/trade-license-registration" element={<TradeLicenseRedirect />} />
-            <Route path="/service/trade-license-registration-in-bangladesh" element={<TradeLicenseRedirect />} />
+            <Route path="/Appointment" element={<Contact />} />
+            <Route path="/appointment" element={<Contact />} />
+            <Route path="/Appointment/*" element={<Contact />} />
+            <Route path="/appointment/*" element={<Contact />} />
+            <Route path="/trade-license-registration-in-bangladesh" element={<TradeLicenseLandingPage />} />
+            <Route path="/service/trade-license-registration" element={<Navigate to="/trade-license-registration-in-bangladesh" replace />} />
+            <Route path="/service/trade-license-registration-in-bangladesh" element={<Navigate to="/trade-license-registration-in-bangladesh" replace />} />
             {/* Legacy Redirects */}
             <Route path="/:slug" element={<LegacyPostRedirect />} />
           </Routes>
@@ -828,25 +905,38 @@ export default function App() {
       {/* --- Footer --- */}
       {!isStandaloneRoute && <Footer />}
 
-      {/* --- Global Search Modal --- */}
+      {/* --- Global Universal Search Modal --- */}
       <AnimatePresence>
         {isSearchOpen && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[200] bg-slate-950/60 backdrop-blur-md flex items-end sm:items-center justify-center p-0 sm:p-6"
+            onClick={(e) => { if (e.target === e.currentTarget) setIsSearchOpen(false); }}
+            className="fixed inset-0 z-[200] bg-slate-950/70 backdrop-blur-md flex items-end sm:items-center justify-center p-0 sm:p-6"
           >
             <motion.div
               initial={{ scale: 0.95, opacity: 0, y: 20 }}
               animate={{ scale: 1, opacity: 1, y: 0 }}
               exit={{ scale: 0.95, opacity: 0, y: 20 }}
-              className="w-full max-w-2xl bg-white dark:bg-slate-900 rounded-t-[2.5rem] sm:rounded-[2.5rem] shadow-2xl border border-white/20 overflow-hidden max-h-[90vh] sm:max-h-none"
+              role="dialog"
+              aria-modal="true"
+              aria-label="Universal Search"
+              className="w-full max-w-2xl bg-white dark:bg-slate-900 rounded-t-[2.5rem] sm:rounded-[2.5rem] shadow-2xl border border-slate-200/50 dark:border-slate-800 overflow-hidden max-h-[90vh] sm:max-h-[85vh] flex flex-col"
             >
-              <div className="p-5 sm:p-8">
-                <div className="flex items-center justify-between mb-6 sm:mb-8">
-                  <h3 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white">Quick Search</h3>
-                  <button onClick={() => setIsSearchOpen(false)} className="p-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800">
+              <div className="p-5 sm:p-7 border-b border-slate-100 dark:border-slate-800 shrink-0">
+                <div className="flex items-center justify-between mb-4">
+                  <div className="flex items-center gap-2">
+                    <span className="p-1.5 rounded-lg bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400">
+                      <Search className="h-4 w-4" />
+                    </span>
+                    <h3 className="text-base sm:text-lg font-black text-slate-900 dark:text-white">Universal Search</h3>
+                  </div>
+                  <button 
+                    onClick={() => setIsSearchOpen(false)} 
+                    className="p-2 rounded-xl text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                    aria-label="Close search"
+                  >
                     <X className="h-5 w-5" />
                   </button>
                 </div>
@@ -855,41 +945,186 @@ export default function App() {
                   <input 
                     autoFocus
                     type="text" 
-                    placeholder="Search for legal guides, services, or team..."
-                    className="w-full pl-12 sm:pl-14 pr-4 py-4 bg-slate-100 dark:bg-slate-800 border-none rounded-2xl text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-blue-600 transition-all text-sm sm:text-base"
+                    placeholder="Search services, tax calculators, RJSC, VAT, courses..."
+                    className="w-full pl-12 sm:pl-14 pr-10 py-3.5 sm:py-4 bg-slate-100 dark:bg-slate-800/80 border border-slate-200/50 dark:border-slate-700/50 rounded-2xl text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-blue-600 transition-all text-sm sm:text-base font-medium"
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
                   />
-                </div>
-                <div className="mt-6 sm:mt-8 space-y-3 sm:space-y-4 max-h-[50vh] sm:max-h-[400px] overflow-y-auto pr-1 sm:pr-2">
-                  {searchQuery.length > 2 ? (
-                    blogData.filter(p => p.title.toLowerCase().includes(searchQuery.toLowerCase())).map(post => (
-                      <a 
-                        key={post.id}
-                        href={`${blogUrl}/post/${encodeURIComponent(post.title)}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={() => setIsSearchOpen(false)}
-                        className="flex items-center justify-between p-3 sm:p-4 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800 group transition-all"
-                      >
-                        <div className="flex items-center gap-3 sm:gap-4 min-w-0">
-                          <div className="p-2 rounded-xl bg-blue-50 dark:bg-blue-900/30 text-blue-600 shrink-0">
-                            <BookOpen className="h-4 w-4 sm:h-5 sm:w-5" />
-                          </div>
-                          <div className="min-w-0">
-                            <div className="text-sm font-bold text-slate-900 dark:text-white truncate">{post.title}</div>
-                            <div className="text-[10px] font-black text-blue-600/60 uppercase tracking-widest">{post.category}</div>
-                          </div>
-                        </div>
-                        <ArrowRight className="h-4 w-4 text-slate-300 group-hover:text-blue-600 group-hover:translate-x-1 transition-all shrink-0" />
-                      </a>
-                    ))
-                  ) : (
-                    <div className="text-center py-8 text-slate-400 text-sm italic">
-                      Start typing to discover legal insights...
-                    </div>
+                  {searchQuery && (
+                    <button 
+                      onClick={() => setSearchQuery("")}
+                      className="absolute right-3 top-1/2 -translate-y-1/2 p-1.5 text-xs text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
+                    >
+                      <X className="h-4 w-4" />
+                    </button>
                   )}
                 </div>
+              </div>
+
+              <div className="p-5 sm:p-7 overflow-y-auto space-y-5">
+                {searchResults ? (
+                  searchResults.totalCount > 0 ? (
+                    <div className="space-y-4">
+                      {/* Services */}
+                      {searchResults.services.length > 0 && (
+                        <div>
+                          <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-2 px-1">
+                            Services ({searchResults.services.length})
+                          </p>
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            {searchResults.services.map((srv) => (
+                              <button
+                                key={srv.id}
+                                onClick={() => {
+                                  handleServiceClick(srv.id);
+                                  setIsSearchOpen(false);
+                                }}
+                                className="flex items-center gap-3 p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-blue-900/20 border border-slate-100 dark:border-slate-800 transition-all text-left group"
+                              >
+                                <div className={`p-2 rounded-xl shrink-0 ${srv.color}`}>
+                                  <srv.icon className="h-4 w-4" />
+                                </div>
+                                <div>
+                                  <div className="text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                                    {srv.name}
+                                  </div>
+                                  <span className="text-[10px] text-blue-600 font-semibold">View Service →</span>
+                                </div>
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+
+                      {/* Calculators / Tools */}
+                      {searchResults.tools.length > 0 && (
+                        <div>
+                          <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-2 px-1">
+                            Calculators &amp; Tools ({searchResults.tools.length})
+                          </p>
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            {searchResults.tools.map((t) => (
+                              <button
+                                key={t.path}
+                                onClick={() => {
+                                  navigate(t.path);
+                                  setIsSearchOpen(false);
+                                }}
+                                className="flex items-center gap-3 p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 hover:bg-emerald-50 dark:hover:bg-emerald-900/20 border border-slate-100 dark:border-slate-800 transition-all text-left group"
+                              >
+                                <div className="p-2 rounded-xl bg-emerald-50 dark:bg-emerald-900/30 text-emerald-600 shrink-0">
+                                  <t.icon className="h-4 w-4" />
+                                </div>
+                                <div className="min-w-0">
+                                  <div className="text-sm font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors truncate">
+                                    {t.name}
+                                  </div>
+                                  <div className="text-xs text-slate-400 truncate">{t.description}</div>
+                                </div>
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+
+                      {/* Academy */}
+                      {searchResults.academy.length > 0 && (
+                        <div>
+                          <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-2 px-1">
+                            Training Academy ({searchResults.academy.length})
+                          </p>
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            {searchResults.academy.map((a) => (
+                              <button
+                                key={a.path}
+                                onClick={() => {
+                                  navigate(a.path);
+                                  setIsSearchOpen(false);
+                                }}
+                                className="flex items-center gap-3 p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 hover:bg-cyan-50 dark:hover:bg-cyan-900/20 border border-slate-100 dark:border-slate-800 transition-all text-left group"
+                              >
+                                <div className="p-2 rounded-xl bg-cyan-50 dark:bg-cyan-900/30 text-cyan-600 shrink-0">
+                                  <a.icon className="h-4 w-4" />
+                                </div>
+                                <div className="min-w-0">
+                                  <div className="text-sm font-bold text-slate-900 dark:text-white group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors truncate">
+                                    {a.name}
+                                  </div>
+                                  <div className="text-xs text-slate-400 truncate">{a.description}</div>
+                                </div>
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+
+                      {/* Legal Insights */}
+                      {searchResults.blogs.length > 0 && (
+                        <div>
+                          <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-2 px-1">
+                            Legal Guides &amp; Insights ({searchResults.blogs.length})
+                          </p>
+                          <div className="space-y-1.5">
+                            {searchResults.blogs.map((post) => (
+                              <a
+                                key={post.id}
+                                href={`${blogUrl}/post/${encodeURIComponent(post.title)}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                onClick={() => setIsSearchOpen(false)}
+                                className="flex items-center justify-between p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-blue-900/20 border border-slate-100 dark:border-slate-800 transition-all group"
+                              >
+                                <div className="flex items-center gap-3 min-w-0">
+                                  <div className="p-1.5 rounded-lg bg-blue-50 dark:bg-blue-900/30 text-blue-600 shrink-0">
+                                    <BookOpen className="h-4 w-4" />
+                                  </div>
+                                  <div className="min-w-0">
+                                    <div className="text-sm font-bold text-slate-900 dark:text-white truncate">{post.title}</div>
+                                    <div className="text-[10px] font-black text-blue-600/70 uppercase tracking-wider">{post.category}</div>
+                                  </div>
+                                </div>
+                                <ArrowRight className="h-4 w-4 text-slate-400 group-hover:text-blue-600 group-hover:translate-x-1 transition-all shrink-0 ml-2" />
+                              </a>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  ) : (
+                    <div className="text-center py-10">
+                      <p className="text-slate-500 dark:text-slate-400 text-sm font-semibold">
+                        No results found for &ldquo;{searchQuery}&rdquo;.
+                      </p>
+                      <p className="text-xs text-slate-400 mt-1">
+                        Try searching for Tax, VAT, Trade License, RJSC, or TDS Calculator.
+                      </p>
+                    </div>
+                  )
+                ) : (
+                  <div>
+                    <p className="text-xs font-black text-slate-400 uppercase tracking-widest mb-3">Popular Searches</p>
+                    <div className="flex flex-wrap gap-2">
+                      {[
+                        "Trade License",
+                        "Tax Rate",
+                        "VAT Services",
+                        "Business Setup",
+                        "TDS Calculator",
+                        "Payroll Calculator",
+                        "RJSC Company",
+                        "Bar Council Prep"
+                      ].map((tag) => (
+                        <button
+                          key={tag}
+                          onClick={() => setSearchQuery(tag)}
+                          className="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-semibold hover:bg-blue-50 dark:hover:bg-blue-900/30 hover:text-blue-600 dark:hover:text-blue-400 transition-all border border-transparent hover:border-blue-200 dark:hover:border-blue-800"
+                        >
+                          {tag}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
             </motion.div>
           </motion.div>
@@ -897,7 +1132,7 @@ export default function App() {
       </AnimatePresence>
 
       {/* --- Intelligent WhatsApp Floating Widget --- */}
-      <WhatsAppWidget />
+      {!isAdminRoute && <WhatsAppWidget />}
 
       {/* --- Sticky Bottom Navigation Bar (mobile only) --- */}
       {!isStandaloneRoute && (

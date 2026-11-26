@@ -21,7 +21,7 @@ export default function Footer() {
             <p className="text-slate-400 text-sm font-medium">Get a free 30-minute consultation with one of our senior lawyers.</p>
           </div>
           <button
-            onClick={() => navigate('/contact')}
+            onClick={() => handleNav('/contact')}
             className="w-full sm:w-auto shrink-0 flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 sm:py-3 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-black rounded-xl transition-all shadow-xl shadow-blue-500/10 hover:scale-[1.02] active:scale-95"
           >
             Book Free Consultation <ArrowRight className="h-4 w-4" />
@@ -38,8 +38,12 @@ export default function Footer() {
               {/* Glow ring */}
               <div className="absolute -inset-1 bg-gradient-to-tr from-blue-600 via-indigo-500 to-violet-500 rounded-xl blur-sm opacity-40 group-hover/footerlogo:opacity-80 transition-all duration-500" />
               <img
-                src="https://i.ibb.co/k6yL8s4X/Logo-E-Layers-03.png"
+                src="https://i.ibb.co/xTnDkSS/Logo-E-Layers-02.png"
                 alt="E-Lawyers Logo"
+                loading="lazy"
+                onError={(e) => {
+                  (e.target as HTMLImageElement).src = '/favicon.png';
+                }}
                 className="relative w-12 h-12 rounded-xl object-cover border-2 border-slate-700/60 shadow-lg group-hover/footerlogo:scale-105 transition-transform duration-300"
               />
             </div>
@@ -126,7 +130,7 @@ export default function Footer() {
             {[
               { label: "Privacy Policy", path: "/privacy-policy" },
               { label: "Terms of Service", path: "/terms-of-service" },
-              { label: "Free ERP", path: "https://erp.elawyersbd.com", external: true },
+              { label: "Client Portal", path: "https://client.accounticca.com/login", external: true },
             ].map((link, i) => (
               <li key={i}>
                 {link.external ? (
@@ -218,7 +222,7 @@ export default function Footer() {
           <div className="flex items-center gap-4 sm:gap-6">
             <button onClick={() => handleNav('/privacy-policy')} className="hover:text-slate-350 transition-colors py-1">Privacy</button>
             <button onClick={() => handleNav('/terms-of-service')} className="hover:text-slate-350 transition-colors py-1">Terms</button>
-            <a href="https://erp.elawyersbd.com" target="_blank" rel="noopener noreferrer" className="hover:text-slate-350 transition-colors py-1">Free ERP</a>
+            <a href="https://client.accounticca.com/login" target="_blank" rel="noopener noreferrer" className="hover:text-slate-350 transition-colors py-1">Client Portal</a>
           </div>
         </div>
       </div>

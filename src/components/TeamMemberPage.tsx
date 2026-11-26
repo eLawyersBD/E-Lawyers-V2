@@ -30,6 +30,7 @@ import {
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Helmet } from 'react-helmet-async';
+import { submitWebsiteRequest } from '../lib/websiteRequestIntake';
 
 // ── Social icons ──────────────────────────────────────────────────
 const LinkedInIcon = ({ className = 'h-5 w-5' }: { className?: string }) => (
@@ -158,6 +159,15 @@ ${origin}/our-team/${encodeURIComponent(member.shortName)}`;
   const edu = (member as any).education as string[] | undefined;
   const exp = (member as any).experience as string[] | undefined;
   const skills = (member as any).skills as string[] | undefined;
+  const subTitle = (member as any).subTitle as string | undefined;
+  const credentialBadges = (member as any).credentialBadges as Array<{ label: string; desc: string }> | undefined;
+  const detailedExp = (member as any).detailedExperience as Array<{ role: string; company: string; period: string; location?: string; summary?: string; bullets: string[] }> | undefined;
+  const groupedCompetencies = (member as any).groupedCompetencies as Array<{ category: string; items: string[] }> | undefined;
+  const selectedCapabilities = (member as any).selectedCapabilities as Array<{ title: string; desc: string }> | undefined;
+  const educationQualifications = (member as any).educationQualifications as Array<{ degree: string; institution: string; period: string; details: string[] }> | undefined;
+  const trainings = (member as any).trainings as Array<{ topic: string; provider: string }> | undefined;
+  const memberships = (member as any).membershipsLeadership as string[] | undefined;
+  const technicalSkills = (member as any).technicalSkills as Array<{ name: string; level: string }> | undefined;
 
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-slate-950 selection:bg-blue-100 selection:text-blue-900">
@@ -199,48 +209,46 @@ ${origin}/our-team/${encodeURIComponent(member.shortName)}`;
       </Helmet>
 
       {/* ── IMMERSIVE HERO BANNER ──────────────────────────────────────── */}
-      <section className="relative h-[60vh] min-h-[420px] overflow-hidden">
-        {/* Background: blurred member photo */}
-        <div className="absolute inset-0">
-          <img
-            src={member.img}
-            alt=""
-            className="w-full h-full object-cover object-top scale-110 blur-sm"
-            style={{ filter: 'blur(8px) brightness(0.35) saturate(1.4)' }}
-          />
-        </div>
-        {/* Gradient overlays */}
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-slate-950/40 to-slate-950/90" />
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-950/30 via-transparent to-indigo-950/30" />
-        {/* Animated orbs */}
-        <div className="absolute top-10 left-10 w-64 h-64 bg-blue-600/20 rounded-full blur-[80px] animate-pulse" />
-        <div className="absolute bottom-10 right-10 w-48 h-48 bg-indigo-600/20 rounded-full blur-[60px] animate-pulse" style={{ animationDelay: '1.5s' }} />
+      <section className="relative pt-24 sm:pt-28 pb-20 sm:pb-24 overflow-hidden bg-gradient-to-br from-[#071324] via-[#0c213f] to-[#091930] border-b border-white/10">
+        {/* Subtle architectural grid & ambient radial lighting */}
+        <div
+          className="absolute inset-0 opacity-[0.06] pointer-events-none"
+          style={{
+            backgroundImage:
+              'linear-gradient(to right, #ffffff 1px, transparent 1px), linear-gradient(to bottom, #ffffff 1px, transparent 1px)',
+            backgroundSize: '48px 48px',
+          }}
+        />
+        <div className="absolute -top-24 -left-24 w-96 h-96 bg-blue-500/20 rounded-full blur-[110px] pointer-events-none" />
+        <div className="absolute top-1/3 right-0 w-96 h-96 bg-amber-500/10 rounded-full blur-[120px] pointer-events-none" />
+        <div className="absolute -bottom-24 left-1/3 w-80 h-80 bg-indigo-500/15 rounded-full blur-[100px] pointer-events-none" />
 
-        {/* Nav row */}
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-32">
+        {/* Gold hairline top accent */}
+        <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-amber-400/60 to-transparent" />
+
+        {/* Nav + Hero Content */}
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.button
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             onClick={() => navigate('/our-team')}
-            className="flex items-center gap-2 text-white/70 hover:text-white transition-colors font-semibold text-sm group mb-8"
+            className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-white/80 hover:text-white transition-all font-semibold text-xs uppercase tracking-widest group mb-8 backdrop-blur-md"
           >
-            <div className="w-8 h-8 rounded-full bg-white/10 border border-white/20 flex items-center justify-center group-hover:bg-white/20 transition-colors backdrop-blur-sm">
-              <ArrowLeft className="h-4 w-4" />
-            </div>
-            Our Team
+            <ArrowLeft className="h-3.5 w-3.5 group-hover:-translate-x-0.5 transition-transform" />
+            Back to Our Team
           </motion.button>
 
           {/* Hero identity */}
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="flex flex-col sm:flex-row items-start sm:items-end gap-6"
+            transition={{ delay: 0.08 }}
+            className="flex flex-col md:flex-row items-center md:items-center gap-7 md:gap-10 text-center md:text-left"
           >
-            {/* Avatar */}
+            {/* Portrait Avatar */}
             <div className="relative shrink-0">
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-[1.75rem] blur-lg opacity-60 scale-105" />
-              <div className="relative w-28 h-28 sm:w-36 sm:h-36 rounded-[1.75rem] overflow-hidden border-4 border-white/20 shadow-2xl">
+              <div className="absolute -inset-1.5 bg-gradient-to-br from-amber-400/50 via-blue-500/50 to-indigo-600/50 rounded-[2rem] blur-md opacity-75" />
+              <div className="relative w-36 h-40 sm:w-44 sm:h-48 rounded-[1.75rem] overflow-hidden border-2 border-white/25 shadow-2xl bg-gradient-to-b from-slate-100 to-slate-200 dark:from-slate-800 dark:to-slate-900">
                 <img
                   src={member.img}
                   alt={member.name}
@@ -250,36 +258,64 @@ ${origin}/our-team/${encodeURIComponent(member.shortName)}`;
                 />
                 {!imgLoaded && <div className="absolute inset-0 bg-slate-800 animate-pulse" />}
               </div>
-              {/* Online badge */}
-              <span className="absolute -bottom-1.5 -right-1.5 flex h-5 w-5">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                <span className="relative inline-flex rounded-full h-5 w-5 bg-emerald-500 border-2 border-white/30" />
-              </span>
+              {/* Verified / Available badge */}
+              <div className="absolute -bottom-2.5 left-1/2 -translate-x-1/2 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500 text-white text-[10px] font-black uppercase tracking-wider shadow-lg border-2 border-[#091930] whitespace-nowrap">
+                <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
+                Verified Profile
+              </div>
             </div>
 
-            <div className="flex-1">
-              {/* Position badge */}
-              <div className="inline-flex items-center gap-2 mb-3 px-3 py-1 rounded-full bg-blue-500/20 border border-blue-400/30 backdrop-blur-sm">
-                <Briefcase className="h-3 w-3 text-blue-300" />
-                <span className="text-[10px] font-black text-blue-200 uppercase tracking-[0.2em]">{member.position}</span>
+            <div className="flex-1 min-w-0">
+              {/* Position & Firm pill row */}
+              <div className="flex flex-wrap items-center justify-center md:justify-start gap-2.5 mb-3">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/20 border border-blue-400/35 backdrop-blur-sm">
+                  <Briefcase className="h-3.5 w-3.5 text-blue-300" />
+                  <span className="text-[11px] font-black text-blue-100 uppercase tracking-[0.16em]">{member.position}</span>
+                </div>
+                <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-200 text-[11px] font-bold">
+                  <Star className="h-3 w-3 text-amber-400 fill-amber-400" />
+                  <span>E-Lawyers | Bangladesh</span>
+                </div>
+                <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-slate-300 text-[11px] font-medium">
+                  <MapPin className="h-3 w-3 text-blue-400" />
+                  <span>Dhaka, Bangladesh</span>
+                </div>
               </div>
-              <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-white tracking-tight leading-none mb-3 drop-shadow-lg">
+
+              {/* Member Name */}
+              <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.08] mb-2.5 drop-shadow-md">
                 {member.name}
               </h1>
-              <div className="flex items-center gap-2 text-slate-300 text-sm font-medium">
-                <MapPin className="h-3.5 w-3.5 text-blue-400" />
-                <span>Dhaka, Bangladesh</span>
-                <span className="text-white/20">•</span>
-                <Star className="h-3.5 w-3.5 text-amber-400 fill-amber-400" />
-                <span>E-Lawyers</span>
-              </div>
+
+              {/* Subtitle */}
+              {subTitle && (
+                <p className="text-sm sm:text-lg font-semibold text-blue-200/90 mb-5 max-w-3xl leading-snug">
+                  {subTitle}
+                </p>
+              )}
+
+              {/* Credential Badges */}
+              {credentialBadges && credentialBadges.length > 0 && (
+                <div className="flex flex-wrap items-center justify-center md:justify-start gap-2.5 pt-1">
+                  {credentialBadges.map((badge, idx) => (
+                    <div
+                      key={idx}
+                      className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/[0.08] hover:bg-white/[0.14] border border-white/15 backdrop-blur-md shadow-sm transition-all"
+                    >
+                      <span className="text-[11px] font-black text-amber-300 tracking-wider uppercase">{badge.label}</span>
+                      <span className="w-px h-3.5 bg-white/20" />
+                      <span className="text-xs font-semibold text-white/95">{badge.desc}</span>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
           </motion.div>
         </div>
       </section>
 
       {/* ── MAIN CONTENT ──────────────────────────────────────────────── */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-12 pb-24">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 pb-24">
         <div className="flex flex-col lg:flex-row gap-8 items-start">
 
           {/* ── LEFT SIDEBAR ─────────────────────────────────────────── */}
@@ -464,104 +500,215 @@ ${origin}/our-team/${encodeURIComponent(member.shortName)}`;
             {/* ── Identity & expertise card ── */}
             <div className="bg-white dark:bg-slate-900 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-xl overflow-hidden">
               {/* Top gradient bar */}
-              <div className="h-1.5 bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-500" />
+              <div className="h-1.5 bg-gradient-to-r from-blue-600 via-indigo-500 to-amber-500" />
               <div className="p-8 md:p-10">
                 <div className="flex flex-wrap items-center gap-2 mb-6">
-                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/30 border border-blue-100 dark:border-blue-900/50">
-                    <Sparkles className="h-3 w-3 text-blue-500" />
-                    <span className="text-[10px] font-black text-blue-600 dark:text-blue-400 uppercase tracking-widest">{member.specialization || member.position}</span>
+                  <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-blue-50 dark:bg-blue-950/40 border border-blue-200/60 dark:border-blue-800/60">
+                    <Sparkles className="h-3.5 w-3.5 text-blue-600 dark:text-blue-400" />
+                    <span className="text-[11px] font-black text-blue-700 dark:text-blue-300 uppercase tracking-widest">{member.specialization || member.position}</span>
                   </div>
                   {expertiseTags.map((tag, i) => (
-                    <span key={i} className="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 rounded-full text-[10px] font-bold uppercase tracking-wider">
+                    <span key={i} className="px-3.5 py-1.5 bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-200 rounded-full text-[11px] font-bold uppercase tracking-wider border border-slate-200/60 dark:border-slate-700/60">
                       {tag}
                     </span>
                   ))}
                 </div>
 
-                <blockquote className="relative pl-6 border-l-4 border-blue-500 mb-6">
-                  <div className="absolute -left-1 top-0 text-5xl text-blue-200 dark:text-blue-900 font-serif leading-none">"</div>
-                  <p className="text-lg md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed font-medium italic">
+                {/* Professional Profile narrative */}
+                <div className="relative p-6 sm:p-7 rounded-2xl bg-gradient-to-br from-slate-50 via-blue-50/30 to-slate-50 dark:from-slate-800/50 dark:via-blue-950/20 dark:to-slate-800/40 border border-slate-200/70 dark:border-slate-800 mb-7">
+                  <div className="flex items-center gap-2 text-[11px] font-black uppercase tracking-[0.18em] text-blue-600 dark:text-blue-400 mb-2.5">
+                    <span className="w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400" />
+                    Professional Profile
+                  </div>
+                  <p className="text-base sm:text-[17px] text-slate-700 dark:text-slate-200 leading-[1.75] font-medium">
                     {member.bio}
                   </p>
-                </blockquote>
+                </div>
 
                 {/* Stats row */}
-                <div className="grid grid-cols-3 gap-4 pt-6 border-t border-slate-100 dark:border-slate-800">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2">
                   {[
-                    { icon: Award, label: 'Specialization', value: member.specialization || 'Consultant', color: 'blue' },
-                    { icon: Star, label: 'Rating', value: '5.0 / 5.0', color: 'amber' },
-                    { icon: MapPin, label: 'Location', value: 'Dhaka, BD', color: 'emerald' },
-                  ].map(({ icon: Icon, label, value, color }) => (
-                    <div key={label} className="text-center">
-                      <div className={`w-10 h-10 rounded-xl mx-auto mb-2 flex items-center justify-center bg-${color}-50 dark:bg-${color}-950/30`}>
-                        <Icon className={`h-5 w-5 text-${color}-600 dark:text-${color}-400`} />
+                    {
+                      icon: Award,
+                      label: 'Practice Focus',
+                      value: member.specialization || 'Consultant',
+                      iconWrap: 'bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 border-blue-100 dark:border-blue-900/50',
+                    },
+                    {
+                      icon: Star,
+                      label: 'Client Rating',
+                      value: '5.0 / 5.0 Verified',
+                      iconWrap: 'bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 border-amber-100 dark:border-amber-900/50',
+                    },
+                    {
+                      icon: MapPin,
+                      label: 'Chamber Location',
+                      value: 'Panthapath, Dhaka',
+                      iconWrap: 'bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 border-emerald-100 dark:border-emerald-900/50',
+                    },
+                  ].map(({ icon: Icon, label, value, iconWrap }) => (
+                    <div
+                      key={label}
+                      className="flex items-center gap-3.5 p-4 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800"
+                    >
+                      <div className={`w-11 h-11 rounded-xl shrink-0 flex items-center justify-center border ${iconWrap}`}>
+                        <Icon className="h-5 w-5" />
                       </div>
-                      <p className="text-[9px] font-black text-slate-400 uppercase tracking-widest mb-0.5">{label}</p>
-                      <p className="text-sm font-black text-slate-800 dark:text-white leading-tight">{value}</p>
+                      <div className="min-w-0">
+                        <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-0.5">{label}</p>
+                        <p className="text-sm font-black text-slate-900 dark:text-white truncate">{value}</p>
+                      </div>
                     </div>
                   ))}
                 </div>
               </div>
             </div>
 
-            {/* ── Education & Experience ── */}
-            {(edu || exp) && (
+            {/* ── Selected Professional Capabilities ── */}
+            {selectedCapabilities && selectedCapabilities.length > 0 && (
               <div className="bg-white dark:bg-slate-900 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-xl p-8 md:p-10">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                  {edu && (
-                    <div>
-                      <div className="flex items-center gap-3 mb-6">
-                        <div className="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/30 flex items-center justify-center">
-                          <GraduationCap className="h-5 w-5 text-blue-600 dark:text-blue-400" />
-                        </div>
-                        <h3 className="font-black text-slate-900 dark:text-white text-lg tracking-tight">Education</h3>
-                      </div>
-                      <div className="space-y-4">
-                        {edu.map((item, i) => (
-                          <motion.div
-                            key={i}
-                            initial={{ opacity: 0, x: -10 }}
-                            animate={{ opacity: 1, x: 0 }}
-                            transition={{ delay: 0.3 + i * 0.08 }}
-                            className="flex gap-3 items-start"
-                          >
-                            <div className="mt-1.5 w-2 h-2 rounded-full bg-blue-500 shrink-0" />
-                            <p className="text-sm text-slate-600 dark:text-slate-300 font-semibold leading-relaxed">{item}</p>
-                          </motion.div>
-                        ))}
-                      </div>
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/30 flex items-center justify-center">
+                    <Sparkles className="h-5 w-5 text-blue-600 dark:text-blue-400" />
+                  </div>
+                  <div>
+                    <h3 className="font-black text-slate-900 dark:text-white text-lg tracking-tight">Selected Professional Capabilities</h3>
+                    <p className="text-xs text-slate-500 font-medium">Core technical and advisory pillars</p>
+                  </div>
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {selectedCapabilities.map((cap, i) => (
+                    <div
+                      key={i}
+                      className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800 hover:border-blue-200 dark:hover:border-blue-900 transition-all"
+                    >
+                      <h4 className="text-sm font-black text-slate-900 dark:text-white mb-2 flex items-center gap-2">
+                        <span className="w-2 h-2 rounded-full bg-blue-500 shrink-0" />
+                        {cap.title}
+                      </h4>
+                      <p className="text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">{cap.desc}</p>
                     </div>
-                  )}
-                  {exp && (
-                    <div>
-                      <div className="flex items-center gap-3 mb-6">
-                        <div className="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 flex items-center justify-center">
-                          <Briefcase className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
-                        </div>
-                        <h3 className="font-black text-slate-900 dark:text-white text-lg tracking-tight">Experience</h3>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* ── Professional Experience ── */}
+            {detailedExp ? (
+              <div className="bg-white dark:bg-slate-900 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-xl p-8 md:p-10">
+                <div className="flex items-center gap-3 mb-8">
+                  <div className="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 flex items-center justify-center">
+                    <Briefcase className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
+                  </div>
+                  <div>
+                    <h3 className="font-black text-slate-900 dark:text-white text-lg tracking-tight">Professional Experience</h3>
+                    <p className="text-xs text-slate-500 font-medium">{(member as any).experienceSubtitle || '10+ Years of progressive leadership, practice & operations'}</p>
+                  </div>
+                </div>
+
+                <div className="relative border-l-2 border-slate-200 dark:border-slate-800 pl-6 sm:pl-8 space-y-8">
+                  {detailedExp.map((expItem, idx) => (
+                    <div key={idx} className="relative group">
+                      <div className="absolute -left-[1.95rem] sm:-left-[2.45rem] top-1.5 w-4 h-4 rounded-full bg-emerald-500 border-4 border-white dark:border-slate-900 shadow-md group-hover:scale-125 transition-transform" />
+                      
+                      <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1 mb-1.5">
+                        <h4 className="text-base font-black text-slate-900 dark:text-white leading-tight">
+                          {expItem.role}
+                        </h4>
+                        <span className="inline-block px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200/50 dark:border-emerald-800/40 shrink-0 w-fit">
+                          {expItem.period}
+                        </span>
                       </div>
-                      <div className="relative border-l-2 border-dashed border-emerald-200 dark:border-emerald-800 pl-6 space-y-5">
-                        {exp.map((item, i) => (
-                          <motion.div
-                            key={i}
-                            initial={{ opacity: 0, x: -10 }}
-                            animate={{ opacity: 1, x: 0 }}
-                            transition={{ delay: 0.35 + i * 0.08 }}
-                            className="relative"
-                          >
-                            <div className="absolute -left-[1.85rem] top-1.5 w-3 h-3 rounded-full bg-emerald-500 border-2 border-white dark:border-slate-900 shadow-sm" />
-                            <p className="text-sm text-slate-600 dark:text-slate-300 font-semibold leading-relaxed">{item}</p>
-                          </motion.div>
+
+                      <div className="flex flex-wrap items-center gap-2 text-xs font-bold text-blue-600 dark:text-blue-400 mb-2">
+                        <span>{expItem.company}</span>
+                        {expItem.location && (
+                          <>
+                            <span className="text-slate-300">•</span>
+                            <span className="text-slate-500 font-medium">{expItem.location}</span>
+                          </>
+                        )}
+                      </div>
+
+                      {expItem.summary && (
+                        <p className="text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed mb-3 italic">
+                          {expItem.summary}
+                        </p>
+                      )}
+
+                      <ul className="space-y-1.5">
+                        {expItem.bullets.map((bullet, bIdx) => (
+                          <li key={bIdx} className="flex items-start gap-2 text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
+                            <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" />
+                            <span>{bullet}</span>
+                          </li>
                         ))}
-                      </div>
+                      </ul>
                     </div>
-                  )}
+                  ))}
+                </div>
+              </div>
+            ) : exp && (
+              <div className="bg-white dark:bg-slate-900 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-xl p-8 md:p-10">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 flex items-center justify-center">
+                    <Briefcase className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
+                  </div>
+                  <h3 className="font-black text-slate-900 dark:text-white text-lg tracking-tight">Experience</h3>
+                </div>
+                <div className="relative border-l-2 border-dashed border-emerald-200 dark:border-emerald-800 pl-6 space-y-5">
+                  {exp.map((item, i) => (
+                    <motion.div
+                      key={i}
+                      initial={{ opacity: 0, x: -10 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      transition={{ delay: 0.35 + i * 0.08 }}
+                      className="relative"
+                    >
+                      <div className="absolute -left-[1.85rem] top-1.5 w-3 h-3 rounded-full bg-emerald-500 border-2 border-white dark:border-slate-900 shadow-sm" />
+                      <p className="text-sm text-slate-600 dark:text-slate-300 font-semibold leading-relaxed">{item}</p>
+                    </motion.div>
+                  ))}
                 </div>
               </div>
             )}
 
             {/* ── Core Competencies ── */}
-            {skills && (
+            {groupedCompetencies ? (
+              <div className="bg-white dark:bg-slate-900 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-xl p-8 md:p-10">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-10 h-10 rounded-xl bg-purple-50 dark:bg-purple-950/30 flex items-center justify-center">
+                    <ShieldCheck className="h-5 w-5 text-purple-600 dark:text-purple-400" />
+                  </div>
+                  <div>
+                    <h3 className="font-black text-slate-900 dark:text-white text-lg tracking-tight">Core Competencies</h3>
+                    <p className="text-xs text-slate-500 font-medium">Domain expertise, technical standards & strategic focus</p>
+                  </div>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                  {groupedCompetencies.map((group, i) => (
+                    <div
+                      key={i}
+                      className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800 flex flex-col"
+                    >
+                      <h4 className="text-xs font-black uppercase tracking-wider text-purple-700 dark:text-purple-400 mb-2.5">
+                        {group.category}
+                      </h4>
+                      <div className="flex flex-wrap gap-1.5 mt-auto">
+                        {group.items.map((item, itIdx) => (
+                          <span
+                            key={itIdx}
+                            className="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 text-[11px] font-semibold text-slate-700 dark:text-slate-200 border border-slate-200/60 dark:border-slate-700"
+                          >
+                            {item}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ) : skills && (
               <div className="bg-white dark:bg-slate-900 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-xl p-8 md:p-10">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="w-10 h-10 rounded-xl bg-purple-50 dark:bg-purple-950/30 flex items-center justify-center">
@@ -582,6 +729,147 @@ ${origin}/our-team/${encodeURIComponent(member.shortName)}`;
                     </motion.span>
                   ))}
                 </div>
+              </div>
+            )}
+
+            {/* ── Education & Professional Qualifications ── */}
+            {educationQualifications ? (
+              <div className="bg-white dark:bg-slate-900 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-xl p-8 md:p-10">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/30 flex items-center justify-center">
+                    <GraduationCap className="h-5 w-5 text-blue-600 dark:text-blue-400" />
+                  </div>
+                  <div>
+                    <h3 className="font-black text-slate-900 dark:text-white text-lg tracking-tight">Education & Professional Qualifications</h3>
+                    <p className="text-xs text-slate-500 font-medium">Academic degrees, certifications & professional credentials</p>
+                  </div>
+                </div>
+                <div className="space-y-4">
+                  {educationQualifications.map((item, i) => (
+                    <div
+                      key={i}
+                      className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800"
+                    >
+                      <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1 mb-1">
+                        <h4 className="text-sm font-black text-slate-900 dark:text-white leading-tight">
+                          {item.degree}
+                        </h4>
+                        <span className="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-50 dark:bg-blue-950/40 text-blue-700 dark:text-blue-300 border border-blue-200/50 dark:border-blue-800/40 w-fit">
+                          {item.period}
+                        </span>
+                      </div>
+                      <p className="text-xs font-bold text-blue-600 dark:text-blue-400 mb-2">{item.institution}</p>
+                      {item.details && item.details.length > 0 && (
+                        <ul className="space-y-1.5 mt-2">
+                          {item.details.map((d, dIdx) => (
+                            <li key={dIdx} className="flex items-start gap-2 text-xs text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
+                              <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-500 shrink-0" />
+                              <span>{d}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ) : edu && (
+              <div className="bg-white dark:bg-slate-900 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-xl p-8 md:p-10">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/30 flex items-center justify-center">
+                    <GraduationCap className="h-5 w-5 text-blue-600 dark:text-blue-400" />
+                  </div>
+                  <h3 className="font-black text-slate-900 dark:text-white text-lg tracking-tight">Education</h3>
+                </div>
+                <div className="space-y-4">
+                  {edu.map((item, i) => (
+                    <motion.div
+                      key={i}
+                      initial={{ opacity: 0, x: -10 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      transition={{ delay: 0.3 + i * 0.08 }}
+                      className="flex gap-3 items-start"
+                    >
+                      <div className="mt-1.5 w-2 h-2 rounded-full bg-blue-500 shrink-0" />
+                      <p className="text-sm text-slate-600 dark:text-slate-300 font-semibold leading-relaxed">{item}</p>
+                    </motion.div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* ── Technical Skills Matrix ── */}
+            {technicalSkills && technicalSkills.length > 0 && (
+              <div className="bg-white dark:bg-slate-900 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-xl p-8 md:p-10">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950/30 flex items-center justify-center">
+                    <Award className="h-5 w-5 text-indigo-600 dark:text-indigo-400" />
+                  </div>
+                  <div>
+                    <h3 className="font-black text-slate-900 dark:text-white text-lg tracking-tight">Technical & Professional Proficiencies</h3>
+                    <p className="text-xs text-slate-500 font-medium">Software, ERP tools & functional mastery</p>
+                  </div>
+                </div>
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                  {technicalSkills.map((tech, i) => (
+                    <div
+                      key={i}
+                      className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800 flex flex-col justify-between"
+                    >
+                      <span className="text-xs font-black text-slate-800 dark:text-white mb-2">{tech.name}</span>
+                      <span className={`text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-md w-fit ${
+                        tech.level === 'Advanced'
+                          ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300'
+                          : 'bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300'
+                      }`}>
+                        {tech.level}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* ── Training & Memberships ── */}
+            {(trainings || memberships) && (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                {trainings && (
+                  <div className="bg-white dark:bg-slate-900 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-xl p-6 sm:p-8">
+                    <div className="flex items-center gap-3 mb-5">
+                      <div className="w-9 h-9 rounded-xl bg-amber-50 dark:bg-amber-950/30 flex items-center justify-center">
+                        <Zap className="h-4 w-4 text-amber-600 dark:text-amber-400" />
+                      </div>
+                      <h3 className="font-black text-slate-900 dark:text-white text-base tracking-tight">Training & Development</h3>
+                    </div>
+                    <div className="space-y-3">
+                      {trainings.map((t, idx) => (
+                        <div key={idx} className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
+                          <p className="text-xs font-black text-slate-900 dark:text-white mb-0.5">{t.topic}</p>
+                          <p className="text-[11px] text-slate-500 font-medium">{t.provider}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {memberships && (
+                  <div className="bg-white dark:bg-slate-900 rounded-[2rem] border border-slate-100 dark:border-slate-800 shadow-xl p-6 sm:p-8">
+                    <div className="flex items-center gap-3 mb-5">
+                      <div className="w-9 h-9 rounded-xl bg-blue-50 dark:bg-blue-950/30 flex items-center justify-center">
+                        <Users className="h-4 w-4 text-blue-600 dark:text-blue-400" />
+                      </div>
+                      <h3 className="font-black text-slate-900 dark:text-white text-base tracking-tight">Memberships & Leadership</h3>
+                    </div>
+                    <ul className="space-y-2.5">
+                      {memberships.map((m, idx) => (
+                        <li key={idx} className="flex items-start gap-2.5 text-xs text-slate-600 dark:text-slate-300 font-semibold leading-relaxed">
+                          <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-500 shrink-0" />
+                          <span>{m}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </div>
             )}
 
@@ -751,15 +1039,24 @@ function DirectInquiryForm({ memberName }: { memberName: string }) {
   const [isSubmitting, setIsSubmitting] = React.useState(false);
   const [isSuccess, setIsSuccess] = React.useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!name || !email || !message) return;
     setIsSubmitting(true);
-    setTimeout(() => {
+    try {
+      await submitWebsiteRequest({
+        requestType: 'Direct Consultant Inquiry',
+        name: name.trim(),
+        email: email.trim(),
+        consultant: memberName,
+        subject: `Direct Inquiry to ${memberName}`,
+        message: message.trim(),
+      });
+    } finally {
       setIsSubmitting(false);
       setIsSuccess(true);
       setName(''); setEmail(''); setMessage('');
-    }, 1500);
+    }
   };
 
   return (

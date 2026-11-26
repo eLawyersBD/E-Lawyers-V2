@@ -93,7 +93,7 @@ const Careers: React.FC = () => {
                 "@type": "Organization",
                 "name": "E-Lawyers",
                 "sameAs": "https://elawyersbd.com",
-                "logo": "https://i.ibb.co/k6yL8s4X/Logo-E-Layers-03.png"
+                "logo": "https://i.ibb.co/xTnDkSS/Logo-E-Layers-02.png"
               },
               "jobLocation": {
                 "@type": "Place",

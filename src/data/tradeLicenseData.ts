@@ -239,7 +239,7 @@ export const SERVICE_CATALOG: ServiceCatalogItem[] = [
     description: "Complete, end-to-end assistance in obtaining your initial Trade License from any City Corporation or Municipality in Bangladesh.",
     timeline: "7 - 10 Business Days",
     iconName: "FileCheck",
-    redirectUrl: "https://tradelicense.elawyersbd.com/",
+    redirectUrl: "/trade-license-registration-in-bangladesh",
     details: {
       overview: "Every commercial entity operating in Bangladesh must obtain a valid Trade License from the local government authority. E-Lawyers provides a fully managed registration service that handles file prep, inspection management, ward communications, and courier delivery of your official document.",
       whoNeedsIt: [
@@ -272,7 +272,7 @@ export const SERVICE_CATALOG: ServiceCatalogItem[] = [
     description: "All Trade Licenses in Bangladesh expire on June 30th annually. We manage the entire renewal process, ensuring your business stays compliant without any downtime.",
     timeline: "3 - 5 Business Days",
     iconName: "RefreshCw",
-    redirectUrl: "https://tradelicense.elawyersbd.com/",
+    redirectUrl: "/trade-license-registration-in-bangladesh",
     details: {
       overview: "Under municipal laws, every Trade License must be renewed between July 1st and September 30th of each financial year. Delaying renewal incurs compound monthly late fees, potential closure orders, and invalidates your commercial bank accounts and VAT certifications. E-Lawyers automates your annual renewal smoothly.",
       whoNeedsIt: [
@@ -304,7 +304,7 @@ export const SERVICE_CATALOG: ServiceCatalogItem[] = [
     description: "If your business nature changes or expands, your trade license must reflect those exact commercial activities. We file the necessary amendments legally and swiftly.",
     timeline: "5 - 7 Business Days",
     iconName: "Settings",
-    redirectUrl: "https://tradelicense.elawyersbd.com/",
+    redirectUrl: "/trade-license-registration-in-bangladesh",
     details: {
       overview: "Operating a business activity not officially mentioned on your Trade License is a violation of municipal rules and can lead to unexpected inspection penalties. Whether you are adding a new product line, transitioning from trading to manufacturing, or expanding services, we make the process smooth.",
       whoNeedsIt: [
@@ -335,7 +335,7 @@ export const SERVICE_CATALOG: ServiceCatalogItem[] = [
     description: "Changing your business name requires official approval and updating municipal records. We handle the complete legal procedure to make your new trade name official.",
     timeline: "5 - 7 Business Days",
     iconName: "Edit3",
-    redirectUrl: "https://tradelicense.elawyersbd.com/",
+    redirectUrl: "/trade-license-registration-in-bangladesh",
     details: {
       overview: "Your trade name is the foundation of your corporate identity. When you rebrand or change your business name, you must update your Trade License first, as it dictates your bank account names, VAT certificates, and trade contracts. E-Lawyers coordinates with City Corporations to update the government database seamlessly.",
       whoNeedsIt: [
@@ -367,7 +367,7 @@ export const SERVICE_CATALOG: ServiceCatalogItem[] = [
     description: "Failing to cancel an unused trade license leads to compounding annual government holding taxes, VAT, and penalty accumulation. We legally wind down your municipal files.",
     timeline: "7 - 10 Business Days",
     iconName: "XCircle",
-    redirectUrl: "https://tradelicense.elawyersbd.com/",
+    redirectUrl: "/trade-license-registration-in-bangladesh",
     details: {
       overview: "Many founders believe that simply stopping business activities terminates their legal obligations. In Bangladesh, municipal databases continue to charge annual holding taxes and late fees indefinitely until an official Cancellation/Surrender Certificate is issued. We protect you from future legal and financial liabilities.",
       whoNeedsIt: [
@@ -399,7 +399,7 @@ export const SERVICE_CATALOG: ServiceCatalogItem[] = [
     description: "Perfect for single owners, f-commerce entrepreneurs, freelancers, and independent service providers. We secure your license using standard personal and address credentials.",
     timeline: "5 - 7 Business Days",
     iconName: "User",
-    redirectUrl: "https://tradelicense.elawyersbd.com/",
+    redirectUrl: "/trade-license-registration-in-bangladesh",
     details: {
       overview: "Sole Proprietorship is the easiest, most agile business structure in Bangladesh. It has lower compliance overheads compared to companies. E-Lawyers helps individual founders draft their documents and obtain a valid trade license quickly to commence operations, set up delivery services, or accept digital payments.",
       whoNeedsIt: [
@@ -431,7 +431,7 @@ export const SERVICE_CATALOG: ServiceCatalogItem[] = [
     description: "Operating with a co-founder? We help verify your partnership deed, draft the official municipal file, and secure a shared commercial license.",
     timeline: "7 - 10 Business Days",
     iconName: "Users",
-    redirectUrl: "https://tradelicense.elawyersbd.com/",
+    redirectUrl: "/trade-license-registration-in-bangladesh",
     details: {
       overview: "When starting a business with multiple founders under a partnership structure, a custom Trade License must be issued under the firm name, listing the partnership deed details. We help you align your partnership agreements with local government filing rules to prevent future operational disputes.",
       whoNeedsIt: [
@@ -462,7 +462,7 @@ export const SERVICE_CATALOG: ServiceCatalogItem[] = [
     description: "For companies registered with the RJSC. We align your Memorandum of Association, Form XII, and corporate structures to secure a valid commercial license under the company name.",
     timeline: "10 - 14 Business Days",
     iconName: "Building",
-    redirectUrl: "https://tradelicense.elawyersbd.com/",
+    redirectUrl: "/trade-license-registration-in-bangladesh",
     details: {
       overview: "A private limited company registered under the Registrar of Joint Stock Companies & Firms (RJSC) cannot initiate actual business operations or open corporate bank accounts without obtaining a corresponding municipal Trade License. The company's trade license must exactly match its corporate capital and objectives in the MoA. E-Lawyers specializes in managing complex corporate licenses.",
       whoNeedsIt: [
@@ -497,7 +497,7 @@ export const SERVICE_CATALOG: ServiceCatalogItem[] = [
     description: "Inaccurate details on your trade license can block bank account operations, VAT applications, and legal contracts. We submit official corrections to the local ward counselor/inspector.",
     timeline: "4 - 6 Business Days",
     iconName: "CheckCircle",
-    redirectUrl: "https://tradelicense.elawyersbd.com/",
+    redirectUrl: "/trade-license-registration-in-bangladesh",
     details: {
       overview: "A simple spelling typo in your company name, an incorrect holding number, or a mismatched proprietor NID number can lead to severe issues. Banks and tax authorities (NBR) match Trade License details exactly. If you find a mistake on your newly issued or old trade license, E-Lawyers helps you file an official rectification petition.",
       whoNeedsIt: [

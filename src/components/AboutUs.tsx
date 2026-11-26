@@ -2,7 +2,7 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Helmet } from 'react-helmet-async';
-import { Scale, Shield, Users, Award, CheckCircle2, Target, Eye, Briefcase, Building, Star, ChevronRight, ArrowRight, Calculator, Receipt, PieChart, GraduationCap } from 'lucide-react';
+import { Scale, Shield, Users, Award, CheckCircle2, Target, Eye, Briefcase, Building, Star, ChevronRight, ArrowRight, Calculator, Receipt, PieChart, GraduationCap, Handshake, TrendingUp, FileText, Globe, Lightbulb, Layers, Landmark, BarChart3 } from 'lucide-react';
 
 const AboutUs: React.FC = () => {
   const navigate = useNavigate();
@@ -363,6 +363,331 @@ const AboutUs: React.FC = () => {
           </div>
           
         </div>
+      </section>
+
+      {/* Accounticca × E-Lawyers Strategic Ecosystem Partnership */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-32">
+
+        {/* Badge + Title + Intro */}
+        <div className="text-center mb-20">
+          <motion.span
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-to-r from-amber-100 to-blue-100 border border-amber-200 text-slate-700 text-[10px] font-black uppercase tracking-[0.2em] mb-6"
+          >
+            <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse" />
+            Strategic Ecosystem Partnership
+          </motion.span>
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-4xl md:text-6xl font-black text-slate-900 tracking-tighter mb-4 leading-tight"
+          >
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 to-amber-400">Accounticca</span>
+            <span className="text-slate-300 mx-4">&times;</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-700 to-blue-500">E-Lawyers</span>
+          </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.1 }}
+            className="text-xl font-bold text-slate-700 mb-4"
+          >
+            Building Stronger Businesses Through Integrated Advisory
+          </motion.p>
+          <motion.p
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.15 }}
+            className="text-base text-slate-500 max-w-3xl mx-auto font-medium leading-relaxed"
+          >
+            In today's rapidly evolving business environment, companies require more than individual professional services. Growth, compliance, financial planning, and legal protection are deeply connected — and every major business decision carries both financial and legal implications.
+          </motion.p>
+          <motion.p
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.2 }}
+            className="text-base text-slate-500 max-w-3xl mx-auto font-medium leading-relaxed mt-4"
+          >
+            To address this growing need, Accounticca and E-Lawyers have established a strategic ecosystem partnership that brings together business advisory, financial intelligence, legal expertise, and regulatory compliance under one unified platform.
+          </motion.p>
+        </div>
+
+        {/* A New Era — 4 pillars */}
+        <div className="flex flex-wrap justify-center gap-3 mb-20">
+          {[
+            { label: "Business Strategy", icon: Lightbulb, color: "bg-amber-50 border-amber-200 text-amber-700" },
+            { label: "Financial Intelligence", icon: BarChart3, color: "bg-emerald-50 border-emerald-200 text-emerald-700" },
+            { label: "Legal Expertise", icon: Scale, color: "bg-blue-50 border-blue-200 text-blue-700" },
+            { label: "Regulatory Compliance", icon: Shield, color: "bg-indigo-50 border-indigo-200 text-indigo-700" },
+          ].map((p, i) => (
+            <motion.div
+              key={i}
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.07 }}
+              className={`flex items-center gap-2 px-6 py-3 rounded-full border font-black text-sm ${p.color}`}
+            >
+              <p.icon className="h-4 w-4" />
+              {p.label}
+            </motion.div>
+          ))}
+        </div>
+
+        {/* Accounticca + E-Lawyers side by side */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-20">
+
+          {/* About Accounticca */}
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="bg-amber-50 rounded-[2.5rem] p-10 border border-amber-100"
+          >
+            <div className="flex items-center gap-4 mb-6">
+              <div className="w-14 h-14 bg-gradient-to-br from-amber-500 to-orange-500 rounded-2xl flex items-center justify-center shrink-0 shadow-lg shadow-amber-200">
+                <BarChart3 className="h-7 w-7 text-white" />
+              </div>
+              <div>
+                <span className="text-[10px] font-black uppercase tracking-[0.2em] text-amber-600">About</span>
+                <h3 className="text-2xl font-black text-slate-900 leading-tight">Accounticca</h3>
+                <span className="text-xs font-semibold text-slate-500">Business &amp; Financial Advisory Practice</span>
+              </div>
+            </div>
+            <p className="text-slate-600 font-medium leading-relaxed mb-8 text-sm">
+              Accounticca focuses on helping organizations improve financial performance, strengthen internal systems, and develop sustainable growth strategies through strategic analysis and financial expertise.
+            </p>
+            <div className="space-y-4">
+              {[
+                { title: "Strategic Planning & Market Validation", desc: "Business opportunities, market potential, revenue models, growth pathways, and competitive positioning.", icon: Target },
+                { title: "Financial Modeling & Growth Strategy", desc: "Financial forecasting, investment planning, business valuation, and revenue optimization.", icon: TrendingUp },
+                { title: "Fractional CFO & Financial Governance", desc: "Financial reporting, budget planning, performance analysis, and cash flow management.", icon: PieChart },
+                { title: "Business Process Optimization & Automation", desc: "Operational workflows, internal processes, technology adoption, and business scalability.", icon: Layers },
+              ].map((s, i) => (
+                <div key={i} className="flex items-start gap-4 bg-white rounded-2xl p-5 border border-amber-100 hover:border-amber-300 transition-colors group">
+                  <div className="w-9 h-9 bg-amber-100 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-amber-200 transition-colors">
+                    <s.icon className="h-4 w-4 text-amber-600" />
+                  </div>
+                  <div>
+                    <span className="font-black text-slate-900 text-sm block mb-1">{s.title}</span>
+                    <span className="text-xs text-slate-500 font-medium leading-relaxed">{s.desc}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </motion.div>
+
+          {/* About E-Lawyers */}
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="bg-blue-50 rounded-[2.5rem] p-10 border border-blue-100"
+          >
+            <div className="flex items-center gap-4 mb-6">
+              <div className="w-14 h-14 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-2xl flex items-center justify-center shrink-0 shadow-lg shadow-blue-200">
+                <Scale className="h-7 w-7 text-white" />
+              </div>
+              <div>
+                <span className="text-[10px] font-black uppercase tracking-[0.2em] text-blue-600">About</span>
+                <h3 className="text-2xl font-black text-slate-900 leading-tight">E-Lawyers</h3>
+                <span className="text-xs font-semibold text-slate-500">Legal &amp; Compliance Practice</span>
+              </div>
+            </div>
+            <p className="text-slate-600 font-medium leading-relaxed mb-8 text-sm">
+              E-Lawyers provides comprehensive legal and corporate compliance support, helping businesses operate within regulatory frameworks while protecting their interests with experienced legal professionals.
+            </p>
+            <div className="space-y-4">
+              {[
+                { title: "Corporate Incorporation & RJSC Compliance", desc: "Company registration, RJSC filings, corporate documentation, and annual compliance requirements.", icon: Building },
+                { title: "Commercial Contracts & Agreements", desc: "Business agreements, partnership contracts, vendor documentation, and commercial negotiations.", icon: FileText },
+                { title: "Corporate Tax & VAT Advisory", desc: "Corporate tax compliance, VAT matters, regulatory obligations, and tax planning structures.", icon: Calculator },
+                { title: "Foreign Investment & BIDA Advisory", desc: "BIDA approval, foreign investment structuring, and business expansion requirements.", icon: Globe },
+                { title: "Intellectual Property Protection", desc: "Trademark registration, IP protection, brand security, and legal ownership management.", icon: Landmark },
+              ].map((s, i) => (
+                <div key={i} className="flex items-start gap-4 bg-white rounded-2xl p-5 border border-blue-100 hover:border-blue-300 transition-colors group">
+                  <div className="w-9 h-9 bg-blue-100 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-blue-200 transition-colors">
+                    <s.icon className="h-4 w-4 text-blue-600" />
+                  </div>
+                  <div>
+                    <span className="font-black text-slate-900 text-sm block mb-1">{s.title}</span>
+                    <span className="text-xs text-slate-500 font-medium leading-relaxed">{s.desc}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </motion.div>
+
+        </div>
+
+        {/* Power of One Ecosystem */}
+        <div className="mb-20">
+          <div className="text-center mb-12">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-slate-100 text-slate-600 text-[10px] font-black uppercase tracking-[0.2em] mb-4">
+              The Power of One Unified Ecosystem
+            </span>
+            <h3 className="text-3xl md:text-4xl font-black text-slate-900 tracking-tighter mb-4">
+              Complete Business Support Through One Advisory Relationship
+            </h3>
+            <p className="text-slate-500 max-w-2xl mx-auto font-medium text-sm">
+              Businesses no longer need to coordinate multiple disconnected service providers.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              { title: "Strategic Support", desc: "Business planning, market analysis, and growth direction.", icon: Target, color: "from-amber-500 to-orange-500" },
+              { title: "Financial Intelligence", desc: "Financial systems, forecasting, and performance improvement.", icon: BarChart3, color: "from-emerald-500 to-teal-600" },
+              { title: "Legal Protection", desc: "Corporate compliance, contracts, and regulatory guidance.", icon: Shield, color: "from-blue-600 to-indigo-600" },
+              { title: "Growth Enablement", desc: "Expansion planning, investment readiness, and operational improvement.", icon: TrendingUp, color: "from-purple-600 to-violet-600" },
+            ].map((b, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1 }}
+                className="bg-white rounded-[2rem] p-8 border border-slate-100 shadow-lg shadow-slate-100/70 hover:-translate-y-1 transition-transform group text-center"
+              >
+                <div className={`w-14 h-14 bg-gradient-to-br ${b.color} rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform shadow-lg`}>
+                  <b.icon className="h-6 w-6 text-white" />
+                </div>
+                <h4 className="text-lg font-black text-slate-900 mb-3">{b.title}</h4>
+                <p className="text-slate-500 text-sm font-medium leading-relaxed">{b.desc}</p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+
+        {/* Who Can Benefit */}
+        <div className="mb-20">
+          <div className="text-center mb-12">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-blue-100 text-blue-600 text-[10px] font-black uppercase tracking-[0.2em] mb-4">
+              Who Can Benefit
+            </span>
+            <h3 className="text-3xl md:text-4xl font-black text-slate-900 tracking-tighter">
+              Built for Every Stage of Business
+            </h3>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              {
+                title: "Startups",
+                icon: Lightbulb,
+                color: "from-amber-500 to-orange-500",
+                items: ["Company formation support", "Business model validation", "Financial planning", "Legal foundation setup"]
+              },
+              {
+                title: "Small & Medium Enterprises",
+                icon: Building,
+                color: "from-emerald-500 to-teal-500",
+                items: ["Growth strategy", "Accounting systems", "Compliance management", "Operational improvement"]
+              },
+              {
+                title: "Established Companies",
+                icon: Briefcase,
+                color: "from-blue-600 to-indigo-600",
+                items: ["Corporate restructuring", "Expansion planning", "Tax strategy", "Governance improvement"]
+              },
+              {
+                title: "Foreign Investors",
+                icon: Globe,
+                color: "from-purple-600 to-violet-600",
+                items: ["Investment advisory", "Regulatory approvals", "Business setup support", "Compliance management"]
+              },
+            ].map((a, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1 }}
+                className="bg-white rounded-[2rem] border border-slate-100 shadow-lg shadow-slate-100/70 overflow-hidden hover:-translate-y-1 transition-transform group"
+              >
+                <div className={`bg-gradient-to-br ${a.color} p-6`}>
+                  <div className="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center mb-4">
+                    <a.icon className="h-6 w-6 text-white" />
+                  </div>
+                  <h4 className="text-xl font-black text-white leading-tight">{a.title}</h4>
+                </div>
+                <div className="p-6">
+                  <ul className="space-y-2">
+                    {a.items.map((item, j) => (
+                      <li key={j} className="flex items-center gap-2 text-sm text-slate-600 font-medium">
+                        <CheckCircle2 className="h-4 w-4 text-emerald-500 shrink-0" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+
+        {/* Why Integrated Advisory Matters */}
+        <div className="bg-slate-900 rounded-[2.5rem] p-12 mb-20 relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-72 h-72 bg-blue-500/10 rounded-full blur-[80px] -translate-y-1/2 translate-x-1/3" />
+          <div className="absolute bottom-0 left-0 w-56 h-56 bg-amber-500/10 rounded-full blur-[60px] translate-y-1/2 -translate-x-1/4" />
+          <div className="relative z-10">
+            <div className="text-center mb-12">
+              <span className="inline-block px-4 py-1.5 rounded-full bg-white/10 text-slate-300 text-[10px] font-black uppercase tracking-[0.2em] mb-4">Why It Matters</span>
+              <h3 className="text-3xl md:text-4xl font-black text-white tracking-tighter">Why Integrated Advisory Matters</h3>
+              <p className="text-slate-400 mt-4 font-medium text-sm max-w-xl mx-auto">
+                By connecting these disciplines, Accounticca and E-Lawyers help businesses approach challenges with a complete perspective.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {[
+                { text: "A financial decision can create legal consequences.", icon: BarChart3, color: "text-amber-400" },
+                { text: "A legal decision can affect business strategy.", icon: Scale, color: "text-blue-400" },
+                { text: "A growth decision requires financial preparation.", icon: TrendingUp, color: "text-emerald-400" },
+              ].map((p, i) => (
+                <motion.div
+                  key={i}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: i * 0.1 }}
+                  className="flex flex-col items-center text-center gap-4 bg-white/5 rounded-2xl p-8 border border-white/10 hover:border-white/20 transition-colors"
+                >
+                  <p.icon className={`h-8 w-8 ${p.color}`} />
+                  <p className="text-slate-300 font-semibold text-base leading-relaxed">{p.text}</p>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Closing Banner */}
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="relative bg-gradient-to-r from-amber-500 via-orange-500 to-blue-600 rounded-[2.5rem] p-14 text-center overflow-hidden"
+        >
+          <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_30%_50%,white,transparent_70%)]" />
+          <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl -translate-y-1/3 translate-x-1/3" />
+          <div className="relative z-10">
+            <Handshake className="h-10 w-10 text-white mx-auto mb-4 opacity-90" />
+            <h3 className="text-3xl md:text-5xl font-black text-white tracking-tighter mb-4">
+              ACCOUNTICCA &times; E-LAWYERS
+            </h3>
+            <p className="text-white/90 text-xl font-bold mb-2">Complete Business Support. One Ecosystem.</p>
+            <p className="text-white/75 text-base font-medium">Where Business Strategy Meets Legal Excellence.</p>
+            <div className="flex justify-center gap-4 mt-8 flex-wrap">
+              <span className="px-6 py-2 bg-white/20 backdrop-blur-sm rounded-full text-white font-black text-sm border border-white/20">Build.</span>
+              <span className="px-6 py-2 bg-white/20 backdrop-blur-sm rounded-full text-white font-black text-sm border border-white/20">Comply.</span>
+              <span className="px-6 py-2 bg-white/20 backdrop-blur-sm rounded-full text-white font-black text-sm border border-white/20">Grow.</span>
+            </div>
+          </div>
+        </motion.div>
+
       </section>
 
       {/* Premium CTA */}

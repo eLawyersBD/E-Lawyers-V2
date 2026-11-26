@@ -1365,13 +1365,7 @@ Client Details:
                 lang={lang}
                 searchQuery={searchQuery}
                 onCardClick={(item) => {
-                  if (isTaxReturnFilingService(item, cat.id)) {
-                    window.open(TAX_RETURN_FILING_URL, '_blank');
-                  } else if (isRjscService(item, cat.id)) {
-                    window.open(RJSC_URL, '_blank');
-                  } else {
-                    navigate(`/service/${slugify(item.title.en)}`);
-                  }
+                  navigate(`/service/${slugify(item.title.en)}`);
                 }}
               />
             ))}

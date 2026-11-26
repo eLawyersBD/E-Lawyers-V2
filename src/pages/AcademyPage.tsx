@@ -1,7 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { motion, AnimatePresence, useInView } from 'motion/react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { 
   Play, 
   Star,
@@ -53,7 +53,6 @@ const AcademyPage: React.FC = () => {
   const [lang, setLang] = useState<Language>('en');
   const [activeFilter, setActiveFilter] = useState<string>('all');
   const navigate = useNavigate();
-  const lmsUrl = import.meta.env.VITE_LMS_URL || 'http://localhost:3003';
 
   const t = {
     title: { en: 'E-Lawyers Academy', bn: 'ই-লয়ার্স একাডেমি' },
@@ -542,9 +541,7 @@ const AcademyPage: React.FC = () => {
               </div>
 
               <a 
-                href={`${lmsUrl}/courses/income-tax-personal/`} 
-                target="_blank" 
-                rel="noopener noreferrer" 
+                href="https://blog.accounticca.com/training" 
                 className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-4 px-8 rounded-2xl font-black hover:from-blue-500 hover:to-indigo-500 transition-all text-center uppercase tracking-widest shadow-xl shadow-blue-600/30 hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center gap-2"
               >
                 Enroll Now <ArrowRight className="w-5 h-5" />
@@ -701,12 +698,13 @@ const AcademyPage: React.FC = () => {
                       >
                         <ArrowRight className="w-3 h-3" /> {lang === 'en' ? 'Details' : 'বিস্তারিত'}
                       </button>
-                      <button 
-                        onClick={(e) => { e.stopPropagation(); window.location.href = lmsUrl; }}
-                        className="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 py-3 rounded-xl text-[10px] font-black uppercase tracking-widest hover:bg-slate-200 dark:hover:bg-slate-700 active:scale-95 transition-all"
+                      <a 
+                        href="https://blog.accounticca.com/training"
+                        onClick={(e) => { e.stopPropagation(); }}
+                        className="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 py-3 rounded-xl text-[10px] font-black uppercase tracking-widest hover:bg-slate-200 dark:hover:bg-slate-700 active:scale-95 transition-all flex items-center justify-center"
                       >
                         {lang === 'en' ? 'Enroll' : 'ভর্তি'}
-                      </button>
+                      </a>
                     </div>
                   </div>
                 </motion.div>

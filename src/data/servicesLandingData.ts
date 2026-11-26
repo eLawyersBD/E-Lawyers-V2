@@ -78,9 +78,9 @@ export const slugify = (text: string): string => {
     .replace(/(^-|-$)/g, '');
 };
 
-export const TAX_RETURN_FILING_URL = 'https://tax.elawyersbd.com/';
-export const TRADE_LICENSE_URL = 'https://tradelicense.elawyersbd.com/';
-export const RJSC_URL = 'https://rjsc.elawyersbd.com/';
+export const TAX_RETURN_FILING_URL = '/services/TaxServices';
+export const TRADE_LICENSE_URL = '/trade-license-registration-in-bangladesh';
+export const RJSC_URL = '/services/CorporateSupport';
 
 export const isTaxReturnFilingService = (item: { id: string; filter?: string }, catId?: string): boolean => {
   if (!item) return false;

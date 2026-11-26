@@ -1681,29 +1681,227 @@ export const members = [
     id: 'team1',
     name: 'Ekramul Islam Khandaker',
     shortName: 'Ekram',
-    img: 'https://i.ibb.co.com/zvPdDqt/16.jpg',
-    position: 'Founding Member',
-    specialization: 'Corporate Advisory',
-    bio: 'Ekramul Islam Khandaker is a Founding Member of E-Lawyers and a highly experienced professional in corporate advisory, taxation, and regulatory compliance in Bangladesh. He has extensive expertise in guiding businesses through complex legal, financial, and regulatory frameworks, ensuring proper structuring, risk mitigation, and long-term compliance. Over the years, he has advised startups, SMEs, and corporate entities on strategic business formation, income tax planning, VAT compliance, and corporate governance. His leadership has been instrumental in shaping the firm’s professional direction and delivering result-oriented consultancy services to clients across various sectors.',
-    expertise: 'Corporate Advisory • Tax Consultancy',
+    img: 'https://i.ibb.co/tTskLmG0/17-removebg-preview.png',
+    position: 'Co-Founder & Managing Partner',
+    subTitle: 'Finance, Tax, Corporate & Advisory Professional',
+    specialization: 'Finance, Tax & Corporate Advisory',
+    bio: 'Finance, accounting, revenue assurance, taxation and corporate advisory professional with 10+ years of progressive experience across professional practice, telecom infrastructure, technology-driven business operations and client-focused advisory services. Brings hands-on expertise in IFRS/IAS-based financial reporting, IFRS 15 revenue recognition, statutory and internal audit, management reporting, TDS/VDS, tax and VAT compliance, internal controls, financial systems and process improvement. Currently serving as Co-Founder & Managing Partner of E-Lawyers & Accounticca, while holding professional credentials in ACCA and Income Tax Practice.',
+    expertise: 'Finance & Tax • Corporate Advisory • Revenue Assurance (IFRS 15)',
+    credentialBadges: [
+      { label: 'ACCA', desc: '9/13 papers completed' },
+      { label: 'NBR', desc: 'Income Tax Practitioner (ITP)' },
+      { label: 'LL.B.', desc: 'Honours - Running' },
+      { label: 'Tax Bar', desc: 'Member' }
+    ],
+    groupedCompetencies: [
+      {
+        category: 'Financial Reporting',
+        items: ['Monthly / Annual Statements', 'IFRS / IAS Standards', 'Analytical Review']
+      },
+      {
+        category: 'Revenue Assurance',
+        items: ['IFRS 15 Compliance', 'Data Reconciliation', 'Billing & Revenue Validation']
+      },
+      {
+        category: 'Audit & Controls',
+        items: ['Statutory Audit', 'Internal Audit', 'Control Testing & Risk Review']
+      },
+      {
+        category: 'Tax & VAT',
+        items: ['Income Tax Planning', 'TDS / VDS Compliance', 'VAT Returns & Support']
+      },
+      {
+        category: 'Corporate Advisory',
+        items: ['Corporate Structuring', 'Statutory Compliance', 'Client Advisory & Documentation']
+      },
+      {
+        category: 'Finance Operations',
+        items: ['Budgeting & Forecasting', 'Variance Analysis', 'Bank Reconciliation & Policies']
+      },
+      {
+        category: 'Systems & Software',
+        items: ['Tally ERP 9', 'QuickBooks Online', 'Custom Accounting Software']
+      },
+      {
+        category: 'MS Office & Tools',
+        items: ['Advanced Excel', 'MS PowerPoint', 'MS Visio Workflow Modeling']
+      },
+      {
+        category: 'Leadership',
+        items: ['Team Collaboration', 'Stakeholder Management', 'Process Ownership']
+      }
+    ],
+    detailedExperience: [
+      {
+        role: 'Co-Founder & Managing Partner',
+        company: 'E-Lawyers & Accounticca',
+        period: 'Feb 2022 - Present',
+        location: 'Dhaka, Bangladesh',
+        summary: 'Co-founded and leads a client-focused, online-based professional platform focused on timely legal rights and practical business support. The platform brings together experience across intellectual property, commercial litigation, finance, securities, capital markets, corporate matters and related advisory needs.',
+        bullets: [
+          'Lead client-focused business development, service delivery and professional relationship management.',
+          'Support clients on corporate, finance, taxation, compliance and business documentation matters, coordinating specialist inputs where required.',
+          'Translate complex regulatory and financial requirements into practical, execution-oriented solutions for clients.',
+          'Drive service quality, process development and professional standards across the practice.',
+          'Build relationships with businesses and professionals to expand advisory coverage and deliver integrated solutions.'
+        ]
+      },
+      {
+        role: 'Deputy Manager (promoted from Assistant Manager)',
+        company: 'Advance Technology Consortium Ltd. (ATCL)',
+        period: 'Oct 2024 - Jun 2026',
+        location: 'Dhaka, Bangladesh (On-site; Assistant Manager: Sep 2024 - Oct 2024)',
+        summary: 'Managed finance, administrative and business-support responsibilities in a technology and engineering-solutions company serving universities, research organizations, government and non-government clients.',
+        bullets: [
+          'Supported commercial operations, management reporting, documentation, compliance and cross-functional coordination.',
+          'Worked with stakeholders involved in technical products, research equipment, manufacturing machinery and land-surveying solutions.',
+          'Contributed to process discipline and management decision support in a multi-segment B2B environment.'
+        ]
+      },
+      {
+        role: 'Senior Executive - Revenue Assurance & Fraud Management (RAFM)',
+        company: 'Summit Communications Ltd.',
+        period: 'Aug 2019 - Sep 2024',
+        location: 'Dhaka, Bangladesh',
+        summary: 'Pioneered revenue reconciliation, billing assurance, and IFRS 15 implementation across nationwide telecom transmission infrastructure.',
+        bullets: [
+          'Reconciled and monitored monthly on-air data against internal systems, revenue and billing data to ensure completeness and accuracy.',
+          'Ensured revenue recognition was consistent with IFRS 15 and reviewed supporting data for revenue confirmation.',
+          'Prepared monthly revenue variance reports and presented management-relevant findings and exceptions.',
+          'Reviewed revenue adjustments and assessed whether booked adjustments were properly supported and justifiable under IFRS 15.',
+          'Investigated and reported potential fraudulent activities and revenue leakage risks to management.',
+          'Worked with the Revenue Committee on development of accounting software to automate revenue processing under IFRS 15.',
+          'For Summit Towers Limited, prepared daily transaction records, monthly financial statements and bank reconciliations.',
+          'Prepared Chart of Accounts and contributed to Inventory Management and Fixed Asset Management policies.'
+        ]
+      },
+      {
+        role: 'Audit Assistant',
+        company: 'S.F. Ahmed & Co. Chartered Accountants',
+        period: 'Jan 2018 - Oct 2019',
+        location: 'Banani, Dhaka',
+        summary: 'Conducted statutory and internal audit engagements in compliance with IAS/IFRS standards.',
+        bullets: [
+          'Analyzed financial information and prepared financial statements and related working papers.',
+          'Prepared Auditors’ Reports and Management Reports.',
+          'Visited clients to execute statutory audit procedures and reviewed completed audit work.',
+          'Examined and evaluated financial systems and recommended controls to strengthen accuracy and reliability.',
+          'Performed analytical reviews and supported audits in line with IAS/IFRS requirements.'
+        ]
+      },
+      {
+        role: 'Associate Consultant',
+        company: 'AZ Consultants Ltd.',
+        period: 'Sep 2016 - Aug 2017',
+        location: 'New DOHS, Dhaka',
+        summary: 'Provided finance and accounting support to local and multinational clients across professional-service assignments.',
+        bullets: [
+          'Supported accounting services for MRB Cables Ltd. and Al-Amin Engineering & Builders Ltd.',
+          'Conducted physical verification of fixed assets at Banglalink BTS and MSC sites.',
+          'Matched physical assets with asset registers, identified relocated assets and reported inactive or damaged assets for disposal.'
+        ]
+      }
+    ],
+    selectedCapabilities: [
+      {
+        title: 'Revenue Recognition & IFRS 15',
+        desc: 'Data-to-revenue reconciliation, billing validation, variance analysis and adjustment review.'
+      },
+      {
+        title: 'Financial Reporting',
+        desc: 'Preparation and analytical review of financial statements under IAS/IFRS, including supporting disclosures and management reporting.'
+      },
+      {
+        title: 'Audit & Internal Controls',
+        desc: 'Statutory audit, internal audit, control evaluation, transaction testing and audit-observation follow-up.'
+      },
+      {
+        title: 'Tax & VAT Compliance',
+        desc: 'Income tax practice, TDS/VDS, VAT-related transaction compliance and tax-return support.'
+      },
+      {
+        title: 'Business & Corporate Advisory',
+        desc: 'Practical client service combining finance, compliance, business documentation and corporate-support capabilities.'
+      }
+    ],
+    educationQualifications: [
+      {
+        degree: 'Association of Chartered Certified Accountants (ACCA)',
+        institution: 'ACCA (UK)',
+        period: '2012 - Present',
+        details: [
+          'Completed 9 of 13 papers; Professional Level pursuing; Skills Level and Knowledge Level completed.',
+          'Advanced Diploma in Accounting and Business (equivalent to UK Bachelor’s Degree).',
+          'Foundation in Accountancy (FIA) (equivalent to UK Diploma Degree).',
+          'Core learning areas: Financial Accounting, Cost Accounting, Financial Management, Taxation, Corporate Law, Corporate Reporting, Governance, Risk & Ethics, and Audit & Assurance.'
+        ]
+      },
+      {
+        degree: 'Bachelor of Laws (LL.B. Honours)',
+        institution: 'National University',
+        period: 'Running',
+        details: ['Comprehensive studies in Bangladesh Jurisprudence, Company Law, Property Law, Commercial Law, and Civil/Criminal Procedures.']
+      },
+      {
+        degree: 'Bachelor of Business Administration (BBA)',
+        institution: 'Private University',
+        period: '2016 - 2020',
+        details: ['Academic focus: Business Administration & Operations, Economics, Finance and Marketing. Additional development through leadership and event organization.']
+      },
+      {
+        degree: 'Income Tax Practitioner (ITP)',
+        institution: 'National Board of Revenue (NBR)',
+        period: 'Jun 2024 - Jul 2024',
+        details: ['Certified professional status focused on taxpayer representation, income-tax return filing and tax advisory support.']
+      }
+    ],
+    trainings: [
+      { topic: 'Microsoft Excel', provider: "10'S RIOR Professional" },
+      { topic: 'IAS / IFRS Standards', provider: 'S.F. Ahmed & Co. Chartered Accountants' },
+      { topic: 'Tally ERP 9 & QuickBooks Online', provider: "10'S RIOR Professional" },
+      { topic: 'Internal Audit Procedures', provider: 'Summit Communications Ltd.' }
+    ],
+    membershipsLeadership: [
+      'Member of Tax Bar Association',
+      'Founder Member - Millat Alumni Club PLC',
+      'ACCA Drama Contest 2016 - Participant',
+      'ACCA Global Learning Community Case-Writing Competition - Participant',
+      'University leadership activities: Class Representative, Event Organizer & Student Club Competitions'
+    ],
+    technicalSkills: [
+      { name: 'Financial Reporting', level: 'Advanced' },
+      { name: 'Tax / VAT Practice', level: 'Advanced' },
+      { name: 'Audit & Assurance', level: 'Advanced' },
+      { name: 'MS Excel', level: 'Advanced' },
+      { name: 'MS PowerPoint', level: 'Advanced' },
+      { name: 'Tally ERP 9', level: 'Working' },
+      { name: 'QuickBooks Online', level: 'Working' },
+      { name: 'MS Visio', level: 'Working' }
+    ],
     education: [
-      'Master of Business Administration (MBA - Finance), University of Dhaka',
-      'Advanced Taxation Management Program, Affiliate DTBA',
-      'Member, Dhaka Taxes Bar Association (DTBA)'
+      'ACCA (9/13 papers completed, Professional Level pursuing)',
+      'Bachelor of Laws (LL.B. Honours) - National University (Running)',
+      'Income Tax Practitioner (ITP) - National Board of Revenue (NBR)',
+      'Bachelor of Business Administration (BBA) - Private University (2016 - 2020)',
+      'Member, Tax Bar Association'
     ],
     skills: [
-      'Corporate Tax Planning',
-      'VAT Compliance & Auditing',
-      'Regulatory Compliance',
-      'Financial Restructuring',
-      'Company Secretarial Services'
+      'IFRS 15 Revenue Recognition',
+      'Financial Reporting & IAS',
+      'Corporate Tax & VAT Planning',
+      'Statutory & Internal Audit',
+      'Corporate Advisory & Structuring',
+      'Tally ERP 9 & QuickBooks',
+      'Advanced MS Excel & Financial Modeling'
     ],
     experience: [
-      '12+ years of professional consultancy in taxation and corporate compliance',
-      'Advised 300+ startups, SMEs, and multinational corporations on structural optimization',
-      'Spearheaded regulatory audits and compliance vetting for major industry players'
+      '10+ years progressive experience across professional practice, telecom & advisory',
+      'Co-Founder & Managing Partner at E-Lawyers & Accounticca (Feb 2022 - Present)',
+      'Deputy Manager at Advance Technology Consortium Ltd. (ATCL)',
+      'Senior Executive - RAFM at Summit Communications Ltd. (5 years)',
+      'Statutory Audit Assistant at S.F. Ahmed & Co. Chartered Accountants'
     ],
-    linkedin: 'https://www.linkedin.com/company/elawyersbd',
+    linkedin: 'https://www.linkedin.com/in/ekrram',
     facebook: 'https://www.facebook.com/elawyerssbd',
     youtube: 'https://www.youtube.com/@ELawyerssBD',
     whatsapp: 'https://wa.me/8801335230170',
@@ -1867,7 +2065,7 @@ export const members = [
     id: 'team8',
     name: 'Advocate Md. Delower Hossain (Ovi)',
     shortName: 'Delower',
-    img: 'https://i.ibb.co.com/X6g30YJ/delwar.png',
+    img: 'https://i.ibb.co.com/Hp2Htf5W/Whats-App-Image-2026-11-17-at-9-01-17-PM.jpg',
     position: 'Advocate & Income Tax Adviser',
     specialization: 'Tax Litigation',
     bio: 'Advocate Md. Delower Hossain (Ovi) is a legal practitioner and Income Tax Adviser at E-Lawyers with strong expertise in litigation, taxation, and regulatory compliance matters. He provides legal representation in disputes, assists clients in resolving tax-related issues, and ensures compliance with Bangladesh income tax laws. His practical legal experience allows him to effectively handle both advisory and dispute resolution matters for individual and corporate clients.',
@@ -1983,6 +2181,156 @@ export const members = [
     appointment: 'https://elawyersbd.com/contact'
   },
   {
+    id: 'team22',
+    name: 'Al-Amin',
+    shortName: 'Al-Amin',
+    img: 'https://i.ibb.co.com/LX79xGdh/HT-formal-jpg.jpg',
+    position: 'Legal Associate – Tax & VAT',
+    subTitle: 'Taxation, VAT Compliance, Legal Documentation & Land Law Professional',
+    specialization: 'Tax & VAT Law',
+    bio: 'Al-Amin is a Legal Associate – Tax & VAT at E-Lawyers, Bangladesh. He holds a Master of Laws (LL.M.) and a Bachelor of Laws (LL.B. Honours) from Jagannath University, Dhaka, with an academic specialization in Land Management and Law. Combining his strong academic foundation in law with specialized professional training in individual income taxation and land surveying, he contributes to the firm’s Tax & VAT practice across income tax compliance, Value Added Tax (VAT), regulatory analysis, and legal documentation. Prior to joining E-Lawyers, he gained practical experience in legal documentation through an internship at Azad and Company. He is committed to continuous professional development, rigorous legal research, and delivering diligent support across Bangladesh’s tax and regulatory framework.',
+    expertise: 'Income Tax & VAT • Tax Compliance • Legal Documentation • Land Law',
+    experienceSubtitle: 'Tax & VAT practice, legal documentation, and regulatory compliance',
+    credentialBadges: [
+      { label: 'LL.M.', desc: 'Jagannath University (2025)' },
+      { label: 'LL.B. (Hons)', desc: 'Jagannath University (2024)' },
+      { label: 'Income Tax', desc: 'Reg. No: ITT0323002' },
+      { label: 'Land Survey', desc: 'MLSTI Reg. No: 192115' }
+    ],
+    selectedCapabilities: [
+      {
+        title: 'Income Tax & VAT Compliance',
+        desc: 'Supporting individual and corporate taxpayers with income tax return preparation, VAT compliance, and statutory filings under Bangladesh tax regulations.'
+      },
+      {
+        title: 'Tax-Related Legal Research & Regulatory Analysis',
+        desc: 'Conducting structured legal research on the Income Tax Act, Value Added Tax (VAT) laws, statutory rules, and regulatory compliance requirements.'
+      },
+      {
+        title: 'Legal Documentation & Drafting',
+        desc: 'Preparing, organizing, and reviewing legal instruments, compliance documentation, deeds, and formal regulatory submissions with precision.'
+      },
+      {
+        title: 'Land Management & Property Law',
+        desc: 'Interdisciplinary expertise in Land Management and Law complemented by certified land surveying training for property and land administration matters.'
+      }
+    ],
+    detailedExperience: [
+      {
+        role: 'Legal Associate – Tax & VAT',
+        company: 'E-Lawyers, Bangladesh',
+        period: 'Current Appointment',
+        location: 'Dhaka, Bangladesh',
+        summary: 'Developing professional practice in taxation, Value Added Tax (VAT), regulatory compliance, and legal documentation within the Tax & VAT practice area.',
+        bullets: [
+          'Assist in individual and corporate income tax compliance, return preparation, and regulatory filings.',
+          'Support Value Added Tax (VAT) compliance, documentation, and statutory reporting workflows.',
+          'Conduct legal and regulatory research on Bangladesh’s taxation, VAT, and property law frameworks.',
+          'Prepare and organize legal documentation to support senior consultants and client engagements.'
+        ]
+      },
+      {
+        role: 'Associate Lawyer (Documentation) — Internship',
+        company: 'Azad and Company',
+        period: '10 Days',
+        location: 'Dhaka, Bangladesh',
+        summary: 'Gained introductory practical experience in professional legal documentation practices and law firm operations.',
+        bullets: [
+          'Assisted in preparing, formatting, and reviewing legal documentation and property-related instruments.',
+          'Developed foundational familiarity with professional legal documentation workflows and organizational practices.'
+        ]
+      }
+    ],
+    groupedCompetencies: [
+      {
+        category: 'Taxation & VAT',
+        items: ['Income Tax Laws & Regulations', 'Value Added Tax (VAT)', 'Tax & VAT Compliance']
+      },
+      {
+        category: 'Legal & Regulatory',
+        items: ['Tax-Related Legal Research', 'Legal Documentation', 'Regulatory Compliance & Analysis']
+      },
+      {
+        category: 'Land & Property Law',
+        items: ['Land Management & Administration', 'Property-Related Legal Matters', 'Land Surveying']
+      },
+      {
+        category: 'Languages & Communication',
+        items: ['English (Fluent)', 'Bangla (Fluent)', 'Teamwork & Community Engagement']
+      }
+    ],
+    educationQualifications: [
+      {
+        degree: 'Master of Laws (LL.M.)',
+        institution: 'Jagannath University, Dhaka — Department of Land Management and Law',
+        period: 'Graduation Year: 2025',
+        details: [
+          'Postgraduate specialization in Land Management and Law, advanced jurisprudence, and regulatory frameworks.'
+        ]
+      },
+      {
+        degree: 'Bachelor of Laws (LL.B. Honours)',
+        institution: 'Jagannath University, Dhaka — Department of Land Management and Law',
+        period: 'Graduation Year: 2024',
+        details: [
+          'Undergraduate Honours degree with comprehensive specialization in Land Management and Law, civil and fiscal legislation, and legal research.'
+        ]
+      }
+    ],
+    trainings: [
+      {
+        topic: 'Individual Income Tax Training',
+        provider: 'Law & Court (Registration No: ITT0323002)'
+      },
+      {
+        topic: 'Land Surveyor Professional Training',
+        provider: 'MLSTI (Registration No: 192115)'
+      }
+    ],
+    membershipsLeadership: [
+      'Active Citizen Leadership Programme — British Council (Leadership development, communication skills, teamwork & community engagement)',
+      'Tax & VAT Practice Member — E-Lawyers, Bangladesh'
+    ],
+    technicalSkills: [
+      { name: 'Legal Research', level: 'Advanced' },
+      { name: 'Legal Documentation', level: 'Advanced' },
+      { name: 'Regulatory Analysis', level: 'Advanced' },
+      { name: 'Tax & VAT Compliance', level: 'Working' },
+      { name: 'Microsoft Office', level: 'Advanced' },
+      { name: 'Land Surveying', level: 'Working' },
+      { name: 'Web Design', level: 'Working' },
+      { name: 'Graphic Design', level: 'Working' }
+    ],
+    education: [
+      'Master of Laws (LL.M.), Dept. of Land Management and Law — Jagannath University, Dhaka (2025)',
+      'Bachelor of Laws (LL.B. Honours), Dept. of Land Management and Law — Jagannath University, Dhaka (2024)',
+      'Individual Income Tax Training — Law & Court (Reg. No: ITT0323002)',
+      'Land Surveyor Professional Training — MLSTI (Reg. No: 192115)'
+    ],
+    skills: [
+      'Income Tax Laws & Regulations',
+      'Value Added Tax (VAT) Compliance',
+      'Tax-Related Legal Research',
+      'Legal Documentation & Vetting',
+      'Regulatory Compliance',
+      'Land Management & Administration',
+      'Property-Related Legal Matters',
+      'Microsoft Office, Web & Graphic Design'
+    ],
+    experience: [
+      'Legal Associate – Tax & VAT at E-Lawyers, Bangladesh (Current Position)',
+      'Associate Lawyer (Documentation) Internship at Azad and Company',
+      'British Council Active Citizen Leadership Programme Participant'
+    ],
+    linkedin: 'https://www.linkedin.com/company/elawyersbd',
+    facebook: 'https://www.facebook.com/elawyerssbd',
+    youtube: 'https://www.youtube.com/@ELawyerssBD',
+    whatsapp: 'https://wa.me/8801335230188',
+    email: 'htalamin@elawyersbd.com',
+    phone: '+88 01335230188',
+    appointment: 'https://elawyersbd.com/contact'
+  },
+  {
     id: 'team15',
     name: 'Minhazul Islam',
     shortName: 'Minhaz',
@@ -2020,7 +2368,7 @@ export const members = [
     id: 'team17',
     name: 'Kamrul Hasan Sumon',
     shortName: 'Sumon',
-    img: 'https://i.ibb.co.com/7tTc18ms/8.png',
+    img: 'https://i.ibb.co.com/SwGNpFVp/Professional-Passport-Portrait.png',
     position: 'Executive',
     specialization: 'Administrative Operations',
     bio: 'Kamrul Hasan Sumon is an Executive at E-Lawyers involved in regulatory documentation, service coordination, and administrative operations. He plays an important role in maintaining workflow efficiency, supporting client communication, and assisting senior team members in day-to-day operational tasks. His contribution ensures smooth execution of internal processes and client services.',

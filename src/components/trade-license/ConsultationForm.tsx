@@ -11,6 +11,7 @@ import { CheckCircle2, Upload, Trash2, ShieldCheck, Mail, Phone, Clock, FileText
 import ConsultationChat from './ConsultationChat';
 import { trackStandardEvent, trackCustomEvent, hashString } from '../../lib/tradeLicenseMetaPixel';
 import { getAccessToken, appendRequestsToGoogleSheet } from '../../lib/googleAuthAndSheets';
+import { submitWebsiteRequest } from '../../lib/websiteRequestIntake';
 
 interface ConsultationFormProps {
   onSubmitSuccess: (request: ConsultationRequest) => void;
@@ -504,6 +505,26 @@ export default function ConsultationForm({
       const list = existing ? JSON.parse(existing) : [];
       list.unshift(submission);
       localStorage.setItem('elawyers_requests', JSON.stringify(list));
+
+      // Sync to unified intake & Notion
+      submitWebsiteRequest({
+        requestId: submission.id,
+        requestType: 'Trade License',
+        name: fullName,
+        email,
+        phone: mobileNumber,
+        subject: `Trade License: ${requestedService}`,
+        message: additionalInfo || `Trade license request for ${businessName || 'New Business'} (${businessType}).`,
+        extraFields: {
+          'Requested Service': requestedService,
+          'Business Name': businessName,
+          'Business Type': businessType,
+          'Business Location': businessLocation,
+          'Business Address': businessAddress,
+          'Nature of Business': natureOfBusiness,
+          'Uploaded Files Count': uploadedFiles.length,
+        },
+      }).catch((err) => console.warn('Trade License intake sync notice:', err));
 
       // Attempt background Google Sheets auto-sync if autoSync is enabled
       try {

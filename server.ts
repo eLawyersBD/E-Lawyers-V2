@@ -10,6 +10,10 @@ import { GoogleGenAI } from "@google/genai";
 import { createProxyMiddleware } from "http-proxy-middleware";
 
 import { blogData } from "./src/data.ts";
+import {
+  syncWebsiteRequestToNotion,
+  WebsiteRequestPayload,
+} from "./functions/src/notionSync.ts";
 
 dotenv.config();
 
@@ -100,30 +104,15 @@ async function startServer() {
     });
   }
 
-  // Reverse proxy for Blog
-  if (process.env.VITE_BLOG_URL) {
-    console.log(`Proxying /blog to Blog server at: ${process.env.VITE_BLOG_URL}`);
-    const blogProxy = createProxyMiddleware({
-      target: process.env.VITE_BLOG_URL,
-      changeOrigin: true,
-      pathRewrite: { '^/blog': '' },
-      ws: true,
-    });
-    app.use((req, res, next) => {
-      if (req.path.startsWith("/blog")) {
-        return blogProxy(req, res, next);
-      }
-      next();
-    });
-  }
 
-  // Trade License Subdomain Redirect
+  // Careers Redirect
   app.get([
-    "/trade-license-registration-in-bangladesh",
-    "/service/trade-license-registration",
-    "/service/trade-license-registration-in-bangladesh"
+    "/careers",
+    "/careers/*",
+    "/Careers",
+    "/Careers/*"
   ], (req, res) => {
-    res.redirect(301, "https://tradelicense.elawyersbd.com/");
+    res.redirect(301, "https://blog.accounticca.com/Careers");
   });
 
   // Global API Logger
@@ -159,11 +148,29 @@ async function startServer() {
 
   // API Route for Job Application
   app.post("/api/apply", async (req, res) => {
-    const { name, email, jobTitle, location } = req.body;
+    const { name, email, phone, jobTitle, location, message, ...rest } = req.body;
 
     if (!name || !email || !jobTitle) {
       return res.status(400).json({ error: "Missing required fields" });
     }
+
+    // Sync job application to Notion in background
+    syncWebsiteRequestToNotion({
+      requestId: `EL-CAREER-${Date.now()}`,
+      requestType: "Career Application",
+      name,
+      email,
+      phone: phone || "",
+      subject: `Job Application: ${jobTitle}`,
+      message: message || `Applied for ${jobTitle}${location ? ` (${location})` : ""}`,
+      status: "New",
+      sourcePage: req.headers.referer || "https://elawyersbd.com/careers",
+      extraFields: {
+        "Job Title": jobTitle,
+        ...(location ? { Location: location } : {}),
+        ...rest,
+      },
+    }).catch((err) => console.warn("[NotionSync] /api/apply warning:", err));
 
     try {
       // Configure Transporter
@@ -338,6 +345,28 @@ async function startServer() {
       utm_source, utm_medium, utm_campaign, utm_term, utm_content
     });
 
+    // Sync to Notion in background (never blocks contact submission)
+    syncWebsiteRequestToNotion({
+      requestId: `EL-CONTACT-${Date.now()}`,
+      requestType: consultant || dateTime ? "Consultation" : "Contact Inquiry",
+      name,
+      email,
+      phone: phone || "",
+      subject: subject || "General Inquiry",
+      consultant: consultant || undefined,
+      meetingDateTime: dateTime || undefined,
+      message,
+      status: dateTime ? "Scheduled" : "New",
+      sourcePage: req.headers.referer || "https://elawyersbd.com/contact",
+      utm: {
+        source: utm_source || null,
+        medium: utm_medium || null,
+        campaign: utm_campaign || null,
+        term: utm_term || null,
+        content: utm_content || null,
+      },
+    }).catch((err) => console.warn("[NotionSync] /api/contact-submit warning:", err));
+
     // Forward to CRM Lead Webhook asynchronously
     const crmWebhookTarget = process.env.CRM_WEBHOOK_URL || "https://ais-dev-555tzr34dhbi3wwnbxb6v7-377563201649.asia-east1.run.app/api/leads/webhook";
     const crmSecret = process.env.CRM_LEAD_SECRET || "2006";
@@ -478,6 +507,149 @@ async function startServer() {
       console.error("FATAL: Error forwarding to Google Sheets:", error);
       res.status(500).json({ error: "Failed to save contact data" });
     }
+  });
+
+  const requestsPath = path.join(__dirname, "data", "website_requests.json");
+
+  function loadLocalRequests(): Record<string, any> {
+    try {
+      if (fs.existsSync(requestsPath)) {
+        return JSON.parse(fs.readFileSync(requestsPath, "utf-8"));
+      }
+    } catch (err) {
+      console.error("Error loading local website_requests.json:", err);
+    }
+    return {};
+  }
+
+  function saveLocalRequests(map: Record<string, any>) {
+    try {
+      const dir = path.dirname(requestsPath);
+      if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+      fs.writeFileSync(requestsPath, JSON.stringify(map, null, 2), "utf-8");
+    } catch (err) {
+      console.error("Error saving local website_requests.json:", err);
+    }
+  }
+
+  // Unified Website Request Intake -> Local Store + Notion Sync
+  app.post("/api/requests/intake", async (req, res) => {
+    const body = req.body || {};
+    const name = (body.name || "").trim() || (body.email || body.phone ? "Website Visitor" : "");
+    if (!name && !body.email && !body.phone && !body.message) {
+      return res.status(400).json({ error: "At least one of name, email, phone, or message is required." });
+    }
+
+    const requestId: string =
+      (body.requestId && String(body.requestId).trim()) ||
+      `EL-REQ-${Date.now()}-${Math.floor(1000 + Math.random() * 9000)}`;
+    const nowIso = new Date().toISOString();
+
+    const payload: WebsiteRequestPayload = {
+      requestId,
+      requestType: body.requestType || "Contact Inquiry",
+      name: name || "Website Visitor",
+      email: body.email || undefined,
+      phone: body.phone || undefined,
+      subject: body.subject || undefined,
+      consultant: body.consultant || undefined,
+      meetingDateTime: body.meetingDateTime || undefined,
+      meetingLink: body.meetingLink || undefined,
+      message: body.message || undefined,
+      status: body.status || (body.meetingDateTime ? "Scheduled" : "New"),
+      priority: body.priority || "Medium",
+      sourcePage: body.sourcePage || req.headers.referer || "https://elawyersbd.com",
+      utm: body.utm || undefined,
+      extraFields: body.extraFields && typeof body.extraFields === "object" ? body.extraFields : undefined,
+      updateNote: body.updateNote || undefined,
+      submittedAt: body.submittedAt || nowIso,
+    };
+
+    const store = loadLocalRequests();
+    const existing = store[requestId] || null;
+    const existingNotionPageId: string | null = existing?.notionPageId || null;
+
+    const notionRes = await syncWebsiteRequestToNotion(payload, existingNotionPageId);
+
+    store[requestId] = {
+      ...existing,
+      ...payload,
+      notionPageId: notionRes.notionPageId || existingNotionPageId || null,
+      notionUrl: notionRes.notionUrl || existing?.notionUrl || null,
+      notionSyncStatus: notionRes.synced ? "synced" : notionRes.skipped ? "skipped" : "failed",
+      notionSyncError: notionRes.error || null,
+      createdAt: existing?.createdAt || nowIso,
+      updatedAt: new Date().toISOString(),
+    };
+    saveLocalRequests(store);
+
+    return res.status(existingNotionPageId ? 200 : 201).json({
+      success: true,
+      requestId,
+      action: notionRes.action || (existingNotionPageId ? "updated" : "created"),
+      notionSynced: notionRes.synced,
+      notionPageId: store[requestId].notionPageId,
+      notionUrl: store[requestId].notionUrl,
+      notionError: notionRes.error || null,
+    });
+  });
+
+  // Update an existing website request & its Notion page
+  app.patch("/api/requests/:requestId", async (req, res) => {
+    const requestId = String(req.params.requestId || "").trim();
+    if (!requestId) return res.status(400).json({ error: "Missing requestId" });
+
+    const updates = req.body || {};
+    const nowIso = new Date().toISOString();
+    const store = loadLocalRequests();
+    const existing = store[requestId] || {};
+
+    const mergedPayload: WebsiteRequestPayload = {
+      requestId,
+      requestType: updates.requestType || existing.requestType || "Other / Custom",
+      name: updates.name || existing.name || "Website Visitor",
+      email: updates.email ?? existing.email,
+      phone: updates.phone ?? existing.phone,
+      subject: updates.subject ?? existing.subject,
+      consultant: updates.consultant ?? existing.consultant,
+      meetingDateTime: updates.meetingDateTime ?? existing.meetingDateTime,
+      meetingLink: updates.meetingLink ?? existing.meetingLink,
+      message: updates.message ?? existing.message,
+      status: updates.status ?? existing.status,
+      priority: updates.priority ?? existing.priority,
+      sourcePage: updates.sourcePage ?? existing.sourcePage,
+      utm: updates.utm ?? existing.utm,
+      extraFields: {
+        ...(existing.extraFields || {}),
+        ...(updates.extraFields || {}),
+      },
+      updateNote: updates.updateNote || "Updated from website",
+      submittedAt: existing.submittedAt || existing.createdAt || nowIso,
+    };
+
+    const existingNotionPageId: string | null = existing.notionPageId || null;
+    const notionRes = await syncWebsiteRequestToNotion(mergedPayload, existingNotionPageId);
+
+    store[requestId] = {
+      ...existing,
+      ...mergedPayload,
+      notionPageId: notionRes.notionPageId || existingNotionPageId || null,
+      notionUrl: notionRes.notionUrl || existing.notionUrl || null,
+      notionSyncStatus: notionRes.synced ? "synced" : notionRes.skipped ? "skipped" : "failed",
+      notionSyncError: notionRes.error || null,
+      updatedAt: nowIso,
+    };
+    saveLocalRequests(store);
+
+    return res.json({
+      success: true,
+      requestId,
+      action: notionRes.action || (existingNotionPageId ? "updated" : "created"),
+      notionSynced: notionRes.synced,
+      notionPageId: store[requestId].notionPageId,
+      notionUrl: store[requestId].notionUrl,
+      notionError: notionRes.error || null,
+    });
   });
 
   // API Route for admin submissions list (secured)
@@ -655,6 +827,21 @@ ${knowledgeBase}
       }
       res.status(500).json({ error: "Failed to fetch service info", details: error.message });
     }
+  });
+
+  // Explicit route for RFC 9116 security.txt
+  app.get(["/.well-known/security.txt", "/security.txt"], (req, res) => {
+    const filePath = path.join(__dirname, "public", ".well-known", "security.txt");
+    if (fs.existsSync(filePath)) {
+      res.setHeader("Content-Type", "text/plain; charset=utf-8");
+      return res.sendFile(filePath);
+    }
+    const fallbackPath = path.join(__dirname, "public", "security.txt");
+    if (fs.existsSync(fallbackPath)) {
+      res.setHeader("Content-Type", "text/plain; charset=utf-8");
+      return res.sendFile(fallbackPath);
+    }
+    res.status(404).send("Not Found");
   });
 
   // Serve static directories in public/ during development

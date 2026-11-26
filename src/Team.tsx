@@ -85,7 +85,7 @@ export default function Team() {
         <meta property="og:description" content="Meet the professional team at E-Lawyers — Bangladesh's premier legal and business consultancy firm." />
         <meta property="og:url" content="https://elawyersbd.com/our-team" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://i.ibb.co.com/zvPdDqt/16.jpg" />
+        <meta property="og:image" content="https://i.ibb.co/tTskLmG0/17-removebg-preview.png" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="E-Lawyers | Our Expert Team" />
         <meta name="twitter:description" content="Meet our experienced attorneys, corporate consultants, and tax bar advocates in Dhaka, Bangladesh." />
@@ -224,7 +224,7 @@ export default function Team() {
                 { id: 'All', label: 'All Experts' },
                 { id: 'Leadership', label: 'Partners & Leadership' },
                 { id: 'Consultants', label: 'Consultants' },
-                { id: 'Executives', label: 'Executives' }
+                { id: 'Executives', label: 'Associates & Executives' }
               ].map((tab) => (
                 <button
                   key={tab.id}

@@ -7,6 +7,10 @@ import fs from "fs";
 import path from "path";
 import { GoogleGenAI, Type } from "@google/genai";
 import nodemailer from "nodemailer";
+import {
+  syncWebsiteRequestToNotion,
+  WebsiteRequestPayload,
+} from "./notionSync";
 
 admin.initializeApp();
 const db = admin.firestore();
@@ -168,6 +172,46 @@ app.post(["/contact-submit", "/api/contact-submit"], async (req, res) => {
     };
     await db.collection("submissions").doc(submissionData.id.toString()).set(submissionData);
     console.log("Successfully saved submission to Firestore:", submissionData.id);
+
+    // Sync to Notion (non-blocking — never fails the contact submission)
+    const contactRequestId = `EL-CONTACT-${submissionData.id}`;
+    const contactNotionPayload: WebsiteRequestPayload = {
+      requestId: contactRequestId,
+      requestType: consultant || dateTime ? "Consultation" : "Contact Inquiry",
+      name,
+      email,
+      phone: phone || "",
+      subject: subject || "General Inquiry",
+      consultant: consultant || undefined,
+      meetingDateTime: dateTime || undefined,
+      message,
+      status: dateTime ? "Scheduled" : "New",
+      sourcePage: req.headers.referer || "https://elawyersbd.com/contact",
+      utm: {
+        source: utm_source || null,
+        medium: utm_medium || null,
+        campaign: utm_campaign || null,
+        term: utm_term || null,
+        content: utm_content || null,
+      },
+      submittedAt: submissionData.timestamp,
+    };
+    syncWebsiteRequestToNotion(contactNotionPayload)
+      .then(async (notionRes) => {
+        await db.collection("submissions").doc(submissionData.id.toString()).set(
+          {
+            requestId: contactRequestId,
+            notionPageId: notionRes.notionPageId || null,
+            notionUrl: notionRes.notionUrl || null,
+            notionSyncStatus: notionRes.synced ? "synced" : notionRes.skipped ? "skipped" : "failed",
+            notionSyncError: notionRes.error || null,
+          },
+          { merge: true }
+        );
+      })
+      .catch((notionErr) => {
+        console.error("Background Notion sync error on /contact-submit:", notionErr);
+      });
   } catch (err) {
     console.error("Failed to save submission to Firestore:", err);
   }
@@ -324,16 +368,238 @@ app.delete(["/admin/submissions/:id", "/api/admin/submissions/:id"], async (req,
 });
 
 // ─────────────────────────────────────────────
-// POST /apply — Job Application Email
+// POST /apply — Job Application Email + Notion Sync
 // ─────────────────────────────────────────────
 app.post(["/apply", "/api/apply"], async (req, res) => {
-  const { name, email, jobTitle, location } = req.body;
+  const { name, email, phone, jobTitle, location, message, ...rest } = req.body;
   if (!name || !email || !jobTitle) {
     return res.status(400).json({ error: "Missing required fields" });
   }
   console.log("Job Application received:", { name, email, jobTitle, location });
-  return res.json({ success: true, message: "Application received successfully." });
+
+  const requestId = `EL-CAREER-${Date.now()}`;
+  const notionPayload: WebsiteRequestPayload = {
+    requestId,
+    requestType: "Career Application",
+    name,
+    email,
+    phone: phone || "",
+    subject: `Job Application: ${jobTitle}`,
+    message: message || `Applied for ${jobTitle}${location ? ` (${location})` : ""}`,
+    status: "New",
+    sourcePage: req.headers.referer || "https://elawyersbd.com/careers",
+    extraFields: {
+      "Job Title": jobTitle,
+      ...(location ? { Location: location } : {}),
+      ...rest,
+    },
+  };
+
+  try {
+    const notionRes = await syncWebsiteRequestToNotion(notionPayload);
+    await db.collection("website_requests").doc(requestId).set({
+      ...notionPayload,
+      notionPageId: notionRes.notionPageId || null,
+      notionUrl: notionRes.notionUrl || null,
+      notionSyncStatus: notionRes.synced ? "synced" : notionRes.skipped ? "skipped" : "failed",
+      notionSyncError: notionRes.error || null,
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString(),
+    });
+  } catch (err) {
+    console.error("Error syncing career application to Firestore/Notion:", err);
+  }
+
+  return res.json({ success: true, requestId, message: "Application received successfully." });
 });
+
+// ─────────────────────────────────────────────
+// POST /requests/intake — Unified Website Intake → Firestore + Notion
+// ─────────────────────────────────────────────
+app.post(["/requests/intake", "/api/requests/intake"], async (req, res) => {
+  const body = req.body || {};
+  const name = (body.name || "").trim() || (body.email || body.phone ? "Website Visitor" : "");
+  if (!name && !body.email && !body.phone && !body.message) {
+    return res.status(400).json({ error: "At least one of name, email, phone, or message is required." });
+  }
+
+  const requestId: string =
+    (body.requestId && String(body.requestId).trim()) ||
+    `EL-REQ-${Date.now()}-${Math.floor(1000 + Math.random() * 9000)}`;
+  const nowIso = new Date().toISOString();
+
+  const payload: WebsiteRequestPayload = {
+    requestId,
+    requestType: body.requestType || "Contact Inquiry",
+    name: name || "Website Visitor",
+    email: body.email || undefined,
+    phone: body.phone || undefined,
+    subject: body.subject || undefined,
+    consultant: body.consultant || undefined,
+    meetingDateTime: body.meetingDateTime || undefined,
+    meetingLink: body.meetingLink || undefined,
+    message: body.message || undefined,
+    status: body.status || (body.meetingDateTime ? "Scheduled" : "New"),
+    priority: body.priority || "Medium",
+    sourcePage: body.sourcePage || req.headers.referer || "https://elawyersbd.com",
+    utm: body.utm || undefined,
+    extraFields: body.extraFields && typeof body.extraFields === "object" ? body.extraFields : undefined,
+    updateNote: body.updateNote || undefined,
+    submittedAt: body.submittedAt || nowIso,
+  };
+
+  try {
+    const docRef = db.collection("website_requests").doc(requestId);
+    const existingSnap = await docRef.get();
+    const existingData = existingSnap.exists ? existingSnap.data() : null;
+    const existingNotionPageId: string | null = existingData?.notionPageId || null;
+
+    await docRef.set(
+      {
+        ...payload,
+        createdAt: existingData?.createdAt || nowIso,
+        updatedAt: nowIso,
+      },
+      { merge: true }
+    );
+
+    const notionRes = await syncWebsiteRequestToNotion(payload, existingNotionPageId);
+
+    await docRef.set(
+      {
+        notionPageId: notionRes.notionPageId || existingNotionPageId || null,
+        notionUrl: notionRes.notionUrl || existingData?.notionUrl || null,
+        notionSyncStatus: notionRes.synced ? "synced" : notionRes.skipped ? "skipped" : "failed",
+        notionSyncError: notionRes.error || null,
+        updatedAt: new Date().toISOString(),
+      },
+      { merge: true }
+    );
+
+    return res.status(existingNotionPageId ? 200 : 201).json({
+      success: true,
+      requestId,
+      action: notionRes.action || (existingNotionPageId ? "updated" : "created"),
+      notionSynced: notionRes.synced,
+      notionPageId: notionRes.notionPageId || existingNotionPageId || null,
+      notionUrl: notionRes.notionUrl || existingData?.notionUrl || null,
+      notionError: notionRes.error || null,
+    });
+  } catch (err: any) {
+    console.error("Error in /api/requests/intake:", err);
+    return res.status(500).json({ error: err?.message || "Failed to process website request" });
+  }
+});
+
+// ─────────────────────────────────────────────
+// PATCH /requests/:requestId — Update existing request & Notion page
+// ─────────────────────────────────────────────
+app.patch(["/requests/:requestId", "/api/requests/:requestId"], async (req, res) => {
+  const requestId = String(req.params.requestId || "").trim();
+  if (!requestId) {
+    return res.status(400).json({ error: "Missing requestId" });
+  }
+
+  const updates = req.body || {};
+  const nowIso = new Date().toISOString();
+
+  try {
+    const docRef = db.collection("website_requests").doc(requestId);
+    const existingSnap = await docRef.get();
+    const existingData: any = existingSnap.exists ? existingSnap.data() : {};
+
+    const mergedPayload: WebsiteRequestPayload = {
+      requestId,
+      requestType: updates.requestType || existingData.requestType || "Other / Custom",
+      name: updates.name || existingData.name || "Website Visitor",
+      email: updates.email ?? existingData.email,
+      phone: updates.phone ?? existingData.phone,
+      subject: updates.subject ?? existingData.subject,
+      consultant: updates.consultant ?? existingData.consultant,
+      meetingDateTime: updates.meetingDateTime ?? existingData.meetingDateTime,
+      meetingLink: updates.meetingLink ?? existingData.meetingLink,
+      message: updates.message ?? existingData.message,
+      status: updates.status ?? existingData.status,
+      priority: updates.priority ?? existingData.priority,
+      sourcePage: updates.sourcePage ?? existingData.sourcePage,
+      utm: updates.utm ?? existingData.utm,
+      extraFields: {
+        ...(existingData.extraFields || {}),
+        ...(updates.extraFields || {}),
+      },
+      updateNote: updates.updateNote || "Updated from website",
+      submittedAt: existingData.submittedAt || existingData.createdAt || nowIso,
+    };
+
+    const existingNotionPageId: string | null = existingData.notionPageId || null;
+    const notionRes = await syncWebsiteRequestToNotion(mergedPayload, existingNotionPageId);
+
+    await docRef.set(
+      {
+        ...mergedPayload,
+        notionPageId: notionRes.notionPageId || existingNotionPageId || null,
+        notionUrl: notionRes.notionUrl || existingData.notionUrl || null,
+        notionSyncStatus: notionRes.synced ? "synced" : notionRes.skipped ? "skipped" : "failed",
+        notionSyncError: notionRes.error || null,
+        updatedAt: nowIso,
+      },
+      { merge: true }
+    );
+
+    return res.json({
+      success: true,
+      requestId,
+      action: notionRes.action || (existingNotionPageId ? "updated" : "created"),
+      notionSynced: notionRes.synced,
+      notionPageId: notionRes.notionPageId || existingNotionPageId || null,
+      notionUrl: notionRes.notionUrl || existingData.notionUrl || null,
+      notionError: notionRes.error || null,
+    });
+  } catch (err: any) {
+    console.error("Error in PATCH /api/requests/:requestId:", err);
+    return res.status(500).json({ error: err?.message || "Failed to update website request" });
+  }
+});
+
+// ─────────────────────────────────────────────
+// POST /admin/requests/:requestId/retry-notion — Retry failed Notion sync
+// ─────────────────────────────────────────────
+app.post(
+  ["/admin/requests/:requestId/retry-notion", "/api/admin/requests/:requestId/retry-notion"],
+  async (req, res) => {
+    const adminId = req.headers["x-admin-id"];
+    const adminPass = req.headers["x-admin-pass"];
+    if (adminId !== (process.env.ADMIN_USER || "ekram") || adminPass !== (process.env.ADMIN_PASS || "123456")) {
+      return res.status(401).json({ error: "Unauthorized" });
+    }
+
+    const requestId = String(req.params.requestId || "").trim();
+    try {
+      const docRef = db.collection("website_requests").doc(requestId);
+      const snap = await docRef.get();
+      if (!snap.exists) {
+        return res.status(404).json({ error: "Request not found" });
+      }
+      const data: any = snap.data();
+      const notionRes = await syncWebsiteRequestToNotion(data as WebsiteRequestPayload, data.notionPageId || null);
+
+      await docRef.set(
+        {
+          notionPageId: notionRes.notionPageId || data.notionPageId || null,
+          notionUrl: notionRes.notionUrl || data.notionUrl || null,
+          notionSyncStatus: notionRes.synced ? "synced" : notionRes.skipped ? "skipped" : "failed",
+          notionSyncError: notionRes.error || null,
+          updatedAt: new Date().toISOString(),
+        },
+        { merge: true }
+      );
+
+      return res.json({ success: notionRes.synced, ...notionRes });
+    } catch (err: any) {
+      return res.status(500).json({ error: err?.message || "Retry failed" });
+    }
+  }
+);
 
 // ─────────────────────────────────────────────
 // GET /service-info — Fetch & cache Google Sheet

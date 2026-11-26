@@ -87,7 +87,6 @@ const RECOMMENDATIONS: Record<string, any> = {
 };
 
 const BusinessSetupTools: React.FC = () => {
-  const lmsUrl = import.meta.env.VITE_LMS_URL || 'https://academy.elawyersbd.com';
   // Recommendation State
   const [investorType, setInvestorType] = useState<string>('');
   const [businessIntent, setBusinessIntent] = useState<string>('');
@@ -228,7 +227,7 @@ const BusinessSetupTools: React.FC = () => {
                     <MessageSquare size={14} />
                     WhatsApp
                   </a>
-                  <a href={`${lmsUrl}/meetingtag`} target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 bg-white text-teal-600 rounded-xl text-xs font-bold transition-all shadow-md active:scale-95">
+                  <a href="/contact" className="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 bg-white text-teal-600 rounded-xl text-xs font-bold transition-all shadow-md active:scale-95">
                     <Calendar size={14} />
                     Consultant
                   </a>

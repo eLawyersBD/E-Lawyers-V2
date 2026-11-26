@@ -285,28 +285,54 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ==========================================
-    // 10. FORM SUBMISSIONS (MOCK ACTIONS)
+    // 10. FORM SUBMISSIONS (CLOUDFLARE D1 INTAKE)
     // ==========================================
 
     const funnelCheckoutForm = document.getElementById('funnelCheckoutForm');
     if (funnelCheckoutForm) {
-        funnelCheckoutForm.addEventListener('submit', (e) => {
+        funnelCheckoutForm.addEventListener('submit', async (e) => {
             e.preventDefault();
-            
-            // Check active payment method
+
             const selectedRadio = document.querySelector('input[name="checkout_payment_channel"]:checked');
             const paymentMethod = selectedRadio ? selectedRadio.value : 'bkash';
-            
+            const formData = new FormData(funnelCheckoutForm);
+            const name = (formData.get('full_name') || formData.get('name') || document.getElementById('fullName')?.value || 'Academy Student').toString().trim();
+            const email = (formData.get('email') || document.getElementById('email')?.value || '').toString().trim();
+            const phone = (formData.get('phone') || document.getElementById('phone')?.value || '').toString().trim();
+            const trxId = (formData.get('trx_id') || document.getElementById('trxId')?.value || '').toString().trim();
+
+            try {
+                await fetch('/api/requests/intake', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        requestType: 'Academy Enrollment',
+                        name: name || 'Academy Student',
+                        email: email || undefined,
+                        phone: phone || undefined,
+                        subject: 'Personal Income Tax e-Return Course Checkout',
+                        message: `Checkout submitted via ${paymentMethod}${trxId ? ` (TrxID: ${trxId})` : ''}.`,
+                        sourcePage: window.location.href,
+                        priority: 'High',
+                        extraFields: {
+                            paymentMethod,
+                            ...(trxId ? { transactionId: trxId } : {})
+                        }
+                    })
+                });
+            } catch (err) {
+                console.warn('Academy checkout intake warning:', err);
+            }
+
             if (paymentMethod === 'sslcommerz') {
                 alert(`🚀 Redirecting you to SSLCommerz Secure Gateway for E-Lawyers Academy payment transaction...`);
             } else {
                 alert(`📥 Submitting your offline verification request... We will review your screenshot and Transaction ID.`);
             }
-            
-            // Simulated delay before success redirect
+
             setTimeout(() => {
                 window.location.href = 'success.html';
-            }, 1000);
+            }, 800);
         });
     }
 
