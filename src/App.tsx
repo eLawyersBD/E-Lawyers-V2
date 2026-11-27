@@ -83,6 +83,18 @@ const CareersRedirect = () => {
   return null;
 };
 
+// Blog Redirect — sends /blog (and /blog/*) to the standalone Compliance Hub blog
+const BlogRedirect = () => {
+  const location = useLocation();
+  const blogUrl = (import.meta.env.VITE_BLOG_URL || 'https://blog.elawyersbd.com').replace(/\/+$/, '');
+  useEffect(() => {
+    const subPath = location.pathname.replace(/^\/blog\/?/i, '');
+    const target = subPath ? `${blogUrl}/${subPath}${location.search}` : `${blogUrl}${location.search}`;
+    window.location.replace(target);
+  }, [blogUrl, location.pathname, location.search]);
+  return null;
+};
+
 // Legacy Post Redirect — sends old /:slug links to the external blog
 const LegacyPostRedirect = () => {
   const { slug } = useParams();
@@ -896,6 +908,8 @@ export default function App() {
             <Route path="/trade-license-registration-in-bangladesh" element={<TradeLicenseLandingPage />} />
             <Route path="/service/trade-license-registration" element={<Navigate to="/trade-license-registration-in-bangladesh" replace />} />
             <Route path="/service/trade-license-registration-in-bangladesh" element={<Navigate to="/trade-license-registration-in-bangladesh" replace />} />
+            <Route path="/blog" element={<BlogRedirect />} />
+            <Route path="/blog/*" element={<BlogRedirect />} />
             {/* Legacy Redirects */}
             <Route path="/:slug" element={<LegacyPostRedirect />} />
           </Routes>
